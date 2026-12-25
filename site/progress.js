@@ -20,6 +20,7 @@ function openStore(){
   });
 }
 function save(value=P){
+  if(!db)return Promise.resolve();
   return new Promise((ok,fail)=>{
     const t=db.transaction('profile','readwrite');
     t.oncomplete=ok;t.onabort=()=>fail(t.error||Error('Storage write failed'));

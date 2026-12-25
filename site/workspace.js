@@ -1,5 +1,6 @@
 'use strict';
 let worker,limit,cm,workspace,saveTimer;
+window.addEventListener('pagehide',()=>{if(workspace)save()});
 const source=()=>cm?cm.getValue():$('source').value;
 function changeSource(text){
   if(cm)cm.setValue(text);else $('source').value=text;

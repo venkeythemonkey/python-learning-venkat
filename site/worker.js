@@ -11,6 +11,7 @@ async function boot(){
 }
 const harness=String.raw`
 import io, contextlib, ast, tempfile, os, traceback, json, sys, pathlib
+payload=json.loads(payload)
 class Capture(io.StringIO):
     def write(self,text):
         if self.tell()+len(text)>64000:
@@ -44,7 +45,7 @@ onmessage=async ({data})=>{
     const py=await (ready??=boot());
     postMessage({started:true});
     const start=performance.now();
-    const env=py.toPy({payload:data});
+    const env=py.toPy({payload:JSON.stringify(data)});
     try{
       const results=JSON.parse(py.runPython(harness,{globals:env}));
       postMessage({results,ms:Math.round(performance.now()-start)});

@@ -44,7 +44,7 @@ document.addEventListener('click',async e=>{
   if(b)try{await actions[b.dataset.action](b.dataset.key,b)}catch(err){notice(err.message)}
 });
 window.addEventListener('unhandledrejection',e=>notice(e.reason?.message||'Could not save progress'));
-function navigation(){
+function renderNavigation(){
   $('sidebar').innerHTML=`<a class="brand" href="#home"><span class="logo">&gt;_</span><div>Python <strong>Learning</strong></div></a>`+
     labels.map((label,i)=>([0,3,9,14].includes(i)?'<h5>'+({0:'Learning',3:'Hands-on',9:'Library',14:'Personal'})[i]+'</h5>':'')+link(routes[i],icon(i)+label,page===routes[i]?'active':'')).join('')+
     '<footer><i></i> Local workspace</footer>';
@@ -87,7 +87,7 @@ function dashboard(){
 function render(){
   closeEditor();clearInterval(clockId);
   [page,id,mode]=location.hash.slice(1).split('/');
-  page=page||'home';S=statistics();topic='';navigation();
+  page=page||'home';S=statistics();topic='';renderNavigation();
   const screens={home:dashboard,analytics,roadmap,lessons:lessonPage,practice:practicePage,playground:()=>editor(),lab,projects:projectPage,assessments,interview,revision,sheets,notes,bookmarks,mistakes,settings,search:searchPage};
   $('view').innerHTML=(page!=='home'&&labels[routes.indexOf(page)]?'<h1>'+labels[routes.indexOf(page)]+'</h1>':'')+(Object.hasOwn(screens,page)?screens[page]:dashboard)();
   if($('source'))mountEditor();
@@ -100,7 +100,12 @@ document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/
 let active=Date.now(),tick=Date.now();
 for(let key of ['keydown','pointerdown','scroll','mousemove','visibilitychange'])document.addEventListener(key,()=>{active=Date.now()});
 window.addEventListener('DOMContentLoaded',async()=>{
-  try{await openStore();render()}catch(e){$('view').textContent='Could not open workspace. '+e.message;throw e}
+  try{await openStore()}catch(e){
+    const warning=document.createElement('p');
+    warning.textContent='Storage is unavailable. This preview lasts until you reload. Use Settings to export before leaving.';
+    $('shell').insertBefore(warning,$('view'));
+  }
+  render();
   window.onhashchange=()=>{if(innerWidth<900)document.body.classList.remove('toggle');render();scrollTo(0,0)};
   setInterval(()=>{
     const now=Date.now(),elapsed=Math.floor((now-tick)/1000);tick=now;
