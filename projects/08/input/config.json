@@ -1,0 +1,14 @@
+{
+  "source": "subscribers.csv",
+  "target": "customers.csv",
+  "reject": "errors.csv",
+  "audit": "audit.csv",
+  "lookup": {"file":"plans.csv","key":"code","value":"description"},
+  "fields": [
+    {"from":"subscriber", "to":"customer_id", "transform":"strip", "required":true},
+    {"from":"full_name", "to":"display_name", "transform":"title", "required":true},
+    {"from":"circle", "to":"region", "transform":"upper", "allowed":["N","S","E","W"]},
+    {"from":"plan_id", "to":"package", "transform":"lookup", "required":true},
+    {"from":"age_days", "to":"tenure", "transform":"integer", "min":0}
+  ]
+}

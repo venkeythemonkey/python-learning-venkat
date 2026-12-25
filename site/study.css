@@ -1,0 +1,33 @@
+.reading{max-width:830px;margin:auto;line-height:1.72;overflow-wrap:anywhere}
+.reading h2{margin:18px 0}
+.reading li{margin:9px 0}
+.reading .panel{margin:16px 0}
+.reading a:not(.button,.row),.problem a{color:var(--accent)}
+.split{display:grid;grid-template-columns:minmax(280px,4fr) minmax(0,6fr);gap:16px;align-items:start}
+.split .panel{margin:0;overflow-wrap:anywhere}
+.problem{line-height:1.65}
+.problem h2{font-size:21px;margin-top:20px}
+main textarea,main select,main input[type=file]{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:12px;color:var(--text);width:100%;font:14px/1.55 Consolas,monospace;margin:6px 0 12px;resize:vertical}
+main label,summary{display:block;font-size:14px;margin-top:14px;font-weight:550}
+details{margin:16px 0}
+summary{cursor:pointer;color:var(--accent);display:list-item}
+#work{position:sticky;top:84px;min-width:0}
+#work.full{position:fixed;inset:0;border-radius:0;z-index:50;overflow:auto;max-height:100vh}
+#work .actions b{margin-right:auto}
+#work.full .CodeMirror{height:55vh}
+#work .CodeMirror{background:#0d1424;color:#e3ecfa;font:15px/1.65 Consolas,monospace;border-radius:10px;border:1px solid #273758;margin:14px 0}
+#work .CodeMirror-gutters{background:#101a2c;border-right-color:#28344a}
+#work .CodeMirror-linenumber{color:#8392ac}
+#work .CodeMirror-cursor{border-color:white}
+#work .CodeMirror-selected{background:#364b75}
+#work .cm-keyword,#work .cm-operator{color:#c4a0fe}
+#work .cm-builtin,#work .cm-def{color:#7bbcff}
+#work .cm-string,#work .cm-string-2{color:#5ee3c0}
+#work .cm-comment{color:#92a0b8}
+#work .cm-number,#work .cm-atom{color:#ffbf83}
+#work .cm-property{color:#72dafa}
+#console{max-height:310px;overflow:auto;padding:8px 14px;background:var(--bg);border-radius:8px;font-size:13px;min-height:58px}
+#clock{color:var(--accent)}
+.choice{display:block;width:100%;white-space:normal;text-align:left;margin:10px 0;padding:14px}
+.good{color:var(--green)!important}.bad{color:var(--red)!important}
+@media(max-width:1080px){.split{grid-template-columns:1fr}#work:not(.full){position:static}}

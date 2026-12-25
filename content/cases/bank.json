@@ -1,0 +1,6446 @@
+{
+  "l0101-0": [
+    {
+      "input": "'Welcome'",
+      "out": "Welcome"
+    },
+    {
+      "input": "'Two words'",
+      "out": "Two words"
+    },
+    {
+      "input": "'007'",
+      "out": "007"
+    }
+  ],
+  "l0101-1": [
+    {
+      "input": "'A7'",
+      "out": "Batch A7"
+    },
+    {
+      "input": "'09'",
+      "out": "Batch 09"
+    },
+    {
+      "input": "'Z'",
+      "out": "Batch Z"
+    }
+  ],
+  "l0101-2": [
+    {
+      "input": "'orders'",
+      "out": "START|orders|OK"
+    },
+    {
+      "input": "'billing'",
+      "out": "START|billing|OK"
+    },
+    {
+      "input": "'x'",
+      "out": "START|x|OK"
+    }
+  ],
+  "l0101-d": [
+    {
+      "input": "'A7'",
+      "out": "Batch A7"
+    },
+    {
+      "input": "'09'",
+      "out": "Batch 09"
+    },
+    {
+      "input": "'Z'",
+      "out": "Batch Z"
+    }
+  ],
+  "l0102-0": [
+    {
+      "input": "'Chennai'",
+      "out": "Chennai"
+    },
+    {
+      "input": "'Pune'",
+      "out": "Pune"
+    },
+    {
+      "input": "'Leh'",
+      "out": "Leh"
+    }
+  ],
+  "l0102-1": [
+    {
+      "input": "'WAIT'",
+      "out": "WAIT\nREADY"
+    },
+    {
+      "input": "'FAILED'",
+      "out": "FAILED\nREADY"
+    },
+    {
+      "input": "'READY'",
+      "out": "READY\nREADY"
+    }
+  ],
+  "l0102-2": [
+    {
+      "input": "'A02'",
+      "out": "A02->MASKED"
+    },
+    {
+      "input": "'0'",
+      "out": "0->MASKED"
+    },
+    {
+      "input": "'MASKED'",
+      "out": "MASKED->MASKED"
+    }
+  ],
+  "l0102-d": [
+    {
+      "input": "'WAIT'",
+      "out": "WAIT\nREADY"
+    },
+    {
+      "input": "'FAILED'",
+      "out": "FAILED\nREADY"
+    },
+    {
+      "input": "'READY'",
+      "out": "READY\nREADY"
+    }
+  ],
+  "l0103-0": [
+    {
+      "input": "'20'",
+      "out": "<class 'str'>"
+    },
+    {
+      "input": "20",
+      "out": "<class 'int'>"
+    },
+    {
+      "input": "20.0",
+      "out": "<class 'float'>"
+    }
+  ],
+  "l0103-1": [
+    {
+      "input": "False",
+      "out": "False <class 'bool'>"
+    },
+    {
+      "input": "'False'",
+      "out": "False <class 'str'>"
+    },
+    {
+      "input": "True",
+      "out": "True <class 'bool'>"
+    }
+  ],
+  "l0103-2": [
+    {
+      "input": "None",
+      "out": "value=None\ntype=<class 'NoneType'>"
+    },
+    {
+      "input": "0",
+      "out": "value=0\ntype=<class 'int'>"
+    },
+    {
+      "input": "''",
+      "out": "value=\ntype=<class 'str'>"
+    }
+  ],
+  "l0103-d": [
+    {
+      "input": "False",
+      "out": "False <class 'bool'>"
+    },
+    {
+      "input": "'False'",
+      "out": "False <class 'str'>"
+    },
+    {
+      "input": "True",
+      "out": "True <class 'bool'>"
+    }
+  ],
+  "l0104-0": [
+    {
+      "input": "5",
+      "out": "25"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "-3",
+      "out": "9"
+    }
+  ],
+  "l0104-1": [
+    {
+      "input": "3",
+      "out": "30"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "1",
+      "out": "10"
+    }
+  ],
+  "l0104-2": [
+    {
+      "input": "245",
+      "out": "2 45"
+    },
+    {
+      "input": "100",
+      "out": "1 0"
+    },
+    {
+      "input": "0",
+      "out": "0 0"
+    }
+  ],
+  "l0104-d": [
+    {
+      "input": "3",
+      "out": "30"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "1",
+      "out": "10"
+    }
+  ],
+  "l0105-0": [
+    {
+      "input": "'015'",
+      "out": "25"
+    },
+    {
+      "input": "' 0 '",
+      "out": "10"
+    },
+    {
+      "input": "'-4'",
+      "out": "6"
+    }
+  ],
+  "l0105-1": [
+    {
+      "input": "'7.5'",
+      "out": "3.75"
+    },
+    {
+      "input": "'0'",
+      "out": "0.0"
+    },
+    {
+      "input": "'-2.0'",
+      "out": "-1.0"
+    }
+  ],
+  "l0105-2": [
+    {
+      "input": "19",
+      "out": "run-19"
+    },
+    {
+      "input": "0",
+      "out": "run-0"
+    },
+    {
+      "input": "-5",
+      "out": "run--5"
+    }
+  ],
+  "l0105-d": [
+    {
+      "input": "'7.5'",
+      "out": "3.75"
+    },
+    {
+      "input": "'0'",
+      "out": "0.0"
+    },
+    {
+      "input": "'-2.0'",
+      "out": "-1.0"
+    }
+  ],
+  "l0106-0": [
+    {
+      "input": "'Ada'",
+      "out": "[Ada]"
+    },
+    {
+      "input": "'  a '",
+      "out": "[  a ]"
+    },
+    {
+      "input": "'003'",
+      "out": "[003]"
+    }
+  ],
+  "l0106-1": [
+    {
+      "input": "'12'",
+      "out": "9"
+    },
+    {
+      "input": "'03'",
+      "out": "0"
+    },
+    {
+      "input": "'0'",
+      "out": "-3"
+    }
+  ],
+  "l0106-2": [
+    {
+      "input": "'day'",
+      "out": "OPEN:day."
+    },
+    {
+      "input": "'X7'",
+      "out": "OPEN:X7."
+    },
+    {
+      "input": "'two words'",
+      "out": "OPEN:two words."
+    }
+  ],
+  "l0106-d": [
+    {
+      "input": "'12'",
+      "out": "9"
+    },
+    {
+      "input": "'03'",
+      "out": "0"
+    },
+    {
+      "input": "'0'",
+      "out": "-3"
+    }
+  ],
+  "l0107-0": [
+    {
+      "input": "'ok'",
+      "out": "True"
+    },
+    {
+      "input": "'OK'",
+      "out": "False"
+    },
+    {
+      "input": "''",
+      "out": "True"
+    }
+  ],
+  "l0107-1": [
+    {
+      "input": "0",
+      "out": "True"
+    },
+    {
+      "input": "100",
+      "out": "False"
+    },
+    {
+      "input": "66",
+      "out": "True"
+    }
+  ],
+  "l0107-2": [
+    {
+      "input": "None",
+      "out": "True False"
+    },
+    {
+      "input": "0",
+      "out": "False False"
+    },
+    {
+      "input": "5",
+      "out": "False True"
+    }
+  ],
+  "l0107-d": [
+    {
+      "input": "0",
+      "out": "True"
+    },
+    {
+      "input": "100",
+      "out": "False"
+    },
+    {
+      "input": "66",
+      "out": "True"
+    }
+  ],
+  "l0108-0": [
+    {
+      "input": "7",
+      "out": "7 8"
+    },
+    {
+      "input": "0",
+      "out": "0 1"
+    },
+    {
+      "input": "-1",
+      "out": "-1 0"
+    }
+  ],
+  "l0108-1": [
+    {
+      "input": "['A']",
+      "out": "['A', 'DONE']"
+    },
+    {
+      "input": "[]",
+      "out": "['DONE']"
+    },
+    {
+      "input": "['DONE']",
+      "out": "['DONE', 'DONE']"
+    }
+  ],
+  "l0108-2": [
+    {
+      "input": "[1,2]",
+      "out": "[1, 2]\n[1, 2, 'T']"
+    },
+    {
+      "input": "[]",
+      "out": "[]\n['T']"
+    },
+    {
+      "input": "['T']",
+      "out": "['T']\n['T', 'T']"
+    }
+  ],
+  "l0108-d": [
+    {
+      "input": "['A']",
+      "out": "['A', 'DONE']"
+    },
+    {
+      "input": "[]",
+      "out": "['DONE']"
+    },
+    {
+      "input": "['DONE']",
+      "out": "['DONE', 'DONE']"
+    }
+  ],
+  "l0201-0": [
+    {
+      "input": "8",
+      "out": "EVEN"
+    },
+    {
+      "input": "0",
+      "out": "EVEN"
+    },
+    {
+      "input": "-5",
+      "out": "ODD"
+    }
+  ],
+  "l0201-1": [
+    {
+      "input": "0",
+      "out": "EMPTY"
+    },
+    {
+      "input": "-10",
+      "out": "DEBT"
+    },
+    {
+      "input": "6",
+      "out": "FUNDED"
+    }
+  ],
+  "l0201-2": [
+    {
+      "input": "100",
+      "out": "BULK"
+    },
+    {
+      "input": "-1",
+      "out": "INVALID"
+    },
+    {
+      "input": "0",
+      "out": "EMPTY"
+    },
+    {
+      "input": "99",
+      "out": "SMALL"
+    }
+  ],
+  "l0201-d": [
+    {
+      "input": "0",
+      "out": "EMPTY"
+    },
+    {
+      "input": "-10",
+      "out": "DEBT"
+    },
+    {
+      "input": "6",
+      "out": "FUNDED"
+    }
+  ],
+  "l0202-0": [
+    {
+      "input": "'ON'",
+      "out": "True"
+    },
+    {
+      "input": "'HOLD'",
+      "out": "False"
+    },
+    {
+      "input": "'OFF'",
+      "out": "False"
+    }
+  ],
+  "l0202-1": [
+    {
+      "input": "None",
+      "out": "False"
+    },
+    {
+      "input": "0",
+      "out": "False"
+    },
+    {
+      "input": "4",
+      "out": "True"
+    }
+  ],
+  "l0202-2": [
+    {
+      "input": "None",
+      "out": "MISSING"
+    },
+    {
+      "input": "0",
+      "out": "VALID"
+    },
+    {
+      "input": "101",
+      "out": "RANGE"
+    }
+  ],
+  "l0202-d": [
+    {
+      "input": "None",
+      "out": "False"
+    },
+    {
+      "input": "0",
+      "out": "False"
+    },
+    {
+      "input": "4",
+      "out": "True"
+    }
+  ],
+  "l0203-0": [
+    {
+      "input": "80",
+      "out": "HIGH"
+    },
+    {
+      "input": "79",
+      "out": "NORMAL"
+    },
+    {
+      "input": "120",
+      "out": "HIGH"
+    }
+  ],
+  "l0203-1": [
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "None",
+      "out": "30"
+    },
+    {
+      "input": "12",
+      "out": "12"
+    }
+  ],
+  "l0203-2": [
+    {
+      "input": "8",
+      "out": "15.0"
+    },
+    {
+      "input": "0",
+      "out": "NA"
+    },
+    {
+      "input": "1",
+      "out": "120.0"
+    }
+  ],
+  "l0203-d": [
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "None",
+      "out": "30"
+    },
+    {
+      "input": "12",
+      "out": "12"
+    }
+  ],
+  "l0204-0": [
+    {
+      "input": "['Mia','Sol']",
+      "out": "Mia\nSol\nEND"
+    },
+    {
+      "input": "[]",
+      "out": "END"
+    },
+    {
+      "input": "['Bo']",
+      "out": "Bo\nEND"
+    }
+  ],
+  "l0204-1": [
+    {
+      "input": "[5,-2,4]",
+      "out": "7"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[-3]",
+      "out": "-3"
+    }
+  ],
+  "l0204-2": [
+    {
+      "input": "[4,0,-1,9]",
+      "out": "[4, 9]\n13"
+    },
+    {
+      "input": "[]",
+      "out": "[]\n0"
+    },
+    {
+      "input": "[-3,0]",
+      "out": "[]\n0"
+    }
+  ],
+  "l0204-d": [
+    {
+      "input": "[5,-2,4]",
+      "out": "7"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[-3]",
+      "out": "-3"
+    }
+  ],
+  "l0205-0": [
+    {
+      "input": "['z','y','x']",
+      "out": "[0, 1, 2]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[4]",
+      "out": "[0]"
+    }
+  ],
+  "l0205-1": [
+    {
+      "input": "4",
+      "out": "[4, 3, 2, 1]"
+    },
+    {
+      "input": "0",
+      "out": "[]"
+    },
+    {
+      "input": "1",
+      "out": "[1]"
+    }
+  ],
+  "l0205-2": [
+    {
+      "input": "9",
+      "out": "[0, 4, 8]"
+    },
+    {
+      "input": "8",
+      "out": "[0, 4]"
+    },
+    {
+      "input": "0",
+      "out": "[]"
+    }
+  ],
+  "l0205-d": [
+    {
+      "input": "4",
+      "out": "[4, 3, 2, 1]"
+    },
+    {
+      "input": "0",
+      "out": "[]"
+    },
+    {
+      "input": "1",
+      "out": "[1]"
+    }
+  ],
+  "l0206-0": [
+    {
+      "input": "9",
+      "out": "16"
+    },
+    {
+      "input": "1",
+      "out": "1"
+    },
+    {
+      "input": "8",
+      "out": "8"
+    }
+  ],
+  "l0206-1": [
+    {
+      "input": "8",
+      "out": "3"
+    },
+    {
+      "input": "1",
+      "out": "0"
+    },
+    {
+      "input": "7",
+      "out": "2"
+    }
+  ],
+  "l0206-2": [
+    {
+      "input": "12",
+      "out": "[5, 5, 2]"
+    },
+    {
+      "input": "0",
+      "out": "[]"
+    },
+    {
+      "input": "5",
+      "out": "[5]"
+    }
+  ],
+  "l0206-d": [
+    {
+      "input": "8",
+      "out": "3"
+    },
+    {
+      "input": "1",
+      "out": "0"
+    },
+    {
+      "input": "7",
+      "out": "2"
+    }
+  ],
+  "l0207-0": [
+    {
+      "input": "['a','','b']",
+      "out": "['a', 'b']"
+    },
+    {
+      "input": "[' ','']",
+      "out": "[' ']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0207-1": [
+    {
+      "input": "[0,-2,-6]",
+      "out": "-2"
+    },
+    {
+      "input": "[0,9]",
+      "out": "None"
+    },
+    {
+      "input": "[]",
+      "out": "None"
+    }
+  ],
+  "l0207-2": [
+    {
+      "input": "[['H','a','T','bad'],['b']]",
+      "out": "['a', 'b']"
+    },
+    {
+      "input": "[[],['T','x']]",
+      "out": "[]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0207-d": [
+    {
+      "input": "[0,-2,-6]",
+      "out": "-2"
+    },
+    {
+      "input": "[0,9]",
+      "out": "None"
+    },
+    {
+      "input": "[]",
+      "out": "None"
+    }
+  ],
+  "l0208-0": [
+    {
+      "input": "'Y'",
+      "out": "YES"
+    },
+    {
+      "input": "'N'",
+      "out": "NO"
+    },
+    {
+      "input": "'y'",
+      "out": "UNKNOWN"
+    }
+  ],
+  "l0208-1": [
+    {
+      "input": "'U'",
+      "out": "WRITE"
+    },
+    {
+      "input": "'D'",
+      "out": "REMOVE"
+    },
+    {
+      "input": "'X'",
+      "out": "REVIEW"
+    }
+  ],
+  "l0208-2": [
+    {
+      "input": "[200,429,500,600]",
+      "out": "[429, 500]"
+    },
+    {
+      "input": "[499,599,599]",
+      "out": "[599, 599]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0208-d": [
+    {
+      "input": "'U'",
+      "out": "WRITE"
+    },
+    {
+      "input": "'D'",
+      "out": "REMOVE"
+    },
+    {
+      "input": "'X'",
+      "out": "REVIEW"
+    }
+  ],
+  "l0301-0": [
+    {
+      "input": "'IN44'",
+      "out": "N"
+    },
+    {
+      "input": "'A0'",
+      "out": "0"
+    },
+    {
+      "input": "'xyZ'",
+      "out": "y"
+    }
+  ],
+  "l0301-1": [
+    {
+      "input": "'Delta'",
+      "out": "Da"
+    },
+    {
+      "input": "''",
+      "out": "EMPTY"
+    },
+    {
+      "input": "'7'",
+      "out": "77"
+    }
+  ],
+  "l0301-2": [
+    {
+      "input": "['A01','Z','B12x']",
+      "out": "['1', 'SHORT', '2']"
+    },
+    {
+      "input": "['','12']",
+      "out": "['SHORT', 'SHORT']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0301-d": [
+    {
+      "input": "'Delta'",
+      "out": "Da"
+    },
+    {
+      "input": "''",
+      "out": "EMPTY"
+    },
+    {
+      "input": "'7'",
+      "out": "77"
+    }
+  ],
+  "l0302-0": [
+    {
+      "input": "'INVOICE'",
+      "out": "INV"
+    },
+    {
+      "input": "'ID'",
+      "out": "ID"
+    },
+    {
+      "input": "''",
+      "out": ""
+    }
+  ],
+  "l0302-1": [
+    {
+      "input": "'<123>'",
+      "out": "321"
+    },
+    {
+      "input": "'[]'",
+      "out": ""
+    },
+    {
+      "input": "'(a)'",
+      "out": "a"
+    }
+  ],
+  "l0302-2": [
+    {
+      "input": "'IN0042'",
+      "out": "IN|0042"
+    },
+    {
+      "input": "'IN123'",
+      "out": "BAD_WIDTH"
+    },
+    {
+      "input": "'IN12345'",
+      "out": "BAD_WIDTH"
+    }
+  ],
+  "l0302-d": [
+    {
+      "input": "'<123>'",
+      "out": "321"
+    },
+    {
+      "input": "'[]'",
+      "out": ""
+    },
+    {
+      "input": "'(a)'",
+      "out": "a"
+    }
+  ],
+  "l0303-0": [
+    {
+      "input": "'   code  '",
+      "out": "[code  ]"
+    },
+    {
+      "input": "' x'",
+      "out": "[x]"
+    },
+    {
+      "input": "'   '",
+      "out": "[]"
+    }
+  ],
+  "l0303-1": [
+    {
+      "input": "' Straße '",
+      "out": "True"
+    },
+    {
+      "input": "'STRASSE'",
+      "out": "True"
+    },
+    {
+      "input": "'Str asse'",
+      "out": "False"
+    }
+  ],
+  "l0303-2": [
+    {
+      "input": "[' in ','  ','Uk']",
+      "out": "['IN', 'UNKNOWN', 'UK']"
+    },
+    {
+      "input": "['a b']",
+      "out": "['A B']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0303-d": [
+    {
+      "input": "' Straße '",
+      "out": "True"
+    },
+    {
+      "input": "'STRASSE'",
+      "out": "True"
+    },
+    {
+      "input": "'Str asse'",
+      "out": "False"
+    }
+  ],
+  "l0304-0": [
+    {
+      "input": "':x'",
+      "out": "True"
+    },
+    {
+      "input": "'abc'",
+      "out": "False"
+    },
+    {
+      "input": "'a:b'",
+      "out": "True"
+    }
+  ],
+  "l0304-1": [
+    {
+      "input": "'=v'",
+      "out": ""
+    },
+    {
+      "input": "'bare'",
+      "out": "bare"
+    },
+    {
+      "input": "'k=v=2'",
+      "out": "k"
+    }
+  ],
+  "l0304-2": [
+    {
+      "input": "'SRC_north-01-old.csv'",
+      "out": "north_01-old.csv"
+    },
+    {
+      "input": "'raw-test.txt'",
+      "out": "IGNORE"
+    },
+    {
+      "input": "'a-SRC_b.csv'",
+      "out": "a_SRC_b.csv"
+    }
+  ],
+  "l0304-d": [
+    {
+      "input": "'=v'",
+      "out": ""
+    },
+    {
+      "input": "'bare'",
+      "out": "bare"
+    },
+    {
+      "input": "'k=v=2'",
+      "out": "k"
+    }
+  ],
+  "l0305-0": [
+    {
+      "input": "'orders'",
+      "out": "Feed: orders"
+    },
+    {
+      "input": "'a b'",
+      "out": "Feed: a b"
+    },
+    {
+      "input": "'0'",
+      "out": "Feed: 0"
+    }
+  ],
+  "l0305-1": [
+    {
+      "input": "12.5",
+      "out": "12.50 seconds"
+    },
+    {
+      "input": "0",
+      "out": "0.00 seconds"
+    },
+    {
+      "input": "3.146",
+      "out": "3.15 seconds"
+    }
+  ],
+  "l0305-2": [
+    {
+      "input": "7",
+      "out": "part-0007.csv"
+    },
+    {
+      "input": "0",
+      "out": "part-0000.csv"
+    },
+    {
+      "input": "12345",
+      "out": "part-12345.csv"
+    }
+  ],
+  "l0305-d": [
+    {
+      "input": "12.5",
+      "out": "12.50 seconds"
+    },
+    {
+      "input": "0",
+      "out": "0.00 seconds"
+    },
+    {
+      "input": "3.146",
+      "out": "3.15 seconds"
+    }
+  ],
+  "l0306-0": [
+    {
+      "input": "'  red   blue '",
+      "out": "red blue"
+    },
+    {
+      "input": "'   '",
+      "out": ""
+    },
+    {
+      "input": "'one'",
+      "out": "one"
+    }
+  ],
+  "l0306-1": [
+    {
+      "input": "'token=a=b'",
+      "out": "['token', 'a=b']"
+    },
+    {
+      "input": "'flag'",
+      "out": "['flag']"
+    },
+    {
+      "input": "'=value'",
+      "out": "['', 'value']"
+    }
+  ],
+  "l0306-2": [
+    {
+      "input": "' 01 | | IN '",
+      "out": "01::IN"
+    },
+    {
+      "input": "'||'",
+      "out": "::"
+    },
+    {
+      "input": "'A|B'",
+      "out": "REJECT"
+    }
+  ],
+  "l0306-d": [
+    {
+      "input": "'token=a=b'",
+      "out": "['token', 'a=b']"
+    },
+    {
+      "input": "'flag'",
+      "out": "['flag']"
+    },
+    {
+      "input": "'=value'",
+      "out": "['', 'value']"
+    }
+  ],
+  "l0307-0": [
+    {
+      "input": "'1,\"Doe, Lee\"'",
+      "out": "['1', 'Doe, Lee']"
+    },
+    {
+      "input": "'007,,'",
+      "out": "['007', '', '']"
+    },
+    {
+      "input": "'\"a\"\"b\",x'",
+      "out": "['a\"b', 'x']"
+    }
+  ],
+  "l0307-1": [
+    {
+      "input": "'a|\"b|c\"|'",
+      "out": "3"
+    },
+    {
+      "input": "'one'",
+      "out": "1"
+    },
+    {
+      "input": "'a||b'",
+      "out": "3"
+    }
+  ],
+  "l0307-2": [
+    {
+      "input": "['01,\"Yu, Li\"','02,','03,x,y']",
+      "out": "['01']"
+    },
+    {
+      "input": "['7,  ','8,Z']",
+      "out": "['8']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0307-d": [
+    {
+      "input": "'a|\"b|c\"|'",
+      "out": "3"
+    },
+    {
+      "input": "'one'",
+      "out": "1"
+    },
+    {
+      "input": "'a||b'",
+      "out": "3"
+    }
+  ],
+  "l0308-0": [
+    {
+      "input": "'café'",
+      "out": "4 5"
+    },
+    {
+      "input": "'abc'",
+      "out": "3 3"
+    },
+    {
+      "input": "''",
+      "out": "0 0"
+    }
+  ],
+  "l0308-1": [
+    {
+      "input": "'Málaga'",
+      "out": "Málaga"
+    },
+    {
+      "input": "'ABC'",
+      "out": "ABC"
+    },
+    {
+      "input": "'Å'",
+      "out": "Å"
+    }
+  ],
+  "l0308-2": [
+    {
+      "input": "['abcd','éé','ééé']",
+      "out": "['abcd', 'éé']"
+    },
+    {
+      "input": "['','🙂','🙂x']",
+      "out": "['', '🙂']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0308-d": [
+    {
+      "input": "'Málaga'",
+      "out": "Málaga"
+    },
+    {
+      "input": "'ABC'",
+      "out": "ABC"
+    },
+    {
+      "input": "'Å'",
+      "out": "Å"
+    }
+  ],
+  "l0309-0": [
+    {
+      "input": "'A012-B7'",
+      "out": "['012', '7']"
+    },
+    {
+      "input": "'none'",
+      "out": "[]"
+    },
+    {
+      "input": "'9 10'",
+      "out": "['9', '10']"
+    }
+  ],
+  "l0309-1": [
+    {
+      "input": "'xAB123'",
+      "out": "False"
+    },
+    {
+      "input": "'AB123'",
+      "out": "True"
+    },
+    {
+      "input": "'AB12'",
+      "out": "False"
+    }
+  ],
+  "l0309-2": [
+    {
+      "input": "'(234) 567-8901'",
+      "out": "2345678901"
+    },
+    {
+      "input": "'12345a67890'",
+      "out": "REJECT"
+    },
+    {
+      "input": "'123'",
+      "out": "REJECT"
+    }
+  ],
+  "l0309-d": [
+    {
+      "input": "'xAB123'",
+      "out": "False"
+    },
+    {
+      "input": "'AB123'",
+      "out": "True"
+    },
+    {
+      "input": "'AB12'",
+      "out": "False"
+    }
+  ],
+  "l0401-0": [
+    {
+      "input": "['a','b']",
+      "out": "['START', 'b']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[1]",
+      "out": "['START']"
+    }
+  ],
+  "l0401-1": [
+    {
+      "input": "['A','B']",
+      "out": "['A', 'B', 'CHECK', 'END']"
+    },
+    {
+      "input": "[]",
+      "out": "['CHECK', 'END']"
+    },
+    {
+      "input": "['END']",
+      "out": "['END', 'CHECK', 'END']"
+    }
+  ],
+  "l0401-2": [
+    {
+      "input": "['H','D','T']",
+      "out": "T\n2"
+    },
+    {
+      "input": "[]",
+      "out": "None\n0"
+    },
+    {
+      "input": "['T']",
+      "out": "T\n0"
+    }
+  ],
+  "l0401-d": [
+    {
+      "input": "['A','B']",
+      "out": "['A', 'B', 'CHECK', 'END']"
+    },
+    {
+      "input": "[]",
+      "out": "['CHECK', 'END']"
+    },
+    {
+      "input": "['END']",
+      "out": "['END', 'CHECK', 'END']"
+    }
+  ],
+  "l0402-0": [
+    {
+      "input": "(4,7)",
+      "out": "28"
+    },
+    {
+      "input": "(1,8)",
+      "out": "8"
+    },
+    {
+      "input": "(0,4)",
+      "out": "0"
+    }
+  ],
+  "l0402-1": [
+    {
+      "input": "['A',2,3]",
+      "out": "A\n[2, 3]"
+    },
+    {
+      "input": "['B']",
+      "out": "B\n[]"
+    },
+    {
+      "input": "[0,'x']",
+      "out": "0\n['x']"
+    }
+  ],
+  "l0402-2": [
+    {
+      "input": "[('01','S'),('02','N')]",
+      "out": "[('S', '01'), ('N', '02')]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('7','A'),('7','A')]",
+      "out": "[('A', '7'), ('A', '7')]"
+    }
+  ],
+  "l0402-d": [
+    {
+      "input": "['A',2,3]",
+      "out": "A\n[2, 3]"
+    },
+    {
+      "input": "['B']",
+      "out": "B\n[]"
+    },
+    {
+      "input": "[0,'x']",
+      "out": "0\n['x']"
+    }
+  ],
+  "l0403-0": [
+    {
+      "input": "[3,2,3,2]",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[5,5]",
+      "out": "1"
+    }
+  ],
+  "l0403-1": [
+    {
+      "input": "[[1,2],[2,3,4]]",
+      "out": "2"
+    },
+    {
+      "input": "[[],[]]",
+      "out": "0"
+    },
+    {
+      "input": "[[9],[]]",
+      "out": "0"
+    }
+  ],
+  "l0403-2": [
+    {
+      "input": "['b','a','b','c','a']",
+      "out": "['b', 'a', 'c']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['x','x']",
+      "out": "['x']"
+    }
+  ],
+  "l0403-d": [
+    {
+      "input": "[[1,2],[2,3,4]]",
+      "out": "2"
+    },
+    {
+      "input": "[[],[]]",
+      "out": "0"
+    },
+    {
+      "input": "[[9],[]]",
+      "out": "0"
+    }
+  ],
+  "l0404-0": [
+    {
+      "input": "{'qty':7}",
+      "out": "14"
+    },
+    {
+      "input": "{'qty':0}",
+      "out": "0"
+    },
+    {
+      "input": "{'qty':-2}",
+      "out": "-4"
+    }
+  ],
+  "l0404-1": [
+    {
+      "input": "{'discount':0}",
+      "out": "0"
+    },
+    {
+      "input": "{}",
+      "out": "10"
+    },
+    {
+      "input": "{'discount':5}",
+      "out": "5"
+    }
+  ],
+  "l0404-2": [
+    {
+      "input": "[{'A':10,'B':0},['B','C','A']]",
+      "out": "[0, 'UNKNOWN', 10]"
+    },
+    {
+      "input": "[{},['X']]",
+      "out": "['UNKNOWN']"
+    },
+    {
+      "input": "[{'A':1},[]]",
+      "out": "[]"
+    }
+  ],
+  "l0404-d": [
+    {
+      "input": "{'discount':0}",
+      "out": "0"
+    },
+    {
+      "input": "{}",
+      "out": "10"
+    },
+    {
+      "input": "{'discount':5}",
+      "out": "5"
+    }
+  ],
+  "l0405-0": [
+    {
+      "input": "{'address':{'city':'Pune'}}",
+      "out": "Pune"
+    },
+    {
+      "input": "{'address':{'city':''}}",
+      "out": ""
+    },
+    {
+      "input": "{'address':{'city':'Leh'}}",
+      "out": "Leh"
+    }
+  ],
+  "l0405-1": [
+    {
+      "input": "{'orders':[{'amount':2},{'amount':3}]}",
+      "out": "5"
+    },
+    {
+      "input": "{'orders':[]}",
+      "out": "0"
+    },
+    {
+      "input": "{'orders':[{'amount':-1}]}",
+      "out": "-1"
+    }
+  ],
+  "l0405-2": [
+    {
+      "input": "[('a','x'),('b','z'),('a','y')]",
+      "out": "{'a': ['x', 'y'], 'b': ['z']}"
+    },
+    {
+      "input": "[]",
+      "out": "{}"
+    },
+    {
+      "input": "[('c','v'),('c','v')]",
+      "out": "{'c': ['v', 'v']}"
+    }
+  ],
+  "l0405-d": [
+    {
+      "input": "{'orders':[{'amount':2},{'amount':3}]}",
+      "out": "5"
+    },
+    {
+      "input": "{'orders':[]}",
+      "out": "0"
+    },
+    {
+      "input": "{'orders':[{'amount':-1}]}",
+      "out": "-1"
+    }
+  ],
+  "l0406-0": [
+    {
+      "input": "[1,4,-3]",
+      "out": "[2, 8, -6]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0]",
+      "out": "[0]"
+    }
+  ],
+  "l0406-1": [
+    {
+      "input": "[-1,4,0]",
+      "out": "[0, 4, 0]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[-5,-5]",
+      "out": "[0, 0]"
+    }
+  ],
+  "l0406-2": [
+    {
+      "input": "[{'id':' ab ','status':'OPEN'},{'id':'x','status':'CLOSED'}]",
+      "out": "['AB']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[{'status':'HOLD','id':'z'}]",
+      "out": "[]"
+    }
+  ],
+  "l0406-d": [
+    {
+      "input": "[-1,4,0]",
+      "out": "[0, 4, 0]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[-5,-5]",
+      "out": "[0, 0]"
+    }
+  ],
+  "l0407-0": [
+    {
+      "input": "[' Pune','PUNE ','']",
+      "out": "1"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "['  ','Leh']",
+      "out": "1"
+    }
+  ],
+  "l0407-1": [
+    {
+      "input": "[('a',1),('A',3)]",
+      "out": "{'A': 3}"
+    },
+    {
+      "input": "[]",
+      "out": "{}"
+    },
+    {
+      "input": "[('x',0),('b',4)]",
+      "out": "{'X': 0, 'B': 4}"
+    }
+  ],
+  "l0407-2": [
+    {
+      "input": "{'a':None,'b':0,'c':''}",
+      "out": "{'src_b': 0, 'src_c': ''}"
+    },
+    {
+      "input": "{}",
+      "out": "{}"
+    },
+    {
+      "input": "{'id':'07'}",
+      "out": "{'src_id': '07'}"
+    }
+  ],
+  "l0407-d": [
+    {
+      "input": "[('a',1),('A',3)]",
+      "out": "{'A': 3}"
+    },
+    {
+      "input": "[]",
+      "out": "{}"
+    },
+    {
+      "input": "[('x',0),('b',4)]",
+      "out": "{'X': 0, 'B': 4}"
+    }
+  ],
+  "l0408-0": [
+    {
+      "input": "[5,2,9]",
+      "out": "[9, 5, 2]\n[5, 2, 9]"
+    },
+    {
+      "input": "[]",
+      "out": "[]\n[]"
+    },
+    {
+      "input": "[1,1]",
+      "out": "[1, 1]\n[1, 1]"
+    }
+  ],
+  "l0408-1": [
+    {
+      "input": "['zz','a','bb','c']",
+      "out": "['a', 'c', 'zz', 'bb']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['x','y']",
+      "out": "['x', 'y']"
+    }
+  ],
+  "l0408-2": [
+    {
+      "input": "[('Z','N'),('A','S'),('B','N')]",
+      "out": "[('B', 'N'), ('Z', 'N'), ('A', 'S')]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('X','S'),('X','S')]",
+      "out": "[('X', 'S'), ('X', 'S')]"
+    }
+  ],
+  "l0408-d": [
+    {
+      "input": "['zz','a','bb','c']",
+      "out": "['a', 'c', 'zz', 'bb']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['x','y']",
+      "out": "['x', 'y']"
+    }
+  ],
+  "l0409-0": [
+    {
+      "input": "[1,2]",
+      "out": "2 True False"
+    },
+    {
+      "input": "[]",
+      "out": "0 True False"
+    },
+    {
+      "input": "[['a']]",
+      "out": "1 True False"
+    }
+  ],
+  "l0409-1": [
+    {
+      "input": "{'tags':['a']}",
+      "out": "['a']\n['a', 'checked']"
+    },
+    {
+      "input": "{'tags':[]}",
+      "out": "[]\n['checked']"
+    },
+    {
+      "input": "{'tags':['checked']}",
+      "out": "['checked']\n['checked', 'checked']"
+    }
+  ],
+  "l0409-2": [
+    {
+      "input": "[{'id':1,'name':'Ali'}]",
+      "out": "[{'id': 1, 'name': 'HIDDEN'}]\n[{'id': 1, 'name': 'Ali'}]"
+    },
+    {
+      "input": "[]",
+      "out": "[]\n[]"
+    },
+    {
+      "input": "[{'name':'','id':0}]",
+      "out": "[{'name': 'HIDDEN', 'id': 0}]\n[{'name': '', 'id': 0}]"
+    }
+  ],
+  "l0409-d": [
+    {
+      "input": "{'tags':['a']}",
+      "out": "['a']\n['a', 'checked']"
+    },
+    {
+      "input": "{'tags':[]}",
+      "out": "[]\n['checked']"
+    },
+    {
+      "input": "{'tags':['checked']}",
+      "out": "['checked']\n['checked', 'checked']"
+    }
+  ],
+  "l0410-0": [
+    {
+      "input": "['OK','ERR','OK']",
+      "out": "{'OK': 2, 'ERR': 1}"
+    },
+    {
+      "input": "[]",
+      "out": "{}"
+    },
+    {
+      "input": "['X']",
+      "out": "{'X': 1}"
+    }
+  ],
+  "l0410-1": [
+    {
+      "input": "[('A',3),('B',2),('A',-1)]",
+      "out": "{'A': 2, 'B': 2}"
+    },
+    {
+      "input": "[]",
+      "out": "{}"
+    },
+    {
+      "input": "[('A',0)]",
+      "out": "{'A': 0}"
+    }
+  ],
+  "l0410-2": [
+    {
+      "input": "[9,1,9,1,9]",
+      "out": "[1, 9]"
+    },
+    {
+      "input": "[2,3]",
+      "out": "[]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    }
+  ],
+  "l0410-d": [
+    {
+      "input": "[('A',3),('B',2),('A',-1)]",
+      "out": "{'A': 2, 'B': 2}"
+    },
+    {
+      "input": "[]",
+      "out": "{}"
+    },
+    {
+      "input": "[('A',0)]",
+      "out": "{'A': 0}"
+    }
+  ],
+  "l0411-0": [
+    {
+      "input": "('P1',35)",
+      "out": "35"
+    },
+    {
+      "input": "('P2',0)",
+      "out": "0"
+    },
+    {
+      "input": "('X',-2)",
+      "out": "-2"
+    }
+  ],
+  "l0411-1": [
+    {
+      "input": "['a','b','c']",
+      "out": "['b', 'c']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0]",
+      "out": "[]"
+    }
+  ],
+  "l0411-2": [
+    {
+      "input": "[(1,'A'),(2,'B'),(3,'C'),(4,'D')]",
+      "out": "['B', 'C', 'D']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[(8,'X')]",
+      "out": "['X']"
+    }
+  ],
+  "l0411-d": [
+    {
+      "input": "['a','b','c']",
+      "out": "['b', 'c']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0]",
+      "out": "[]"
+    }
+  ],
+  "l0501-0": [
+    {
+      "input": "3",
+      "out": "180"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "24",
+      "out": "1440"
+    }
+  ],
+  "l0501-1": [
+    {
+      "input": "['  ',' a ','b']",
+      "out": "a"
+    },
+    {
+      "input": "[]",
+      "out": "None"
+    },
+    {
+      "input": "[' ','']",
+      "out": "None"
+    }
+  ],
+  "l0501-2": [
+    {
+      "input": "[' ab ',None,'  ']",
+      "out": "['AB', None, None]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['0','X']",
+      "out": "['0', 'X']"
+    }
+  ],
+  "l0501-d": [
+    {
+      "input": "['  ',' a ','b']",
+      "out": "a"
+    },
+    {
+      "input": "[]",
+      "out": "None"
+    },
+    {
+      "input": "[' ','']",
+      "out": "None"
+    }
+  ],
+  "l0502-0": [
+    {
+      "input": "3",
+      "out": "9 27"
+    },
+    {
+      "input": "0",
+      "out": "0 0"
+    },
+    {
+      "input": "-2",
+      "out": "4 -8"
+    }
+  ],
+  "l0502-1": [
+    {
+      "input": "'OPEN'",
+      "out": "['OPEN']\n['END']"
+    },
+    {
+      "input": "''",
+      "out": "['']\n['END']"
+    },
+    {
+      "input": "'END'",
+      "out": "['END']\n['END']"
+    }
+  ],
+  "l0502-2": [
+    {
+      "input": "['A','12']",
+      "out": "A,12\nROW:A|12"
+    },
+    {
+      "input": "[]",
+      "out": "\nROW:"
+    },
+    {
+      "input": "['','B','']",
+      "out": ",B,\nROW:|B|"
+    }
+  ],
+  "l0502-d": [
+    {
+      "input": "'OPEN'",
+      "out": "['OPEN']\n['END']"
+    },
+    {
+      "input": "''",
+      "out": "['']\n['END']"
+    },
+    {
+      "input": "'END'",
+      "out": "['END']\n['END']"
+    }
+  ],
+  "l0503-0": [
+    {
+      "input": "'INV123'",
+      "out": "123"
+    },
+    {
+      "input": "'A'",
+      "out": "A"
+    },
+    {
+      "input": "''",
+      "out": ""
+    }
+  ],
+  "l0503-1": [
+    {
+      "input": "'27'",
+      "out": "00027"
+    },
+    {
+      "input": "''",
+      "out": "00000"
+    },
+    {
+      "input": "'123456'",
+      "out": "123456"
+    }
+  ],
+  "l0503-2": [
+    {
+      "input": "[9,10,19,20]",
+      "out": "[False, True, True, False]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[10]",
+      "out": "[True]"
+    }
+  ],
+  "l0503-d": [
+    {
+      "input": "'27'",
+      "out": "00027"
+    },
+    {
+      "input": "''",
+      "out": "00000"
+    },
+    {
+      "input": "'123456'",
+      "out": "123456"
+    }
+  ],
+  "l0504-0": [
+    {
+      "input": "['A','B']",
+      "out": "('A', 'B')"
+    },
+    {
+      "input": "[]",
+      "out": "()"
+    },
+    {
+      "input": "['X']",
+      "out": "('X',)"
+    }
+  ],
+  "l0504-1": [
+    {
+      "input": "{'z':1,'a':2}",
+      "out": "['a', 'z']"
+    },
+    {
+      "input": "{}",
+      "out": "[]"
+    },
+    {
+      "input": "{'code':'007'}",
+      "out": "['code']"
+    }
+  ],
+  "l0504-2": [
+    {
+      "input": "[[4,6],{'source':'inbox'}]",
+      "out": "10 inbox"
+    },
+    {
+      "input": "[[],{}]",
+      "out": "0 local"
+    },
+    {
+      "input": "[[0,3],{'day':2}]",
+      "out": "3 local"
+    }
+  ],
+  "l0504-d": [
+    {
+      "input": "{'z':1,'a':2}",
+      "out": "['a', 'z']"
+    },
+    {
+      "input": "{}",
+      "out": "[]"
+    },
+    {
+      "input": "{'code':'007'}",
+      "out": "['code']"
+    }
+  ],
+  "l0505-0": [
+    {
+      "input": "3",
+      "out": "4 3"
+    },
+    {
+      "input": "0",
+      "out": "1 0"
+    },
+    {
+      "input": "-1",
+      "out": "0 -1"
+    }
+  ],
+  "l0505-1": [
+    {
+      "input": "10",
+      "out": "13 3"
+    },
+    {
+      "input": "0",
+      "out": "3 3"
+    },
+    {
+      "input": "-3",
+      "out": "0 3"
+    }
+  ],
+  "l0505-2": [
+    {
+      "input": "[[1,2],[5],[]]",
+      "out": "[3, 5, 0]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[[-1,1],[-3]]",
+      "out": "[0, -3]"
+    }
+  ],
+  "l0505-d": [
+    {
+      "input": "10",
+      "out": "13 3"
+    },
+    {
+      "input": "0",
+      "out": "3 3"
+    },
+    {
+      "input": "-3",
+      "out": "0 3"
+    }
+  ],
+  "l0506-0": [
+    {
+      "input": "[-4,2,-2,0]",
+      "out": "[0, 2, -2, -4]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[-1,1]",
+      "out": "[-1, 1]"
+    }
+  ],
+  "l0506-1": [
+    {
+      "input": "[('Z',7),('A',7),('B',8)]",
+      "out": "[('B', 8), ('A', 7), ('Z', 7)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('N',-2),('A',0)]",
+      "out": "[('A', 0), ('N', -2)]"
+    }
+  ],
+  "l0506-2": [
+    {
+      "input": "['AB-1','ZZ','Cat-12-x']",
+      "out": "['ab', 'zz', 'cat']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['-A','z-']",
+      "out": "['', 'z']"
+    }
+  ],
+  "l0506-d": [
+    {
+      "input": "[('Z',7),('A',7),('B',8)]",
+      "out": "[('B', 8), ('A', 7), ('Z', 7)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('N',-2),('A',0)]",
+      "out": "[('A', 0), ('N', -2)]"
+    }
+  ],
+  "l0507-0": [
+    {
+      "input": "['01','-3','0']",
+      "out": "[1, -3, 0]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[' 5 ']",
+      "out": "[5]"
+    }
+  ],
+  "l0507-1": [
+    {
+      "input": "[-2,0,3,4]",
+      "out": "[-2, 0, 4]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[1,3]",
+      "out": "[]"
+    }
+  ],
+  "l0507-2": [
+    {
+      "input": "[(5,1),(2,4)]",
+      "out": "(7, 5)"
+    },
+    {
+      "input": "[]",
+      "out": "(0, 0)"
+    },
+    {
+      "input": "[(0,3)]",
+      "out": "(0, 3)"
+    }
+  ],
+  "l0507-d": [
+    {
+      "input": "[-2,0,3,4]",
+      "out": "[-2, 0, 4]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[1,3]",
+      "out": "[]"
+    }
+  ],
+  "l0508-0": [
+    {
+      "input": "4",
+      "out": "10"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "1",
+      "out": "1"
+    }
+  ],
+  "l0508-1": [
+    {
+      "input": "100",
+      "out": "3"
+    },
+    {
+      "input": "0",
+      "out": "1"
+    },
+    {
+      "input": "7",
+      "out": "1"
+    }
+  ],
+  "l0508-2": [
+    {
+      "input": "[4,[1,2],[]]",
+      "out": "7"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[[[7]],3]",
+      "out": "10"
+    }
+  ],
+  "l0508-d": [
+    {
+      "input": "100",
+      "out": "3"
+    },
+    {
+      "input": "0",
+      "out": "1"
+    },
+    {
+      "input": "7",
+      "out": "1"
+    }
+  ],
+  "l0509-0": [
+    {
+      "input": "7",
+      "out": "21"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "-3",
+      "out": "-9"
+    }
+  ],
+  "l0509-1": [
+    {
+      "input": "[9,10,11]",
+      "out": "[False, True, True]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[10]",
+      "out": "[True]"
+    }
+  ],
+  "l0509-2": [
+    {
+      "input": "[[5,-1],[2,3]]",
+      "out": "[5, 4]\n[2, 5]"
+    },
+    {
+      "input": "[[],[1]]",
+      "out": "[]\n[1]"
+    },
+    {
+      "input": "[[0],[]]",
+      "out": "[0]\n[]"
+    }
+  ],
+  "l0509-d": [
+    {
+      "input": "[9,10,11]",
+      "out": "[False, True, True]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[10]",
+      "out": "[True]"
+    }
+  ],
+  "l0510-0": [
+    {
+      "input": "'ok'",
+      "out": "[OK]"
+    },
+    {
+      "input": "''",
+      "out": "[]"
+    },
+    {
+      "input": "'X1'",
+      "out": "[X1]"
+    }
+  ],
+  "l0510-1": [
+    {
+      "input": "6",
+      "out": "BEGIN\n12"
+    },
+    {
+      "input": "0",
+      "out": "BEGIN\n0"
+    },
+    {
+      "input": "-4",
+      "out": "BEGIN\n-8"
+    }
+  ],
+  "l0510-2": [
+    {
+      "input": "' 09 '",
+      "out": "label\nID-09"
+    },
+    {
+      "input": "''",
+      "out": "label\nID-"
+    },
+    {
+      "input": "'A B'",
+      "out": "label\nID-A B"
+    }
+  ],
+  "l0510-d": [
+    {
+      "input": "6",
+      "out": "BEGIN\n12"
+    },
+    {
+      "input": "0",
+      "out": "BEGIN\n0"
+    },
+    {
+      "input": "-4",
+      "out": "BEGIN\n-8"
+    }
+  ],
+  "l0511-0": [
+    {
+      "input": "8",
+      "out": "Double a minute count.\n16"
+    },
+    {
+      "input": "0",
+      "out": "Double a minute count.\n0"
+    },
+    {
+      "input": "1",
+      "out": "Double a minute count.\n2"
+    }
+  ],
+  "l0511-1": [
+    {
+      "input": "'007'",
+      "out": "7"
+    },
+    {
+      "input": "None",
+      "out": "None"
+    },
+    {
+      "input": "'  '",
+      "out": "None"
+    }
+  ],
+  "l0511-2": [
+    {
+      "input": "[{'id':' 07 ','region':' in ','skip':'x'}]",
+      "out": "[{'id': '07', 'region': 'IN'}]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[{'id':'0','region':'uk'}]",
+      "out": "[{'id': '0', 'region': 'UK'}]"
+    }
+  ],
+  "l0511-d": [
+    {
+      "input": "'007'",
+      "out": "7"
+    },
+    {
+      "input": "None",
+      "out": "None"
+    },
+    {
+      "input": "'  '",
+      "out": "None"
+    }
+  ],
+  "l0601-0": [
+    {
+      "input": "'A\\nB\\n'",
+      "out": "4"
+    },
+    {
+      "input": "''",
+      "out": "0"
+    },
+    {
+      "input": "'naïve'",
+      "out": "5"
+    }
+  ],
+  "l0601-1": [
+    {
+      "input": "'abc\\ndef\\n'",
+      "out": "abc\n4"
+    },
+    {
+      "input": "''",
+      "out": "\n0"
+    },
+    {
+      "input": "'x'",
+      "out": "x\n0"
+    }
+  ],
+  "l0601-2": [
+    {
+      "input": "'LOAD'",
+      "out": "LOAD!"
+    },
+    {
+      "input": "''",
+      "out": "!"
+    },
+    {
+      "input": "'Chloé'",
+      "out": "Chloé!"
+    }
+  ],
+  "l0601-d": [
+    {
+      "input": "'abc\\ndef\\n'",
+      "out": "abc\n4"
+    },
+    {
+      "input": "''",
+      "out": "\n0"
+    },
+    {
+      "input": "'x'",
+      "out": "x\n0"
+    }
+  ],
+  "l0602-0": [
+    {
+      "input": "'a/b.csv'",
+      "out": "b.csv b"
+    },
+    {
+      "input": "'report'",
+      "out": "report report"
+    },
+    {
+      "input": "'raw/sales.csv.gz'",
+      "out": "sales.csv.gz sales.csv"
+    }
+  ],
+  "l0602-1": [
+    {
+      "input": "['z.csv','sub/a.csv','b.csv']",
+      "out": "['b.csv', 'z.csv']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['x.txt','a.CSV']",
+      "out": "[]"
+    }
+  ],
+  "l0602-2": [
+    {
+      "input": "['b.txt','a.txt','c.csv']",
+      "out": "['a.txt', 'b.txt']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['done.ok']",
+      "out": "[]"
+    }
+  ],
+  "l0602-d": [
+    {
+      "input": "['z.csv','sub/a.csv','b.csv']",
+      "out": "['b.csv', 'z.csv']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['x.txt','a.CSV']",
+      "out": "[]"
+    }
+  ],
+  "l0603-0": [
+    {
+      "input": "'id,units\\nA,2'",
+      "out": "True"
+    },
+    {
+      "input": "'units,id'",
+      "out": "False"
+    },
+    {
+      "input": "''",
+      "out": "False"
+    }
+  ],
+  "l0603-1": [
+    {
+      "input": "'id|units\\nA|4\\nB|-1'",
+      "out": "3"
+    },
+    {
+      "input": "'id|units\\n'",
+      "out": "0"
+    },
+    {
+      "input": "'units|id\\n8|\"A|B\"'",
+      "out": "8"
+    }
+  ],
+  "l0603-2": [
+    {
+      "input": "[('01','A,B'),('02','C')]",
+      "out": "[{'id': '01', 'label': 'A,B'}, {'id': '02', 'label': 'C'}]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('5','Say \"hi\"')]",
+      "out": "[{'id': '5', 'label': 'Say \"hi\"'}]"
+    }
+  ],
+  "l0603-d": [
+    {
+      "input": "'id|units\\nA|4\\nB|-1'",
+      "out": "3"
+    },
+    {
+      "input": "'id|units\\n'",
+      "out": "0"
+    },
+    {
+      "input": "'units|id\\n8|\"A|B\"'",
+      "out": "8"
+    }
+  ],
+  "l0604-0": [
+    {
+      "input": "'[1,null,2]'",
+      "out": "3"
+    },
+    {
+      "input": "'[]'",
+      "out": "0"
+    },
+    {
+      "input": "'[{\"id\":\"7\"}]'",
+      "out": "1"
+    }
+  ],
+  "l0604-1": [
+    {
+      "input": "'{\"users\":[{\"id\":4,\"active\":true},{\"id\":5}]}'",
+      "out": "[4]"
+    },
+    {
+      "input": "'{\"users\":[]}'",
+      "out": "[]"
+    },
+    {
+      "input": "'{\"users\":[{\"id\":1,\"active\":false}]}'",
+      "out": "[]"
+    }
+  ],
+  "l0604-2": [
+    {
+      "input": "'<batch><item id=\"a\">4</item></batch>' ",
+      "out": "[('a', 4)]"
+    },
+    {
+      "input": "'<batch/>' ",
+      "out": "[]"
+    },
+    {
+      "input": "'<batch><item id=\"b\">0</item><note>1</note></batch>'",
+      "out": "[('b', 0)]"
+    }
+  ],
+  "l0604-d": [
+    {
+      "input": "'{\"users\":[{\"id\":4,\"active\":true},{\"id\":5}]}'",
+      "out": "[4]"
+    },
+    {
+      "input": "'{\"users\":[]}'",
+      "out": "[]"
+    },
+    {
+      "input": "'{\"users\":[{\"id\":1,\"active\":false}]}'",
+      "out": "[]"
+    }
+  ],
+  "l0605-0": [
+    {
+      "input": "'NY 003'",
+      "out": "NY 3"
+    },
+    {
+      "input": "' LA000'",
+      "out": "LA 0"
+    },
+    {
+      "input": "'ABC999'",
+      "out": "ABC 999"
+    }
+  ],
+  "l0605-1": [
+    {
+      "input": "['ABC005','X','ABC00-']",
+      "out": "[2, 3]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['DEF１２３','XXX0010']",
+      "out": "[1, 2]"
+    }
+  ],
+  "l0605-2": [
+    {
+      "input": "'AA 001\\nSHORT\\nBBB020'",
+      "out": "['AA 001', 'BBB020']\n['WIDTH:SHORT']"
+    },
+    {
+      "input": "''",
+      "out": "[]\n[]"
+    },
+    {
+      "input": "'X\\nABCDE'",
+      "out": "[]\n['WIDTH:X', 'WIDTH:ABCDE']"
+    }
+  ],
+  "l0605-d": [
+    {
+      "input": "['ABC005','X','ABC00-']",
+      "out": "[2, 3]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['DEF１２３','XXX0010']",
+      "out": "[1, 2]"
+    }
+  ],
+  "l0606-0": [
+    {
+      "input": "['H1','A']",
+      "out": "True"
+    },
+    {
+      "input": "[]",
+      "out": "False"
+    },
+    {
+      "input": "['H2']",
+      "out": "False"
+    }
+  ],
+  "l0606-1": [
+    {
+      "input": "['H','A','B','T2']",
+      "out": "True"
+    },
+    {
+      "input": "['H','T0']",
+      "out": "True"
+    },
+    {
+      "input": "['H','A','T3']",
+      "out": "False"
+    }
+  ],
+  "l0606-2": [
+    {
+      "input": "(3,['A','R','A'])",
+      "out": "2 1 True"
+    },
+    {
+      "input": "(0,[])",
+      "out": "0 0 True"
+    },
+    {
+      "input": "(1,['A','X'])",
+      "out": "1 0 False"
+    }
+  ],
+  "l0606-d": [
+    {
+      "input": "['H','A','B','T2']",
+      "out": "True"
+    },
+    {
+      "input": "['H','T0']",
+      "out": "True"
+    },
+    {
+      "input": "['H','A','T3']",
+      "out": "False"
+    }
+  ],
+  "l0607-0": [
+    {
+      "input": "'A\\n  \\nB\\n'",
+      "out": "2"
+    },
+    {
+      "input": "''",
+      "out": "0"
+    },
+    {
+      "input": "'\\nX'",
+      "out": "1"
+    }
+  ],
+  "l0607-1": [
+    {
+      "input": "'10\\n-3\\n4'",
+      "out": "11"
+    },
+    {
+      "input": "''",
+      "out": "0"
+    },
+    {
+      "input": "'0\\n40\\n'",
+      "out": "40"
+    }
+  ],
+  "l0607-2": [
+    {
+      "input": "{'a.csv':'a\\nb','note':'n'}",
+      "out": "2"
+    },
+    {
+      "input": "{}",
+      "out": "0"
+    },
+    {
+      "input": "{'a.csv':'','b.csv':'x\\n'}",
+      "out": "1"
+    }
+  ],
+  "l0607-d": [
+    {
+      "input": "'10\\n-3\\n4'",
+      "out": "11"
+    },
+    {
+      "input": "''",
+      "out": "0"
+    },
+    {
+      "input": "'0\\n40\\n'",
+      "out": "40"
+    }
+  ],
+  "l0608-0": [
+    {
+      "input": "'day.csv'",
+      "out": "day.csv.part"
+    },
+    {
+      "input": "'batch'",
+      "out": "batch.part"
+    },
+    {
+      "input": "'v1.tar.gz'",
+      "out": "v1.tar.gz.part"
+    }
+  ],
+  "l0608-1": [
+    {
+      "input": "'XYZ'",
+      "out": "False 3"
+    },
+    {
+      "input": "''",
+      "out": "False 0"
+    },
+    {
+      "input": "'ábc'",
+      "out": "False 3"
+    }
+  ],
+  "l0608-2": [
+    {
+      "input": "(2,['A','B'])",
+      "out": "'A,B'"
+    },
+    {
+      "input": "(1,[])",
+      "out": "'OLD'"
+    },
+    {
+      "input": "(0,[])",
+      "out": "''"
+    }
+  ],
+  "l0608-d": [
+    {
+      "input": "'XYZ'",
+      "out": "False 3"
+    },
+    {
+      "input": "''",
+      "out": "False 0"
+    },
+    {
+      "input": "'ábc'",
+      "out": "False 3"
+    }
+  ],
+  "l0701-0": [
+    {
+      "input": "' 09 '",
+      "out": "str ' 09 '"
+    },
+    {
+      "input": "9",
+      "out": "int 9"
+    },
+    {
+      "input": "None",
+      "out": "NoneType None"
+    }
+  ],
+  "l0701-1": [
+    {
+      "input": "[0,1,None]",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[None,0,0]",
+      "out": "2"
+    }
+  ],
+  "l0701-2": [
+    {
+      "input": "(['A','B'],['A',' B'])",
+      "out": "2 'B' ' B'"
+    },
+    {
+      "input": "([],[])",
+      "out": "MATCH"
+    },
+    {
+      "input": "([0],['0'])",
+      "out": "1 0 '0'"
+    }
+  ],
+  "l0701-d": [
+    {
+      "input": "[0,1,None]",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[None,0,0]",
+      "out": "2"
+    }
+  ],
+  "l0702-0": [
+    {
+      "input": "'007'",
+      "out": "7"
+    },
+    {
+      "input": "'1.5'",
+      "out": "INVALID"
+    },
+    {
+      "input": "''",
+      "out": "INVALID"
+    }
+  ],
+  "l0702-1": [
+    {
+      "input": "(7,2)",
+      "out": "3\nEND"
+    },
+    {
+      "input": "(4,0)",
+      "out": "ZERO\nEND"
+    },
+    {
+      "input": "(-3,2)",
+      "out": "-2\nEND"
+    }
+  ],
+  "l0702-2": [
+    {
+      "input": "['7',None,'bad','-2']",
+      "out": "[7, -2] 2"
+    },
+    {
+      "input": "[]",
+      "out": "[] 0"
+    },
+    {
+      "input": "[None,'']",
+      "out": "[] 2"
+    }
+  ],
+  "l0702-d": [
+    {
+      "input": "(7,2)",
+      "out": "3\nEND"
+    },
+    {
+      "input": "(4,0)",
+      "out": "ZERO\nEND"
+    },
+    {
+      "input": "(-3,2)",
+      "out": "-2\nEND"
+    }
+  ],
+  "l0703-0": [
+    {
+      "input": "4",
+      "out": "4"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "-2",
+      "out": "NEG"
+    }
+  ],
+  "l0703-1": [
+    {
+      "input": "' A '",
+      "out": "A"
+    },
+    {
+      "input": "' '",
+      "out": "BAD_KEY"
+    },
+    {
+      "input": "''",
+      "out": "BAD_KEY"
+    }
+  ],
+  "l0703-2": [
+    {
+      "input": "'007'",
+      "out": "7"
+    },
+    {
+      "input": "'n/a'",
+      "out": "AmountError ValueError"
+    },
+    {
+      "input": "'-3'",
+      "out": "-3"
+    }
+  ],
+  "l0703-d": [
+    {
+      "input": "' A '",
+      "out": "A"
+    },
+    {
+      "input": "' '",
+      "out": "BAD_KEY"
+    },
+    {
+      "input": "''",
+      "out": "BAD_KEY"
+    }
+  ],
+  "l0704-0": [
+    {
+      "input": "5",
+      "out": "OK"
+    },
+    {
+      "input": "0",
+      "out": "OK"
+    },
+    {
+      "input": "-1",
+      "out": "NEGATIVE"
+    }
+  ],
+  "l0704-1": [
+    {
+      "input": "(5,4,1)",
+      "out": "OK"
+    },
+    {
+      "input": "(2,1,0)",
+      "out": "GAP 1"
+    },
+    {
+      "input": "(1,2,0)",
+      "out": "GAP -1"
+    }
+  ],
+  "l0704-2": [
+    {
+      "input": "([1,1,2],[2,1,1])",
+      "out": "True"
+    },
+    {
+      "input": "([],[])",
+      "out": "True"
+    },
+    {
+      "input": "([1,1,2],[1,2,2])",
+      "out": "False"
+    }
+  ],
+  "l0704-d": [
+    {
+      "input": "(5,4,1)",
+      "out": "OK"
+    },
+    {
+      "input": "(2,1,0)",
+      "out": "GAP 1"
+    },
+    {
+      "input": "(1,2,0)",
+      "out": "GAP -1"
+    }
+  ],
+  "l0705-0": [
+    {
+      "input": "' A '",
+      "out": "' A ' 'A'"
+    },
+    {
+      "input": "''",
+      "out": "'' ''"
+    },
+    {
+      "input": "'\\tOK'",
+      "out": "'\\tOK' 'OK'"
+    }
+  ],
+  "l0705-1": [
+    {
+      "input": "[3,-1,4]",
+      "out": "[(0, 3), (3, 2), (2, 6)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0,-2]",
+      "out": "[(0, 0), (0, -2)]"
+    }
+  ],
+  "l0705-2": [
+    {
+      "input": "(5,[-3,-4,7])",
+      "out": "2"
+    },
+    {
+      "input": "(0,[])",
+      "out": "CLEAR"
+    },
+    {
+      "input": "(3,[-3,0])",
+      "out": "CLEAR"
+    }
+  ],
+  "l0705-d": [
+    {
+      "input": "[3,-1,4]",
+      "out": "[(0, 3), (3, 2), (2, 6)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0,-2]",
+      "out": "[(0, 0), (0, -2)]"
+    }
+  ],
+  "l0706-0": [
+    {
+      "input": "'WARNING'",
+      "out": "30"
+    },
+    {
+      "input": "'DEBUG'",
+      "out": "10"
+    },
+    {
+      "input": "'ERROR'",
+      "out": "40"
+    }
+  ],
+  "l0706-1": [
+    {
+      "input": "('start','late')",
+      "out": "late"
+    },
+    {
+      "input": "('info','retry 2')",
+      "out": "retry 2"
+    },
+    {
+      "input": "('quiet','zero rows')",
+      "out": "zero rows"
+    }
+  ],
+  "l0706-2": [
+    {
+      "input": "('A1',20)",
+      "out": "INFO run=A1 rows=20"
+    },
+    {
+      "input": "('B',0)",
+      "out": "INFO run=B rows=0"
+    },
+    {
+      "input": "('C3',1)",
+      "out": "INFO run=C3 rows=1"
+    }
+  ],
+  "l0706-d": [
+    {
+      "input": "('start','late')",
+      "out": "late"
+    },
+    {
+      "input": "('info','retry 2')",
+      "out": "retry 2"
+    },
+    {
+      "input": "('quiet','zero rows')",
+      "out": "zero rows"
+    }
+  ],
+  "l0707-0": [
+    {
+      "input": "'busy'",
+      "out": "TRANSIENT"
+    },
+    {
+      "input": "'bad value'",
+      "out": "REJECT"
+    },
+    {
+      "input": "'ok'",
+      "out": "OK"
+    }
+  ],
+  "l0707-1": [
+    {
+      "input": "['timeout','ok','bad']",
+      "out": "2 ok"
+    },
+    {
+      "input": "['timeout','timeout','timeout','ok']",
+      "out": "3 timeout"
+    },
+    {
+      "input": "['invalid','ok']",
+      "out": "1 invalid"
+    }
+  ],
+  "l0707-2": [
+    {
+      "input": "['x','-1','0']",
+      "out": "[(1, 'FORMAT'), (2, 'RANGE')]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['-3','4','bad']",
+      "out": "[(1, 'RANGE'), (3, 'FORMAT')]"
+    }
+  ],
+  "l0707-d": [
+    {
+      "input": "['timeout','ok','bad']",
+      "out": "2 ok"
+    },
+    {
+      "input": "['timeout','timeout','timeout','ok']",
+      "out": "3 timeout"
+    },
+    {
+      "input": "['invalid','ok']",
+      "out": "1 invalid"
+    }
+  ],
+  "l0708-0": [
+    {
+      "input": "{'rows':0}",
+      "out": "0"
+    },
+    {
+      "input": "{}",
+      "out": "UNKNOWN"
+    },
+    {
+      "input": "{'rows':17}",
+      "out": "17"
+    }
+  ],
+  "l0708-1": [
+    {
+      "input": "('A',[('B','read','ERROR'),('A','map','ERROR'),('A','load','ERROR')])",
+      "out": "map"
+    },
+    {
+      "input": "('B',[])",
+      "out": "CLEAR"
+    },
+    {
+      "input": "('Q',[('Q','read','OK')])",
+      "out": "CLEAR"
+    }
+  ],
+  "l0708-2": [
+    {
+      "input": "(5,5,True)",
+      "out": "COMPLETE"
+    },
+    {
+      "input": "(8,0,False)",
+      "out": "SAFE_RETRY"
+    },
+    {
+      "input": "(4,2,False)",
+      "out": "INVESTIGATE"
+    }
+  ],
+  "l0708-d": [
+    {
+      "input": "('A',[('B','read','ERROR'),('A','map','ERROR'),('A','load','ERROR')])",
+      "out": "map"
+    },
+    {
+      "input": "('B',[])",
+      "out": "CLEAR"
+    },
+    {
+      "input": "('Q',[('Q','read','OK')])",
+      "out": "CLEAR"
+    }
+  ],
+  "l0801-0": [
+    {
+      "input": "'JAN'",
+      "out": "JAN"
+    },
+    {
+      "input": "'batch 2'",
+      "out": "batch 2"
+    },
+    {
+      "input": "''",
+      "out": ""
+    }
+  ],
+  "l0801-1": [
+    {
+      "input": "[2,5,-1]",
+      "out": "6"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[3,-3]",
+      "out": "0"
+    }
+  ],
+  "l0801-2": [
+    {
+      "input": "[(2,9),(3,4)]",
+      "out": "[18, 12]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[(0,10),(-1,5)]",
+      "out": "[0, -5]"
+    }
+  ],
+  "l0801-d": [
+    {
+      "input": "[2,5,-1]",
+      "out": "6"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[3,-3]",
+      "out": "0"
+    }
+  ],
+  "l0802-0": [
+    {
+      "input": "'|'",
+      "out": "| ,"
+    },
+    {
+      "input": "':'",
+      "out": ": ,"
+    },
+    {
+      "input": "','",
+      "out": ", ,"
+    }
+  ],
+  "l0802-1": [
+    {
+      "input": "[1,2]",
+      "out": "[1, 2] []"
+    },
+    {
+      "input": "[]",
+      "out": "[] []"
+    },
+    {
+      "input": "['A']",
+      "out": "['A'] []"
+    }
+  ],
+  "l0802-2": [
+    {
+      "input": "['N','S','N']",
+      "out": "[('N', 2), ('S', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['B','A']",
+      "out": "[('A', 1), ('B', 1)]"
+    }
+  ],
+  "l0802-d": [
+    {
+      "input": "[1,2]",
+      "out": "[1, 2] []"
+    },
+    {
+      "input": "[]",
+      "out": "[] []"
+    },
+    {
+      "input": "['A']",
+      "out": "['A'] []"
+    }
+  ],
+  "l0803-0": [
+    {
+      "input": "' de '",
+      "out": "DE"
+    },
+    {
+      "input": "''",
+      "out": ""
+    },
+    {
+      "input": "'a-1'",
+      "out": "A-1"
+    }
+  ],
+  "l0803-1": [
+    {
+      "input": "'004'",
+      "out": "4"
+    },
+    {
+      "input": "'-7'",
+      "out": "-7"
+    },
+    {
+      "input": "' 0 '",
+      "out": "0"
+    }
+  ],
+  "l0803-2": [
+    {
+      "input": "[' A |03','B|4']",
+      "out": "[('A', 3), ('B', 4)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[' 01|-1']",
+      "out": "[('01', -1)]"
+    }
+  ],
+  "l0803-d": [
+    {
+      "input": "'004'",
+      "out": "4"
+    },
+    {
+      "input": "'-7'",
+      "out": "-7"
+    },
+    {
+      "input": "' 0 '",
+      "out": "0"
+    }
+  ],
+  "l0804-0": [
+    {
+      "input": "(10,4)",
+      "out": "6"
+    },
+    {
+      "input": "(0,0)",
+      "out": "0"
+    },
+    {
+      "input": "(1,3)",
+      "out": "-2"
+    }
+  ],
+  "l0804-1": [
+    {
+      "input": "8",
+      "out": "8"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "-4",
+      "out": "0"
+    }
+  ],
+  "l0804-2": [
+    {
+      "input": "(2,1)",
+      "out": "66.7"
+    },
+    {
+      "input": "(0,0)",
+      "out": "NA"
+    },
+    {
+      "input": "(0,9)",
+      "out": "0.0"
+    }
+  ],
+  "l0804-d": [
+    {
+      "input": "8",
+      "out": "8"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "-4",
+      "out": "0"
+    }
+  ],
+  "l0805-0": [
+    {
+      "input": "' a '",
+      "out": "'a'"
+    },
+    {
+      "input": "' '",
+      "out": "''"
+    },
+    {
+      "input": "'key'",
+      "out": "'key'"
+    }
+  ],
+  "l0805-1": [
+    {
+      "input": "' abc '",
+      "out": "'ABC'"
+    },
+    {
+      "input": "' x y '",
+      "out": "'X Y'"
+    },
+    {
+      "input": "''",
+      "out": "''"
+    }
+  ],
+  "l0805-2": [
+    {
+      "input": "'ABCD'",
+      "out": "[True, True]"
+    },
+    {
+      "input": "'    '",
+      "out": "[False, True]"
+    },
+    {
+      "input": "'X'",
+      "out": "[True, False]"
+    }
+  ],
+  "l0805-d": [
+    {
+      "input": "' abc '",
+      "out": "'ABC'"
+    },
+    {
+      "input": "' x y '",
+      "out": "'X Y'"
+    },
+    {
+      "input": "''",
+      "out": "''"
+    }
+  ],
+  "l0806-0": [
+    {
+      "input": "('A',2)",
+      "out": "A 2"
+    },
+    {
+      "input": "('01',0)",
+      "out": "01 0"
+    },
+    {
+      "input": "('R',-3)",
+      "out": "R -3"
+    }
+  ],
+  "l0806-1": [
+    {
+      "input": "[1,2]",
+      "out": "Batch[2] 2"
+    },
+    {
+      "input": "[]",
+      "out": "Batch[0] 0"
+    },
+    {
+      "input": "['x']",
+      "out": "Batch[1] 1"
+    }
+  ],
+  "l0806-2": [
+    {
+      "input": "[('01','X'),('01','X'),('01','Y')]",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[('A','B'),('B','A')]",
+      "out": "2"
+    }
+  ],
+  "l0806-d": [
+    {
+      "input": "[1,2]",
+      "out": "Batch[2] 2"
+    },
+    {
+      "input": "[]",
+      "out": "Batch[0] 0"
+    },
+    {
+      "input": "['x']",
+      "out": "Batch[1] 1"
+    }
+  ],
+  "l0807-0": [
+    {
+      "input": "5",
+      "out": "True"
+    },
+    {
+      "input": "0",
+      "out": "False"
+    },
+    {
+      "input": "-2",
+      "out": "False"
+    }
+  ],
+  "l0807-1": [
+    {
+      "input": "'red  blue'",
+      "out": "['red', 'blue']"
+    },
+    {
+      "input": "''",
+      "out": "[]"
+    },
+    {
+      "input": "'a\\tb'",
+      "out": "['a', 'b']"
+    }
+  ],
+  "l0807-2": [
+    {
+      "input": "['01','AA']",
+      "out": "['01|AA', '01,AA']"
+    },
+    {
+      "input": "[]",
+      "out": "['', '']"
+    },
+    {
+      "input": "['X','','Y']",
+      "out": "['X||Y', 'X,,Y']"
+    }
+  ],
+  "l0807-d": [
+    {
+      "input": "'red  blue'",
+      "out": "['red', 'blue']"
+    },
+    {
+      "input": "''",
+      "out": "[]"
+    },
+    {
+      "input": "'a\\tb'",
+      "out": "['a', 'b']"
+    }
+  ],
+  "l0808-0": [
+    {
+      "input": "'east'",
+      "out": "'EAST'"
+    },
+    {
+      "input": "''",
+      "out": "''"
+    },
+    {
+      "input": "'a1'",
+      "out": "'A1'"
+    }
+  ],
+  "l0808-1": [
+    {
+      "input": "[' lee ','sAM']",
+      "out": "['Lee', 'Sam']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['  ','a b']",
+      "out": "['', 'A B']"
+    }
+  ],
+  "l0808-2": [
+    {
+      "input": "['7','-1','0']",
+      "out": "[7, 0] 1"
+    },
+    {
+      "input": "[]",
+      "out": "[] 0"
+    },
+    {
+      "input": "['-2','-3']",
+      "out": "[] 2"
+    }
+  ],
+  "l0808-d": [
+    {
+      "input": "[' lee ','sAM']",
+      "out": "['Lee', 'Sam']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['  ','a b']",
+      "out": "['', 'A B']"
+    }
+  ],
+  "l0901-0": [
+    {
+      "input": "[7,8,9]",
+      "out": "7 8"
+    },
+    {
+      "input": "[0]",
+      "out": "0 END"
+    },
+    {
+      "input": "[]",
+      "out": "END END"
+    }
+  ],
+  "l0901-1": [
+    {
+      "input": "['id','A','B']",
+      "out": "id ['A', 'B']"
+    },
+    {
+      "input": "['header']",
+      "out": "header []"
+    },
+    {
+      "input": "[]",
+      "out": "NONE []"
+    }
+  ],
+  "l0901-2": [
+    {
+      "input": "3",
+      "out": "[1, 2, 3]"
+    },
+    {
+      "input": "0",
+      "out": "[]"
+    },
+    {
+      "input": "1",
+      "out": "[1]"
+    }
+  ],
+  "l0901-d": [
+    {
+      "input": "['id','A','B']",
+      "out": "id ['A', 'B']"
+    },
+    {
+      "input": "['header']",
+      "out": "header []"
+    },
+    {
+      "input": "[]",
+      "out": "NONE []"
+    }
+  ],
+  "l0902-0": [
+    {
+      "input": "[2,3,5]",
+      "out": "34"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[-3,0]",
+      "out": "9"
+    }
+  ],
+  "l0902-1": [
+    {
+      "input": "[' A ','  ','B']",
+      "out": "['A', 'B']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['\\t','0']",
+      "out": "['0']"
+    }
+  ],
+  "l0902-2": [
+    {
+      "input": "['03','-4','0','2']",
+      "out": "5"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "['-2','-7']",
+      "out": "0"
+    }
+  ],
+  "l0902-d": [
+    {
+      "input": "[' A ','  ','B']",
+      "out": "['A', 'B']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['\\t','0']",
+      "out": "['0']"
+    }
+  ],
+  "l0903-0": [
+    {
+      "input": "[[1,2],[],[3,4]]",
+      "out": "[1, 2, 3]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[[9]]",
+      "out": "[9]"
+    }
+  ],
+  "l0903-1": [
+    {
+      "input": "['A','A','B','A']",
+      "out": "[('A', 2), ('B', 1), ('A', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['X','X']",
+      "out": "[('X', 2)]"
+    }
+  ],
+  "l0903-2": [
+    {
+      "input": "[('Y',2),('X',4),('Y',-1)]",
+      "out": "[('X', 4), ('Y', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('X',0)]",
+      "out": "[('X', 0)]"
+    }
+  ],
+  "l0903-d": [
+    {
+      "input": "['A','A','B','A']",
+      "out": "[('A', 2), ('B', 1), ('A', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['X','X']",
+      "out": "[('X', 2)]"
+    }
+  ],
+  "l0904-0": [
+    {
+      "input": "'FF'",
+      "out": "255"
+    },
+    {
+      "input": "'00'",
+      "out": "0"
+    },
+    {
+      "input": "'a1'",
+      "out": "161"
+    }
+  ],
+  "l0904-1": [
+    {
+      "input": "3",
+      "out": "plus_one 8"
+    },
+    {
+      "input": "0",
+      "out": "plus_one 2"
+    },
+    {
+      "input": "-2",
+      "out": "plus_one -2"
+    }
+  ],
+  "l0904-2": [
+    {
+      "input": "'  007 '",
+      "out": "SRC:007"
+    },
+    {
+      "input": "'A'",
+      "out": "SRC:A"
+    },
+    {
+      "input": "''",
+      "out": "SRC:"
+    }
+  ],
+  "l0904-d": [
+    {
+      "input": "3",
+      "out": "plus_one 8"
+    },
+    {
+      "input": "0",
+      "out": "plus_one 2"
+    },
+    {
+      "input": "-2",
+      "out": "plus_one -2"
+    }
+  ],
+  "l0905-0": [
+    {
+      "input": "' east '",
+      "out": "'east'"
+    },
+    {
+      "input": "'  '",
+      "out": "''"
+    },
+    {
+      "input": "'001'",
+      "out": "'001'"
+    }
+  ],
+  "l0905-1": [
+    {
+      "input": "'OK'",
+      "out": "['OPEN', 'OK', 'CLOSE']"
+    },
+    {
+      "input": "'FAIL'",
+      "out": "['OPEN', 'FAIL', 'CLOSE']"
+    },
+    {
+      "input": "'RETRY'",
+      "out": "['OPEN', 'RETRY', 'CLOSE']"
+    }
+  ],
+  "l0905-2": [
+    {
+      "input": "('A','B')",
+      "out": "B\nA"
+    },
+    {
+      "input": "('first','first')",
+      "out": "first\nfirst"
+    },
+    {
+      "input": "('root','day1')",
+      "out": "day1\nroot"
+    }
+  ],
+  "l0905-d": [
+    {
+      "input": "'OK'",
+      "out": "['OPEN', 'OK', 'CLOSE']"
+    },
+    {
+      "input": "'FAIL'",
+      "out": "['OPEN', 'FAIL', 'CLOSE']"
+    },
+    {
+      "input": "'RETRY'",
+      "out": "['OPEN', 'RETRY', 'CLOSE']"
+    }
+  ],
+  "l0906-0": [
+    {
+      "input": "['H',1,2,'T']",
+      "out": "H [1, 2] T"
+    },
+    {
+      "input": "['X','Y']",
+      "out": "X [] Y"
+    },
+    {
+      "input": "[1,2,3]",
+      "out": "1 [2] 3"
+    }
+  ],
+  "l0906-1": [
+    {
+      "input": "({'rows':1,'mode':'old'},{'rows':2})",
+      "out": "[('mode', 'old'), ('rows', 2)]"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({'x':7},{'x':0,'b':1})",
+      "out": "[('b', 1), ('x', 0)]"
+    }
+  ],
+  "l0906-2": [
+    {
+      "input": "[(('N',1),5,'ok','new')]",
+      "out": "[('N', 1, 5, 2)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[(('W',9),0)]",
+      "out": "[('W', 9, 0, 0)]"
+    }
+  ],
+  "l0906-d": [
+    {
+      "input": "({'rows':1,'mode':'old'},{'rows':2})",
+      "out": "[('mode', 'old'), ('rows', 2)]"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({'x':7},{'x':0,'b':1})",
+      "out": "[('b', 1), ('x', 0)]"
+    }
+  ],
+  "l0907-0": [
+    {
+      "input": "'LOCAL'",
+      "out": "LOCAL GLOBAL"
+    },
+    {
+      "input": "'A'",
+      "out": "A GLOBAL"
+    },
+    {
+      "input": "'GLOBAL'",
+      "out": "GLOBAL GLOBAL"
+    }
+  ],
+  "l0907-1": [
+    {
+      "input": "[3,4,-2]",
+      "out": "[3, 7, 5]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[-1,1]",
+      "out": "[-1, 0]"
+    }
+  ],
+  "l0907-2": [
+    {
+      "input": "('N',['01','02'])",
+      "out": "['N-01', 'N-02']"
+    },
+    {
+      "input": "('E',[])",
+      "out": "[]"
+    },
+    {
+      "input": "('test',['000'])",
+      "out": "['test-000']"
+    }
+  ],
+  "l0907-d": [
+    {
+      "input": "[3,4,-2]",
+      "out": "[3, 7, 5]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[-1,1]",
+      "out": "[-1, 0]"
+    }
+  ],
+  "l0908-0": [
+    {
+      "input": "' 7 '",
+      "out": "7"
+    },
+    {
+      "input": "'  '",
+      "out": "None"
+    },
+    {
+      "input": "'-3'",
+      "out": "-3"
+    }
+  ],
+  "l0908-1": [
+    {
+      "input": "['02','3']",
+      "out": "5"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "['-8','3']",
+      "out": "-5"
+    }
+  ],
+  "l0908-2": [
+    {
+      "input": "[' A ','B']",
+      "out": "['A', 'B']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[' ','00']",
+      "out": "['', '00']"
+    }
+  ],
+  "l0908-d": [
+    {
+      "input": "['02','3']",
+      "out": "5"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "['-8','3']",
+      "out": "-5"
+    }
+  ],
+  "l0909-0": [
+    {
+      "input": "[1,2]",
+      "out": "True False"
+    },
+    {
+      "input": "[]",
+      "out": "True False"
+    },
+    {
+      "input": "[['nested']]",
+      "out": "True False"
+    }
+  ],
+  "l0909-1": [
+    {
+      "input": "3",
+      "out": "[['X'], [], []]"
+    },
+    {
+      "input": "1",
+      "out": "[['X']]"
+    },
+    {
+      "input": "2",
+      "out": "[['X'], []]"
+    }
+  ],
+  "l0909-2": [
+    {
+      "input": "{'A':[1],'B':[]}",
+      "out": "{'A': [1], 'B': []}\n{'A': [1, 'NEW'], 'B': ['NEW']}"
+    },
+    {
+      "input": "{}",
+      "out": "{}\n{}"
+    },
+    {
+      "input": "{'Z':['old']}",
+      "out": "{'Z': ['old']}\n{'Z': ['old', 'NEW']}"
+    }
+  ],
+  "l0909-d": [
+    {
+      "input": "3",
+      "out": "[['X'], [], []]"
+    },
+    {
+      "input": "1",
+      "out": "[['X']]"
+    },
+    {
+      "input": "2",
+      "out": "[['X'], []]"
+    }
+  ],
+  "l0910-0": [
+    {
+      "input": "[1,2]",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[0]",
+      "out": "1"
+    }
+  ],
+  "l0910-1": [
+    {
+      "input": "['A','B']",
+      "out": "0"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[3]",
+      "out": "0"
+    }
+  ],
+  "l0910-2": [
+    {
+      "input": "[1,2]",
+      "out": "2\nTrue"
+    },
+    {
+      "input": "[]",
+      "out": "0\nTrue"
+    },
+    {
+      "input": "['x']",
+      "out": "1\nTrue"
+    }
+  ],
+  "l0910-d": [
+    {
+      "input": "['A','B']",
+      "out": "0"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[3]",
+      "out": "0"
+    }
+  ],
+  "l1001-0": [
+    {
+      "input": "'2024-02-28'",
+      "out": "2024-02-29"
+    },
+    {
+      "input": "'2025-12-31'",
+      "out": "2026-01-01"
+    },
+    {
+      "input": "'2000-02-29'",
+      "out": "2000-03-01"
+    }
+  ],
+  "l1001-1": [
+    {
+      "input": "('2024-01-31','2024-02-02')",
+      "out": "2"
+    },
+    {
+      "input": "('2025-01-01','2025-01-01')",
+      "out": "0"
+    },
+    {
+      "input": "('2024-03-01','2024-02-28')",
+      "out": "-2"
+    }
+  ],
+  "l1001-2": [
+    {
+      "input": "'2025-01-01T00:30+05:30'",
+      "out": "2024-12-31"
+    },
+    {
+      "input": "'2024-12-31T22:00-04:00'",
+      "out": "2025-01-01"
+    },
+    {
+      "input": "'2020-03-01T00:00+00:00'",
+      "out": "2020-03-01"
+    }
+  ],
+  "l1001-d": [
+    {
+      "input": "('2024-01-31','2024-02-02')",
+      "out": "2"
+    },
+    {
+      "input": "('2025-01-01','2025-01-01')",
+      "out": "0"
+    },
+    {
+      "input": "('2024-03-01','2024-02-28')",
+      "out": "-2"
+    }
+  ],
+  "l1002-0": [
+    {
+      "input": "['1','nan','inf']",
+      "out": "1"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "['-inf','0','-2']",
+      "out": "2"
+    }
+  ],
+  "l1002-1": [
+    {
+      "input": "[4,100,2]",
+      "out": "4"
+    },
+    {
+      "input": "[3,4]",
+      "out": "3.5"
+    },
+    {
+      "input": "[]",
+      "out": "EMPTY"
+    }
+  ],
+  "l1002-2": [
+    {
+      "input": "['0.005','1.00']",
+      "out": "1.01"
+    },
+    {
+      "input": "['-2.345']",
+      "out": "-2.35"
+    },
+    {
+      "input": "[]",
+      "out": "0.00"
+    }
+  ],
+  "l1002-d": [
+    {
+      "input": "[4,100,2]",
+      "out": "4"
+    },
+    {
+      "input": "[3,4]",
+      "out": "3.5"
+    },
+    {
+      "input": "[]",
+      "out": "EMPTY"
+    }
+  ],
+  "l1003-0": [
+    {
+      "input": "17",
+      "out": "0.522"
+    },
+    {
+      "input": "0",
+      "out": "0.8444"
+    },
+    {
+      "input": "42",
+      "out": "0.6394"
+    }
+  ],
+  "l1003-1": [
+    {
+      "input": "'example.org'",
+      "out": "aad03681-8b63-5304-89e0-8ca8f49461b5"
+    },
+    {
+      "input": "'EXAMPLE.org'",
+      "out": "6851a474-bcaa-5b5f-beff-d72f77bc952c"
+    },
+    {
+      "input": "''",
+      "out": "4ebd0208-8328-5d69-8c44-ec50939c0967"
+    }
+  ],
+  "l1003-2": [
+    {
+      "input": "'hello'",
+      "out": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "input": "''",
+      "out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "input": "'é東京'",
+      "out": "71026fa12f9a910cdc47ed3c49a1ab3dc9aa18011b5311f290450d7fad1704c2"
+    }
+  ],
+  "l1003-d": [
+    {
+      "input": "'example.org'",
+      "out": "aad03681-8b63-5304-89e0-8ca8f49461b5"
+    },
+    {
+      "input": "'EXAMPLE.org'",
+      "out": "6851a474-bcaa-5b5f-beff-d72f77bc952c"
+    },
+    {
+      "input": "''",
+      "out": "4ebd0208-8328-5d69-8c44-ec50939c0967"
+    }
+  ],
+  "l1004-0": [
+    {
+      "input": "['--limit','12']",
+      "out": "12"
+    },
+    {
+      "input": "[]",
+      "out": "50"
+    },
+    {
+      "input": "['--limit','0']",
+      "out": "0"
+    }
+  ],
+  "l1004-1": [
+    {
+      "input": "'[load]\\nenabled=no'",
+      "out": "False"
+    },
+    {
+      "input": "'[load]'",
+      "out": "True"
+    },
+    {
+      "input": "'[load]\\nenabled=1'",
+      "out": "True"
+    }
+  ],
+  "l1004-2": [
+    {
+      "input": "(None,{'BATCH':'5'},{'size':'9'})",
+      "out": "5"
+    },
+    {
+      "input": "(0,{'BATCH':'8'},{})",
+      "out": "INVALID"
+    },
+    {
+      "input": "(None,{},{})",
+      "out": "100"
+    }
+  ],
+  "l1004-d": [
+    {
+      "input": "'[load]\\nenabled=no'",
+      "out": "False"
+    },
+    {
+      "input": "'[load]'",
+      "out": "True"
+    },
+    {
+      "input": "'[load]\\nenabled=1'",
+      "out": "True"
+    }
+  ],
+  "l1005-0": [
+    {
+      "input": "'A'",
+      "out": "False"
+    },
+    {
+      "input": "''",
+      "out": "False"
+    },
+    {
+      "input": "'B'",
+      "out": "False"
+    }
+  ],
+  "l1005-1": [
+    {
+      "input": "['part-1.csv','part-12.csv']",
+      "out": "['part-1.csv']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['part-x.csv','a.csv']",
+      "out": "['part-x.csv']"
+    }
+  ],
+  "l1005-2": [
+    {
+      "input": "(4,[1,3,3])",
+      "out": "[2, 4]"
+    },
+    {
+      "input": "(0,[])",
+      "out": "[]"
+    },
+    {
+      "input": "(2,[1,2,5])",
+      "out": "[]"
+    }
+  ],
+  "l1005-d": [
+    {
+      "input": "['part-1.csv','part-12.csv']",
+      "out": "['part-1.csv']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['part-x.csv','a.csv']",
+      "out": "['part-x.csv']"
+    }
+  ],
+  "l1006-0": [
+    {
+      "input": "\"O'Brien\"",
+      "out": "O'Brien"
+    },
+    {
+      "input": "''",
+      "out": ""
+    },
+    {
+      "input": "'?x'",
+      "out": "?x"
+    }
+  ],
+  "l1006-1": [
+    {
+      "input": "[1,1,2]",
+      "out": "3"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[0]",
+      "out": "1"
+    }
+  ],
+  "l1006-2": [
+    {
+      "input": "[1,2]",
+      "out": "2"
+    },
+    {
+      "input": "[3,3]",
+      "out": "0"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    }
+  ],
+  "l1006-d": [
+    {
+      "input": "[1,1,2]",
+      "out": "3"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[0]",
+      "out": "1"
+    }
+  ],
+  "l1007-0": [
+    {
+      "input": "'New Delhi'",
+      "out": "city=New+Delhi"
+    },
+    {
+      "input": "'A+B'",
+      "out": "city=A%2BB"
+    },
+    {
+      "input": "''",
+      "out": "city="
+    }
+  ],
+  "l1007-1": [
+    {
+      "input": "'{\"items\":[1,2]}'",
+      "out": "2"
+    },
+    {
+      "input": "'{}'",
+      "out": "0"
+    },
+    {
+      "input": "'{\"items\":[]}'",
+      "out": "0"
+    }
+  ],
+  "l1007-2": [
+    {
+      "input": "{0:([1],1),1:([2],None)}",
+      "out": "[1, 2]"
+    },
+    {
+      "input": "{0:([],0)}",
+      "out": "CYCLE"
+    },
+    {
+      "input": "{0:([],None)}",
+      "out": "[]"
+    }
+  ],
+  "l1007-d": [
+    {
+      "input": "'{\"items\":[1,2]}'",
+      "out": "2"
+    },
+    {
+      "input": "'{}'",
+      "out": "0"
+    },
+    {
+      "input": "'{\"items\":[]}'",
+      "out": "0"
+    }
+  ],
+  "l1008-0": [
+    {
+      "input": "'a b.csv'",
+      "out": "['validator', '--file', 'a b.csv']"
+    },
+    {
+      "input": "'x'",
+      "out": "['validator', '--file', 'x']"
+    },
+    {
+      "input": "'a&b'",
+      "out": "['validator', '--file', 'a&b']"
+    }
+  ],
+  "l1008-1": [
+    {
+      "input": "(0,' done ','warn')",
+      "out": "done"
+    },
+    {
+      "input": "(1,'',' bad ')",
+      "out": "bad"
+    },
+    {
+      "input": "(2,'partial','timeout')",
+      "out": "timeout"
+    }
+  ],
+  "l1008-2": [
+    {
+      "input": "[503,429,200]",
+      "out": "[1, 2]"
+    },
+    {
+      "input": "[400,200]",
+      "out": "[]"
+    },
+    {
+      "input": "[429,503,503,200]",
+      "out": "[1, 2]"
+    }
+  ],
+  "l1008-d": [
+    {
+      "input": "(0,' done ','warn')",
+      "out": "done"
+    },
+    {
+      "input": "(1,'',' bad ')",
+      "out": "bad"
+    },
+    {
+      "input": "(2,'partial','timeout')",
+      "out": "timeout"
+    }
+  ],
+  "l1101-0": [
+    {
+      "input": "5",
+      "out": "10"
+    },
+    {
+      "input": "0",
+      "out": "0"
+    },
+    {
+      "input": "1",
+      "out": "0"
+    }
+  ],
+  "l1101-1": [
+    {
+      "input": "([1,2],[2,2,3])",
+      "out": "2"
+    },
+    {
+      "input": "([],[])",
+      "out": "0"
+    },
+    {
+      "input": "([],[1])",
+      "out": "0"
+    }
+  ],
+  "l1101-2": [
+    {
+      "input": "['b','a','b']",
+      "out": "[('b', 0), ('a', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['a','a']",
+      "out": "[('a', 0)]"
+    }
+  ],
+  "l1101-d": [
+    {
+      "input": "([1,2],[2,2,3])",
+      "out": "2"
+    },
+    {
+      "input": "([],[])",
+      "out": "0"
+    },
+    {
+      "input": "([],[1])",
+      "out": "0"
+    }
+  ],
+  "l1102-0": [
+    {
+      "input": "[4,-2,-3]",
+      "out": "-2"
+    },
+    {
+      "input": "[]",
+      "out": "None"
+    },
+    {
+      "input": "[0,3]",
+      "out": "None"
+    }
+  ],
+  "l1102-1": [
+    {
+      "input": "'2\\n\\n-1\\n'",
+      "out": "1"
+    },
+    {
+      "input": "''",
+      "out": "0"
+    },
+    {
+      "input": "' 3 \\n4'",
+      "out": "7"
+    }
+  ],
+  "l1102-2": [
+    {
+      "input": "([1,3],[1,2])",
+      "out": "1\n2\n3"
+    },
+    {
+      "input": "([],[])",
+      "out": ""
+    },
+    {
+      "input": "([0,0],[0])",
+      "out": "0"
+    }
+  ],
+  "l1102-d": [
+    {
+      "input": "'2\\n\\n-1\\n'",
+      "out": "1"
+    },
+    {
+      "input": "''",
+      "out": "0"
+    },
+    {
+      "input": "' 3 \\n4'",
+      "out": "7"
+    }
+  ],
+  "l1103-0": [
+    {
+      "input": "(7,3)",
+      "out": "3"
+    },
+    {
+      "input": "(0,4)",
+      "out": "0"
+    },
+    {
+      "input": "(6,3)",
+      "out": "2"
+    }
+  ],
+  "l1103-1": [
+    {
+      "input": "[1,2,3,4]",
+      "out": "[3, 1]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[1,2,3]",
+      "out": "[3]"
+    }
+  ],
+  "l1103-2": [
+    {
+      "input": "[2,3,-4,7,1]",
+      "out": "[5, 8, 9]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0]",
+      "out": "[0]"
+    }
+  ],
+  "l1103-d": [
+    {
+      "input": "[1,2,3,4]",
+      "out": "[3, 1]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[1,2,3]",
+      "out": "[3]"
+    }
+  ],
+  "l1104-0": [
+    {
+      "input": "[1200,900,1100]",
+      "out": "0.9"
+    },
+    {
+      "input": "[0]",
+      "out": "0.0"
+    },
+    {
+      "input": "[2500]",
+      "out": "2.5"
+    }
+  ],
+  "l1104-1": [
+    {
+      "input": "(100,120,900)",
+      "out": "800"
+    },
+    {
+      "input": "(5,5,5)",
+      "out": "0"
+    },
+    {
+      "input": "(0,2,8)",
+      "out": "8"
+    }
+  ],
+  "l1104-2": [
+    {
+      "input": "[('b',5),('a',5),('c',7)]",
+      "out": "['c', 'a']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('f',1)]",
+      "out": "['f']"
+    }
+  ],
+  "l1104-d": [
+    {
+      "input": "(100,120,900)",
+      "out": "800"
+    },
+    {
+      "input": "(5,5,5)",
+      "out": "0"
+    },
+    {
+      "input": "(0,2,8)",
+      "out": "8"
+    }
+  ],
+  "l1105-0": [
+    {
+      "input": "[1,1,2,1]",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[2,3]",
+      "out": "0"
+    }
+  ],
+  "l1105-1": [
+    {
+      "input": "[1,2,1,3,2]",
+      "out": "1 4"
+    },
+    {
+      "input": "[]",
+      "out": "0 0"
+    },
+    {
+      "input": "[1,1,1]",
+      "out": "2 1"
+    }
+  ],
+  "l1105-2": [
+    {
+      "input": "[('a',1),('b',1),('a',1)]",
+      "out": "2 1"
+    },
+    {
+      "input": "[]",
+      "out": "0 0"
+    },
+    {
+      "input": "[('x',0)]",
+      "out": "1 1"
+    }
+  ],
+  "l1105-d": [
+    {
+      "input": "[1,2,1,3,2]",
+      "out": "1 4"
+    },
+    {
+      "input": "[]",
+      "out": "0 0"
+    },
+    {
+      "input": "[1,1,1]",
+      "out": "2 1"
+    }
+  ],
+  "l1106-0": [
+    {
+      "input": "(4,2)",
+      "out": "2"
+    },
+    {
+      "input": "(1,9)",
+      "out": "1"
+    },
+    {
+      "input": "(3,0)",
+      "out": "0"
+    }
+  ],
+  "l1106-1": [
+    {
+      "input": "[(1,'B'),(0,'A')]",
+      "out": "['A', 'B']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[(0,'X')]",
+      "out": "['X']"
+    }
+  ],
+  "l1106-2": [
+    {
+      "input": "[4,1,2,3]",
+      "out": "6"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[7]",
+      "out": "7"
+    }
+  ],
+  "l1106-d": [
+    {
+      "input": "[(1,'B'),(0,'A')]",
+      "out": "['A', 'B']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[(0,'X')]",
+      "out": "['X']"
+    }
+  ],
+  "l1107-0": [
+    {
+      "input": "[8,1,3]",
+      "out": "8"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[0]",
+      "out": "0"
+    }
+  ],
+  "l1107-1": [
+    {
+      "input": "(2,5)",
+      "out": "2 3"
+    },
+    {
+      "input": "(3,0)",
+      "out": "0 0"
+    },
+    {
+      "input": "(2,2)",
+      "out": "2 0"
+    }
+  ],
+  "l1107-2": [
+    {
+      "input": "[(0,4),(1,2)]",
+      "out": "4 6"
+    },
+    {
+      "input": "[]",
+      "out": "0 0"
+    },
+    {
+      "input": "[(5,2)]",
+      "out": "7 2"
+    }
+  ],
+  "l1107-d": [
+    {
+      "input": "(2,5)",
+      "out": "2 3"
+    },
+    {
+      "input": "(3,0)",
+      "out": "0 0"
+    },
+    {
+      "input": "(2,2)",
+      "out": "2 0"
+    }
+  ],
+  "l1108-0": [
+    {
+      "input": "[-1,0,5]",
+      "out": "[3, 0, 1]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[8,12]",
+      "out": "[0, 0]"
+    }
+  ],
+  "l1108-1": [
+    {
+      "input": "([4,9,8],8)",
+      "out": "[1]"
+    },
+    {
+      "input": "([],0)",
+      "out": "[]"
+    },
+    {
+      "input": "([1,1],1)",
+      "out": "[]"
+    }
+  ],
+  "l1108-2": [
+    {
+      "input": "(3,[1,1,4,2])",
+      "out": "[0, 3, 1]"
+    },
+    {
+      "input": "(2,[])",
+      "out": "[0, 0]"
+    },
+    {
+      "input": "(1,[-1,2])",
+      "out": "[2]"
+    }
+  ],
+  "l1108-d": [
+    {
+      "input": "([4,9,8],8)",
+      "out": "[1]"
+    },
+    {
+      "input": "([],0)",
+      "out": "[]"
+    },
+    {
+      "input": "([1,1],1)",
+      "out": "[]"
+    }
+  ],
+  "l1201-0": [
+    {
+      "input": "'billing.clean.phone'",
+      "out": "billing"
+    },
+    {
+      "input": "'csv'",
+      "out": "csv"
+    },
+    {
+      "input": "'app.jobs'",
+      "out": "app"
+    }
+  ],
+  "l1201-1": [
+    {
+      "input": "'etl/read.py'",
+      "out": "etl.read"
+    },
+    {
+      "input": "'py.py'",
+      "out": "py"
+    },
+    {
+      "input": "'app/happy.py'",
+      "out": "app.happy"
+    }
+  ],
+  "l1201-2": [
+    {
+      "input": "(['a','a','b'],{'b':'1.0'})",
+      "out": "['a']"
+    },
+    {
+      "input": "([],{})",
+      "out": "[]"
+    },
+    {
+      "input": "(['x'],{'x':'2'})",
+      "out": "[]"
+    }
+  ],
+  "l1201-d": [
+    {
+      "input": "'etl/read.py'",
+      "out": "etl.read"
+    },
+    {
+      "input": "'py.py'",
+      "out": "py"
+    },
+    {
+      "input": "'app/happy.py'",
+      "out": "app.happy"
+    }
+  ],
+  "l1202-0": [
+    {
+      "input": "'Clean  Name'",
+      "out": "clean_name"
+    },
+    {
+      "input": "'  Billing ID '",
+      "out": "billing_id"
+    },
+    {
+      "input": "''",
+      "out": ""
+    }
+  ],
+  "l1202-1": [
+    {
+      "input": "'  abc '",
+      "out": "ABC"
+    },
+    {
+      "input": "None",
+      "out": "UNKNOWN"
+    },
+    {
+      "input": "'   '",
+      "out": "UNKNOWN"
+    }
+  ],
+  "l1202-2": [
+    {
+      "input": "[('',-1),('a',-2),('b',0)]",
+      "out": "['MISSING', 'NEGATIVE', 'OK']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('  ',2)]",
+      "out": "['MISSING']"
+    }
+  ],
+  "l1202-d": [
+    {
+      "input": "'  abc '",
+      "out": "ABC"
+    },
+    {
+      "input": "None",
+      "out": "UNKNOWN"
+    },
+    {
+      "input": "'   '",
+      "out": "UNKNOWN"
+    }
+  ],
+  "l1203-0": [
+    {
+      "input": "(3,3)",
+      "out": "PASS"
+    },
+    {
+      "input": "('1',1)",
+      "out": "FAIL"
+    },
+    {
+      "input": "([],[])",
+      "out": "PASS"
+    }
+  ],
+  "l1203-1": [
+    {
+      "input": "'12'",
+      "out": "False"
+    },
+    {
+      "input": "'bad'",
+      "out": "True"
+    },
+    {
+      "input": "''",
+      "out": "True"
+    }
+  ],
+  "l1203-2": [
+    {
+      "input": "[(' A ','A'),(' B',' B')]",
+      "out": "[1]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('','')]",
+      "out": "[]"
+    }
+  ],
+  "l1203-d": [
+    {
+      "input": "'12'",
+      "out": "False"
+    },
+    {
+      "input": "'bad'",
+      "out": "True"
+    },
+    {
+      "input": "''",
+      "out": "True"
+    }
+  ],
+  "l1204-0": [
+    {
+      "input": "['A','A']",
+      "out": "2"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[1]",
+      "out": "1"
+    }
+  ],
+  "l1204-1": [
+    {
+      "input": "'OK'",
+      "out": "OK 2"
+    },
+    {
+      "input": "0",
+      "out": "0 2"
+    },
+    {
+      "input": "None",
+      "out": "None 2"
+    }
+  ],
+  "l1204-2": [
+    {
+      "input": "['a,b','c']",
+      "out": "True"
+    },
+    {
+      "input": "['\"x\"','']",
+      "out": "True"
+    },
+    {
+      "input": "['line\\nbreak','Z']",
+      "out": "True"
+    }
+  ],
+  "l1204-d": [
+    {
+      "input": "'OK'",
+      "out": "OK 2"
+    },
+    {
+      "input": "0",
+      "out": "0 2"
+    },
+    {
+      "input": "None",
+      "out": "None 2"
+    }
+  ],
+  "l1205-0": [
+    {
+      "input": "(False,True)",
+      "out": "2"
+    },
+    {
+      "input": "(True,False)",
+      "out": "0"
+    },
+    {
+      "input": "(True,True)",
+      "out": "1"
+    }
+  ],
+  "l1205-1": [
+    {
+      "input": "['INFO','ERROR','WARNING']",
+      "out": "['ERROR', 'WARNING']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['CRITICAL','DEBUG']",
+      "out": "['CRITICAL']"
+    }
+  ],
+  "l1205-2": [
+    {
+      "input": "('r1','read',0)",
+      "out": "{\"count\":0,\"run_id\":\"r1\",\"stage\":\"read\"}"
+    },
+    {
+      "input": "('z','é',3)",
+      "out": "{\"count\":3,\"run_id\":\"z\",\"stage\":\"\\u00e9\"}"
+    },
+    {
+      "input": "('x','a b',1)",
+      "out": "{\"count\":1,\"run_id\":\"x\",\"stage\":\"a b\"}"
+    }
+  ],
+  "l1205-d": [
+    {
+      "input": "['INFO','ERROR','WARNING']",
+      "out": "['ERROR', 'WARNING']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['CRITICAL','DEBUG']",
+      "out": "['CRITICAL']"
+    }
+  ],
+  "l1206-0": [
+    {
+      "input": "[2,2,1]",
+      "out": "[1, 2]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0,0]",
+      "out": "[0]"
+    }
+  ],
+  "l1206-1": [
+    {
+      "input": "[('x',1),('x',2)]",
+      "out": "[('x', 2)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('b',3),('a',0)]",
+      "out": "[('a', 0), ('b', 3)]"
+    }
+  ],
+  "l1206-2": [
+    {
+      "input": "({'a':2},[(1,'a',3),(1,'a',3)])",
+      "out": "[('a', 5)]"
+    },
+    {
+      "input": "({},[])",
+      "out": "[]"
+    },
+    {
+      "input": "({},[(1,'x',2),(2,'x',-1)])",
+      "out": "[('x', 1)]"
+    }
+  ],
+  "l1206-d": [
+    {
+      "input": "[('x',1),('x',2)]",
+      "out": "[('x', 2)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('b',3),('a',0)]",
+      "out": "[('a', 0), ('b', 3)]"
+    }
+  ],
+  "l1207-0": [
+    {
+      "input": "(2,[1,2,3])",
+      "out": "[3]"
+    },
+    {
+      "input": "(0,[])",
+      "out": "[]"
+    },
+    {
+      "input": "(5,[5])",
+      "out": "[]"
+    }
+  ],
+  "l1207-1": [
+    {
+      "input": "[1,3,4]",
+      "out": "1"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[2,1,2,3]",
+      "out": "3"
+    }
+  ],
+  "l1207-2": [
+    {
+      "input": "('a','a',2,[1,2,3])",
+      "out": "[3]"
+    },
+    {
+      "input": "('a','b',0,[])",
+      "out": "RESTART"
+    },
+    {
+      "input": "('z','z',1,[7])",
+      "out": "[]"
+    }
+  ],
+  "l1207-d": [
+    {
+      "input": "[1,3,4]",
+      "out": "1"
+    },
+    {
+      "input": "[]",
+      "out": "0"
+    },
+    {
+      "input": "[2,1,2,3]",
+      "out": "3"
+    }
+  ],
+  "l1208-0": [
+    {
+      "input": "(5,4,1,4)",
+      "out": "0 0"
+    },
+    {
+      "input": "(3,2,0,1)",
+      "out": "1 1"
+    },
+    {
+      "input": "(0,0,1,0)",
+      "out": "-1 0"
+    }
+  ],
+  "l1208-1": [
+    {
+      "input": "([1,1,2],[1,2])",
+      "out": "[1]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([3],[3,3])",
+      "out": "[]"
+    }
+  ],
+  "l1208-2": [
+    {
+      "input": "({'a':0,'b':2},{'b':1})",
+      "out": "['a', 'b']"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({},{'z':0})",
+      "out": "['z']"
+    }
+  ],
+  "l1208-d": [
+    {
+      "input": "([1,1,2],[1,2])",
+      "out": "[1]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([3],[3,3])",
+      "out": "[]"
+    }
+  ],
+  "l1301-0": [
+    {
+      "input": "{'id':1}",
+      "out": "['name', 'status']"
+    },
+    {
+      "input": "{}",
+      "out": "['id', 'name', 'status']"
+    },
+    {
+      "input": "{'id':None,'name':'','status':'A'}",
+      "out": "[]"
+    }
+  ],
+  "l1301-1": [
+    {
+      "input": "{}",
+      "out": "MISSING"
+    },
+    {
+      "input": "{'amount':None}",
+      "out": "NULL"
+    },
+    {
+      "input": "{'amount':0}",
+      "out": "PRESENT"
+    }
+  ],
+  "l1301-2": [
+    {
+      "input": "[' 7','-3','００','0']",
+      "out": "[7, 0]\n[2, 3]"
+    },
+    {
+      "input": "[]",
+      "out": "[]\n[]"
+    },
+    {
+      "input": "['','1234567890123']",
+      "out": "[]\n[1, 2]"
+    }
+  ],
+  "l1301-d": [
+    {
+      "input": "{}",
+      "out": "MISSING"
+    },
+    {
+      "input": "{'amount':None}",
+      "out": "NULL"
+    },
+    {
+      "input": "{'amount':0}",
+      "out": "PRESENT"
+    }
+  ],
+  "l1302-0": [
+    {
+      "input": "({'a':0},['a','x'])",
+      "out": "[0, None]"
+    },
+    {
+      "input": "({},[])",
+      "out": "[]"
+    },
+    {
+      "input": "({'b':2},['b','b'])",
+      "out": "[2, 2]"
+    }
+  ],
+  "l1302-1": [
+    {
+      "input": "([('N',1,'A'),('S',1,'B')],[('N',1),('X',1)])",
+      "out": "['A']"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([('E',0,'Z')],[('E',0),('E',0)])",
+      "out": "['Z', 'Z']"
+    }
+  ],
+  "l1302-2": [
+    {
+      "input": "([1,2,1],[(1,'A'),(1,'B')])",
+      "out": "[(1, 'A'), (1, 'B'), (1, 'A'), (1, 'B')]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([0],[(2,'x')])",
+      "out": "[]"
+    }
+  ],
+  "l1302-d": [
+    {
+      "input": "([('N',1,'A'),('S',1,'B')],[('N',1),('X',1)])",
+      "out": "['A']"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([('E',0,'Z')],[('E',0),('E',0)])",
+      "out": "['Z', 'Z']"
+    }
+  ],
+  "l1303-0": [
+    {
+      "input": "([3,1,3],[1])",
+      "out": "[3, 3]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([0],[0])",
+      "out": "[]"
+    }
+  ],
+  "l1303-1": [
+    {
+      "input": "({1:'L',2:'X'},{2:'Y',3:'R'})",
+      "out": "[(1, 'L', None), (2, 'X', 'Y'), (3, None, 'R')]"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({},{0:0})",
+      "out": "[(0, None, 0)]"
+    }
+  ],
+  "l1303-2": [
+    {
+      "input": "([1,2],[2,3])",
+      "out": "1 1 1"
+    },
+    {
+      "input": "([],[])",
+      "out": "0 0 0"
+    },
+    {
+      "input": "([],[4])",
+      "out": "0 0 1"
+    }
+  ],
+  "l1303-d": [
+    {
+      "input": "({1:'L',2:'X'},{2:'Y',3:'R'})",
+      "out": "[(1, 'L', None), (2, 'X', 'Y'), (3, None, 'R')]"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({},{0:0})",
+      "out": "[(0, None, 0)]"
+    }
+  ],
+  "l1304-0": [
+    {
+      "input": "[1,1,2]",
+      "out": "True"
+    },
+    {
+      "input": "[3,2]",
+      "out": "False"
+    },
+    {
+      "input": "[]",
+      "out": "True"
+    }
+  ],
+  "l1304-1": [
+    {
+      "input": "([1,3,5],[3,5])",
+      "out": "[3, 5]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([0,4],[0,2])",
+      "out": "[0]"
+    }
+  ],
+  "l1304-2": [
+    {
+      "input": "([1,1,2],[1,1,1])",
+      "out": "6"
+    },
+    {
+      "input": "([],[])",
+      "out": "0"
+    },
+    {
+      "input": "([3],[2])",
+      "out": "0"
+    }
+  ],
+  "l1304-d": [
+    {
+      "input": "([1,3,5],[3,5])",
+      "out": "[3, 5]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([0,4],[0,2])",
+      "out": "[0]"
+    }
+  ],
+  "l1305-0": [
+    {
+      "input": "['b','a','b']",
+      "out": "['b', 'a']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['x','x']",
+      "out": "['x']"
+    }
+  ],
+  "l1305-1": [
+    {
+      "input": "[('x',3),('x',1)]",
+      "out": "[('x', 3)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('y',-2)]",
+      "out": "[('y', -2)]"
+    }
+  ],
+  "l1305-2": [
+    {
+      "input": "[5,9,9,2]",
+      "out": "[2, 1, 1, 3]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[1,1]",
+      "out": "[1, 1]"
+    }
+  ],
+  "l1305-d": [
+    {
+      "input": "[('x',3),('x',1)]",
+      "out": "[('x', 3)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('y',-2)]",
+      "out": "[('y', -2)]"
+    }
+  ],
+  "l1306-0": [
+    {
+      "input": "[2,-3,5]",
+      "out": "[2, -1, 4]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[0]",
+      "out": "[0]"
+    }
+  ],
+  "l1306-1": [
+    {
+      "input": "[('a',2),('b',1),('a',4)]",
+      "out": "[('a', 6), ('b', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('b',-1)]",
+      "out": "[('b', -1)]"
+    }
+  ],
+  "l1306-2": [
+    {
+      "input": "[('a',3),('b',4),('a',-1)]",
+      "out": "[('a', 3), ('b', 4), ('a', 2)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('a',0)]",
+      "out": "[('a', 0)]"
+    }
+  ],
+  "l1306-d": [
+    {
+      "input": "[('a',2),('b',1),('a',4)]",
+      "out": "[('a', 6), ('b', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('b',-1)]",
+      "out": "[('b', -1)]"
+    }
+  ],
+  "l1307-0": [
+    {
+      "input": "([1,2],[2,3])",
+      "out": "[3]"
+    },
+    {
+      "input": "([],[])",
+      "out": "[]"
+    },
+    {
+      "input": "([],[0])",
+      "out": "[0]"
+    }
+  ],
+  "l1307-1": [
+    {
+      "input": "({1:None,2:'x'},{2:'z',3:None})",
+      "out": "[(1, 'DELETE'), (2, 'UPDATE'), (3, 'ADD')]"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({0:None},{0:None})",
+      "out": "[(0, 'KEEP')]"
+    }
+  ],
+  "l1307-2": [
+    {
+      "input": "[('N',1,2),('N',1,3),('S',1,2)]",
+      "out": "[('N', 1)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[('E',2,None)]",
+      "out": "[]"
+    }
+  ],
+  "l1307-d": [
+    {
+      "input": "({1:None,2:'x'},{2:'z',3:None})",
+      "out": "[(1, 'DELETE'), (2, 'UPDATE'), (3, 'ADD')]"
+    },
+    {
+      "input": "({},{})",
+      "out": "[]"
+    },
+    {
+      "input": "({0:None},{0:None})",
+      "out": "[(0, 'KEEP')]"
+    }
+  ],
+  "l1308-0": [
+    {
+      "input": "(1,3,3)",
+      "out": "False"
+    },
+    {
+      "input": "(2,None,2)",
+      "out": "True"
+    },
+    {
+      "input": "(4,9,1)",
+      "out": "False"
+    }
+  ],
+  "l1308-1": [
+    {
+      "input": "[2,5,8]",
+      "out": "[(2, 5), (5, 8), (8, None)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[7]",
+      "out": "[(7, None)]"
+    }
+  ],
+  "l1308-2": [
+    {
+      "input": "[(4,'B'),(1,'A'),(2,'A')]",
+      "out": "[(1, None, 'A'), (4, 'A', 'B')]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[(0,'X')]",
+      "out": "[(0, None, 'X')]"
+    }
+  ],
+  "l1308-d": [
+    {
+      "input": "[2,5,8]",
+      "out": "[(2, 5), (5, 8), (8, None)]"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "[7]",
+      "out": "[(7, None)]"
+    }
+  ],
+  "l1309-0": [
+    {
+      "input": "{1:None,2:1}",
+      "out": "[1]"
+    },
+    {
+      "input": "{}",
+      "out": "[]"
+    },
+    {
+      "input": "{0:None,1:0}",
+      "out": "[0]"
+    }
+  ],
+  "l1309-1": [
+    {
+      "input": "{1:None,2:9}",
+      "out": "[2]"
+    },
+    {
+      "input": "{}",
+      "out": "[]"
+    },
+    {
+      "input": "{0:None,1:0}",
+      "out": "[]"
+    }
+  ],
+  "l1309-2": [
+    {
+      "input": "({1:None,2:1},2)",
+      "out": "[2, 1]"
+    },
+    {
+      "input": "({1:2,2:1},1)",
+      "out": "CYCLE"
+    },
+    {
+      "input": "({},3)",
+      "out": "ORPHAN"
+    }
+  ],
+  "l1309-d": [
+    {
+      "input": "{1:None,2:9}",
+      "out": "[2]"
+    },
+    {
+      "input": "{}",
+      "out": "[]"
+    },
+    {
+      "input": "{0:None,1:0}",
+      "out": "[]"
+    }
+  ],
+  "l1310-0": [
+    {
+      "input": "['upper','bad','bad']",
+      "out": "['bad']"
+    },
+    {
+      "input": "[]",
+      "out": "[]"
+    },
+    {
+      "input": "['strip']",
+      "out": "[]"
+    }
+  ],
+  "l1310-1": [
+    {
+      "input": "(' A ',['strip','lower'])",
+      "out": "a"
+    },
+    {
+      "input": "('a',['upper'])",
+      "out": "A"
+    },
+    {
+      "input": "('MiX',[])",
+      "out": "MiX"
+    }
+  ],
+  "l1310-2": [
+    {
+      "input": "([('n','name','upper')],[{'n':'abc'}])",
+      "out": "[{'name': 'ABC'}]"
+    },
+    {
+      "input": "([], [{}])",
+      "out": "[{}]"
+    },
+    {
+      "input": "([('x','id','strip')],[])",
+      "out": "[]"
+    }
+  ],
+  "l1310-d": [
+    {
+      "input": "(' A ',['strip','lower'])",
+      "out": "a"
+    },
+    {
+      "input": "('a',['upper'])",
+      "out": "A"
+    },
+    {
+      "input": "('MiX',[])",
+      "out": "MiX"
+    }
+  ]
+}

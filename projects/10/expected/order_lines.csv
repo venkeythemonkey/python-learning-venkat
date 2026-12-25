@@ -1,0 +1,6 @@
+line_id,order_id,product_id,quantity
+L1,O01,P1,1
+L2,O02,P3,2
+L3,O03,P2,1
+L4,O04,P3,1
+L8,O02,P2,3

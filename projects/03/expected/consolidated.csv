@@ -1,0 +1,5 @@
+customer_id,ban,name,line,city,email
+C01,B001,Mira Sen,"10, Pine Walk",Kochi,mira@example.test
+C01,B002,Mira Sen,5 Hill Road,Mysuru,mira@example.test
+C02,B003,Ivan Yu,,,ivan@example.test
+C04,B004,Jan Gill,9 Lotus Way,Surat,

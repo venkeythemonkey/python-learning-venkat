@@ -1,0 +1,5 @@
+file,invoice_id,customer_id,amount,posted
+batch_01.csv,I101,C001,45.90,2024-02-29
+batch_01.csv,I104,C003,7.05,2025-03-01
+batch_03.csv,I107,C005,0.00,2025-03-02
+batch_03.csv,I112,C010,121.95,2025-03-05

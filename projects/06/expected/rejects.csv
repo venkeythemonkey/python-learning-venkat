@@ -1,0 +1,8 @@
+side,ban,line_id,plan,credit,reason
+current,,L2,Basic,10,KEY
+previous,B04,L1,Basic,10,DUPLICATE
+previous,B04,L1,Gold,10,DUPLICATE
+current,B04,L1,Gold,10,DUPLICATE
+previous,B06,L1,Starter,5,DUPLICATE
+current,B06,L1,Starter,6,DUPLICATE
+current,B06,L1,Starter,6,DUPLICATE

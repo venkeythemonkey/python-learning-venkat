@@ -1,0 +1,6 @@
+ban,customer_id,address_id
+B001,C01,A01
+B002,C01,A02
+B003,C02,A99
+B004,C04,A03
+B005,C99,A01

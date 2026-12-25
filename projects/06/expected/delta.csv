@@ -1,0 +1,7 @@
+ban,line_id,operation,old_plan,old_credit,new_plan,new_credit
+B01,L1,UPDATE,Basic,10,Plus,10
+B01,L2,KEEP,Standard,,Standard,
+B01,L3,ADD,,,Basic,0
+B02,L1,DELETE,Legacy,0,,
+B03,L1,UPDATE,Plus,10,Plus,15
+B05,L2,UPDATE,Silver,,Silver,0

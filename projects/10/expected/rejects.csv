@@ -1,0 +1,15 @@
+entity,row,key,reason
+customers,4,C03,REQUIRED
+customers,7,C05,DUPLICATE
+accounts,4,B03,NO_CUSTOMER_ID
+addresses,4,A03,NO_CUSTOMER_ID
+products,5,P4,NUMBER
+assets,7,S3,NO_BAN
+assets,9,S5,NO_PRODUCT_ID
+assets,10,S6,DATE
+assets,11,S7,STATUS
+orders,6,O05,NO_BAN
+orders,7,O06,DATE
+order_lines,6,L5,NUMBER
+order_lines,7,L6,NO_ORDER_ID
+order_lines,8,L7,NO_PRODUCT_ID

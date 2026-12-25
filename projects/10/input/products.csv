@@ -1,0 +1,5 @@
+product_id,label,monthly_cents
+P1,Voice,0999
+P2,Data,2000
+P3,Premium,3100
+P4,Invalid,-8

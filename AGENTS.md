@@ -1,0 +1,1 @@
+Read PROGRESS.md and TEST_REPORT.md. The user switched to a static HTML, CSS and JS site. Keep browser progress separate from content and IDs stable. Never execute learner code on a server. Build trusted content with tools/build.py and project kits with tools/projects.py. Test changes in an isolated browser profile.

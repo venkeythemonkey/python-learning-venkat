@@ -1,0 +1,5 @@
+customer_id,email,preferred
+C01,mira.old@example.test,N
+C02,ivan@example.test,Y
+C01,mira@example.test,Y
+C03,lou@example.test,N

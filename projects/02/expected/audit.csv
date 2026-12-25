@@ -1,0 +1,5 @@
+file,header,read,accepted,rejected
+batch_01.csv,OK,4,2,2
+batch_02.csv,INVALID,2,0,2
+batch_03.csv,OK,6,2,4
+batch_04.csv,OK,0,0,0

@@ -1,0 +1,4 @@
+asset_id,ban,product_id,valid_from,status
+S1,B01,P3,2025-07-01,LIVE
+S2,B02,P2,2025-04-30,CLOSED
+S4,B04,P3,2025-08-15,LIVE

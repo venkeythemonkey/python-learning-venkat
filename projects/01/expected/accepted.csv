@@ -1,0 +1,6 @@
+customer_id,name,mobile,email,city
+C001,Neha Rao,9000000001,neha@example.test,Pune
+C005,Ria Das,9000000005,,UNKNOWN
+C006,"Maya, Dean",9000000006,mayad@example.test,New Town
+C009,Ada Nair,9000000009,ada+demo@example.test,Goa
+C011,Jai Pal,9000000011,jai@example.test,Delhi

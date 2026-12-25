@@ -1,0 +1,3 @@
+side,input,rejected,exclusive,exclusive_count,keep,update,difference
+previous,8,3,DELETE,1,1,3,0
+current,9,4,ADD,1,1,3,0

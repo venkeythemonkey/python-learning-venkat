@@ -1,0 +1,6 @@
+row,field,reason
+4,circle,ALLOWED
+5,plan_id,LOOKUP
+6,full_name,REQUIRED
+7,age_days,INTEGER
+8,age_days,MIN

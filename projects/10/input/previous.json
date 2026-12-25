@@ -1,0 +1,9 @@
+{
+  "customers": {"C01":["Anu Rao"],"C02":["Li Shah"],"C08":["Deactivated Account"]},
+  "accounts": {"B01":["C01"],"B02":["C02"],"B08":["C08"]},
+  "addresses": {"A01":["C01","Surat"],"A02":["C02","Pune"]},
+  "products": {"P1":["Voice","999"],"P2":["Data","2000"]},
+  "assets": {"S1":["B01","P1","2025-03-04","SUSPENDED"],"S2":["B02","P2","2025-01-05","LIVE"]},
+  "orders": {"O01":["B01","2025-01-01"]},
+  "order_lines": {"L1":["O01","P1","1"]}
+}

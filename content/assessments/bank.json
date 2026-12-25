@@ -1,0 +1,4832 @@
+[
+  {
+    "id": "l0101-q0",
+    "lesson": "l0101",
+    "text": "Which text belongs in a program that prints Ready?",
+    "choices": [
+      "print(\"Ready\")",
+      "\"print(Ready)\"",
+      ">>> print(\"Ready\")"
+    ],
+    "answer": 0,
+    "why": "The interpreter supplies its own prompt. Quoting the entire instruction turns it into plain text.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0101-q1",
+    "lesson": "l0101",
+    "text": "How would you print a different batch label on each run?",
+    "choices": [
+      "Quote the name so Python looks it up each time.",
+      "Pass the name holding the current label to print so Python reads its value.",
+      "Put the label after the closing parenthesis."
+    ],
+    "answer": 1,
+    "why": "Pass the name holding the current label to print so Python reads its value. Run a tiny example, change one input and predict what will change.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0101-q2",
+    "lesson": "l0101",
+    "text": "Diagnose this attempt. Print Batch followed by the supplied batch code, with one space between them.",
+    "choices": [
+      "Replace the comma with a second print call.",
+      "Add a space at the end of Batch to read its value.",
+      "Remove the quotes around data to read the batch code."
+    ],
+    "answer": 2,
+    "why": "The quoted first argument is the fixed label. The comma introduces the changing value.",
+    "source": "data = 'A7'\nprint(\"Batch\", \"data\")",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0102-q0",
+    "lesson": "l0102",
+    "text": "Which variable name can hold a daily count?",
+    "choices": [
+      "daily_count",
+      "daily-count",
+      "2day_count"
+    ],
+    "answer": 0,
+    "why": "The underscore is part of a name. The dash means subtraction and digits cannot lead.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0102-q1",
+    "lesson": "l0102",
+    "text": "Why save the initial feed name before assigning a display name?",
+    "choices": [
+      "A comment containing the original name restores its value.",
+      "The interpreter automatically keeps all older values under the latest name.",
+      "The saved name keeps referring to the original text after the other name is reassigned."
+    ],
+    "answer": 2,
+    "why": "The saved name keeps referring to the original text after the other name is reassigned. Use lower_case_with_underscores for variables and comments that explain why a rule exists.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0102-q2",
+    "lesson": "l0102",
+    "text": "Diagnose this attempt. Print the original run state and then READY on separate lines, using one state variable.",
+    "choices": [
+      "Add a comment between the print calls to recover the earlier state.",
+      "Display the input before rebinding state to READY.",
+      "Use a lowercase replacement string so Python preserves the old value."
+    ],
+    "answer": 1,
+    "why": "Bind state to the sample, display it, replace its binding and display the new value.",
+    "source": "data = 'WAIT'\nstate = data\nstate = \"READY\"\nprint(state)\nprint(state)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0103-q0",
+    "lesson": "l0103",
+    "text": "Which expression represents an absent reading?",
+    "choices": [
+      "\"None\"",
+      "None",
+      "0"
+    ],
+    "answer": 1,
+    "why": "The quoted word is text. Zero is a numeric reading.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0103-q1",
+    "lesson": "l0103",
+    "text": "A source sends branch 0012. What type preserves its spelling?",
+    "choices": [
+      "An integer remembers how many digits were typed.",
+      "A string keeps the two leading zeros intact.",
+      "A float stores the original formatting."
+    ],
+    "answer": 1,
+    "why": "A string keeps the two leading zeros intact. Decide which fields are identifiers and which are quantities before converting a feed.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0103-q2",
+    "lesson": "l0103",
+    "text": "Diagnose this attempt. Print the supplied flag and its type on the same line, preserving the difference between a Boolean and text.",
+    "choices": [
+      "Quote False so the interpreter recognises a Boolean.",
+      "Reverse the arguments so type checks both values.",
+      "Inspect data itself. Quoting its name always reports a string."
+    ],
+    "answer": 2,
+    "why": "Pass both the untouched value and the result of inspecting it to print.",
+    "source": "data = False\nprint(data, type(\"data\"))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0104-q0",
+    "lesson": "l0104",
+    "text": "What is the value of 2 + 3 * 4?",
+    "choices": [
+      "14",
+      "24",
+      "20"
+    ],
+    "answer": 0,
+    "why": "Multiplication produces 12 before addition. Use (2 + 3) * 4 to get 20.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0104-q1",
+    "lesson": "l0104",
+    "text": "Why split 23 rows using both // 10 and % 10?",
+    "choices": [
+      "The quotient rounds up to three groups and the remainder gives unused slots.",
+      "Both operations return the decimal quotient.",
+      "The quotient gives two full groups and the remainder gives three rows to flush."
+    ],
+    "answer": 2,
+    "why": "The quotient gives two full groups and the remainder gives three rows to flush. Write down units and test zero, an exact batch and a partial batch.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0104-q2",
+    "lesson": "l0104",
+    "text": "Diagnose this attempt. A pack costs 8 and handling adds 2 per pack. Print the total charge for a nonnegative number of packs.",
+    "choices": [
+      "Move the + 2 to the beginning without grouping.",
+      "The 2 is charged once. Group both per-pack costs before multiplying.",
+      "Use true division to spread 8 across the packs."
+    ],
+    "answer": 1,
+    "why": "Add both charges once to get a unit price. Multiply the entire price by the pack count.",
+    "source": "data = 3\nprint(data * 8 + 2)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0105-q0",
+    "lesson": "l0105",
+    "text": "What does int(-2.9) return?",
+    "choices": [
+      "-3",
+      "-2",
+      "-2.9"
+    ],
+    "answer": 1,
+    "why": "Converting a float to int truncates towards zero. This differs from floor division for negative fractions.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0105-q1",
+    "lesson": "l0105",
+    "text": "How should a loader handle a quantity \"03\" when adding one unit?",
+    "choices": [
+      "Convert one to text and add it to \"03\" for a numeric sum.",
+      "Convert it to an integer before adding one so the arithmetic yields 4.",
+      "Append \"1\" then convert the joined text."
+    ],
+    "answer": 1,
+    "why": "Convert it to an integer before adding one so the arithmetic yields 4. Keep the input field intact for diagnostics and store the converted number under a descriptive name.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0105-q2",
+    "lesson": "l0105",
+    "text": "Diagnose this attempt. Print half the measurement stored in a decimal string.",
+    "choices": [
+      "Convert data to str again before using division.",
+      "Use // after parsing to preserve the fractional part.",
+      "int cannot parse a decimal point here. Parse the measurement with float."
+    ],
+    "answer": 2,
+    "why": "Convert the field to a floating-point number, then use true division.",
+    "source": "data = '7.5'\nmeasurement = int(data)\nprint(measurement / 2)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0106-q0",
+    "lesson": "l0106",
+    "text": "Which print option controls what follows the last field?",
+    "choices": [
+      "end",
+      "input",
+      "sep"
+    ],
+    "answer": 0,
+    "why": "sep affects only the spaces between arguments. end defaults to a newline.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0106-q1",
+    "lesson": "l0106",
+    "text": "Why could input(\"Rows? \") break a downstream file check?",
+    "choices": [
+      "The prompt adds a new input record.",
+      "The prompt automatically converts the answer to a float.",
+      "The prompt becomes part of standard output and can change the first field."
+    ],
+    "answer": 2,
+    "why": "The prompt becomes part of standard output and can change the first field. Keep prompts out of machine-readable reports. Check where each output record ends.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0106-q2",
+    "lesson": "l0106",
+    "text": "Diagnose this attempt. Read an integer quantity from one line and print the remaining amount after shipping three units. Allow a negative balance.",
+    "choices": [
+      "Convert the line to an integer before subtracting.",
+      "Use quotes around 3 to enable string subtraction.",
+      "Read a second line to turn the first value into a number."
+    ],
+    "answer": 0,
+    "why": "The inner call reads text. The outer call parses it so subtraction works.",
+    "source": "data = '12'\nquantity = input()\nprint(quantity - 3)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0107-q0",
+    "lesson": "l0107",
+    "text": "Which value makes bool return True?",
+    "choices": [
+      "None",
+      "\"False\"",
+      "0"
+    ],
+    "answer": 1,
+    "why": "Nonempty text is truthy regardless of its spelling.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0107-q1",
+    "lesson": "l0107",
+    "text": "What check detects a missing amount while keeping zero as a valid reading?",
+    "choices": [
+      "amount is None identifies absence independently of numeric value.",
+      "bool(amount) distinguishes zero from None.",
+      "amount == 0 detects only missing fields."
+    ],
+    "answer": 0,
+    "why": "amount is None identifies absence independently of numeric value. Choose inclusive or exclusive endpoints explicitly and test the exact cutoff.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0107-q2",
+    "lesson": "l0107",
+    "text": "Diagnose this attempt. Print whether a temperature belongs to the interval from 0 inclusive to 100 exclusive.",
+    "choices": [
+      "Compare with the text \"100\" to preserve the upper bound.",
+      "Include the lower endpoint and exclude the upper endpoint by moving the equality.",
+      "Use == on both endpoints to accept the full interval."
+    ],
+    "answer": 1,
+    "why": "The first check includes zero. The second excludes 100. Both must pass.",
+    "source": "data = 0\nprint(0 < data <= 100)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0108-q0",
+    "lesson": "l0108",
+    "text": "Which statement builds a new outer list?",
+    "choices": [
+      "saved = rows.append(0)",
+      "saved = rows",
+      "saved = rows.copy()"
+    ],
+    "answer": 2,
+    "why": "copy creates another container. Assignment alone reuses the object and append returns None.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0108-q1",
+    "lesson": "l0108",
+    "text": "Why did an audit list gain a marker added to a working list?",
+    "choices": [
+      "Assignment always copies a list and links every later change.",
+      "The value of the marker turned the two names into a single variable.",
+      "Both names referred to the same mutable list, so one append affected both views."
+    ],
+    "answer": 2,
+    "why": "Both names referred to the same mutable list, so one append affected both views. Create a separate snapshot before changing a flat list. Nested records need more care, as you will see in the copying lesson.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0108-q2",
+    "lesson": "l0108",
+    "text": "Diagnose this attempt. Give a list a second name, append DONE through the second name and print the original list to demonstrate sharing.",
+    "choices": [
+      "The copy prevents sharing. Assign the original list directly for this experiment.",
+      "Copy data again just before printing it.",
+      "Append returns a new list, so use other = other.append(\"DONE\")."
+    ],
+    "answer": 0,
+    "why": "Assignment reuses the list. The method changes that very list, which the original name still references.",
+    "source": "data = ['A']\nother = data.copy()\nother.append(\"DONE\")\nprint(data)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0201-q0",
+    "lesson": "l0201",
+    "text": "When will an else block in an if chain run?",
+    "choices": [
+      "After any successful if block",
+      "Whenever the first if fails, even if an elif matches",
+      "When every preceding condition in that chain was false"
+    ],
+    "answer": 2,
+    "why": "Python chooses a single branch and skips the rest of that chain.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0201-q1",
+    "lesson": "l0201",
+    "text": "A negative amount also falls below the review threshold. How can it receive only the reject outcome?",
+    "choices": [
+      "Check the broad review threshold first and reject negatives in a later elif.",
+      "Check for negatives first, then use elif for review and else for acceptance.",
+      "Use two independent if statements and print for each match."
+    ],
+    "answer": 1,
+    "why": "Check for negatives first, then use elif for review and else for acceptance. Order overlapping rules from most specific to broadest. Give unexpected values a deliberate outcome.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0201-q2",
+    "lesson": "l0201",
+    "text": "Diagnose this attempt. Classify an account balance as DEBT below zero, EMPTY at zero and FUNDED above zero.",
+    "choices": [
+      "Move EMPTY to the final else while keeping the broad first check.",
+      "Remove the colon after elif to combine both comparisons.",
+      "Change <= to < so zero reaches the equality check."
+    ],
+    "answer": 2,
+    "why": "Check negative balances before zero. Only positive balances can reach the final branch.",
+    "source": "data = 0\nif data <= 0:\n    print(\"DEBT\")\nelif data == 0:\n    print(\"EMPTY\")\nelse:\n    print(\"FUNDED\")",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0202-q0",
+    "lesson": "l0202",
+    "text": "Which expression avoids dividing by zero when n is zero?",
+    "choices": [
+      "n == 0 and 10 / n > 2",
+      "10 / n > 2 and n != 0",
+      "n != 0 and 10 / n > 2"
+    ],
+    "answer": 2,
+    "why": "The first comparison must be false at zero for and to skip the division.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0202-q1",
+    "lesson": "l0202",
+    "text": "How can you safely classify a missing optional quantity before a range check?",
+    "choices": [
+      "Guard the comparison with quantity is not None and let and skip the comparison for missing input.",
+      "Use quantity or 1 to distinguish a missing field from zero.",
+      "Compare with zero first, then check for None using and."
+    ],
+    "answer": 0,
+    "why": "Guard the comparison with quantity is not None and let and skip the comparison for missing input. Put cheap checks and guards first. Give independent reasons for rejection separate branches when operators need diagnostics.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0202-q2",
+    "lesson": "l0202",
+    "text": "Diagnose this attempt. Report whether an optional integer is present and strictly positive, printing a Boolean.",
+    "choices": [
+      "Convert None to an integer before the comparison.",
+      "Move the presence test before the numeric test to protect the comparison.",
+      "Replace and with or without changing the order."
+    ],
+    "answer": 1,
+    "why": "Check presence on the left. Python avoids evaluating the numeric test for None.",
+    "source": "data = None\nprint(data > 0 and data is not None)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0203-q0",
+    "lesson": "l0203",
+    "text": "How many result expressions run for a single conditional expression?",
+    "choices": [
+      "None unless print appears inside each branch",
+      "One",
+      "Both, then Python discards one"
+    ],
+    "answer": 1,
+    "why": "The condition selects which one to evaluate. An unsafe operation can sit in a branch that is skipped.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0203-q1",
+    "lesson": "l0203",
+    "text": "How can a missing count default to 5 while preserving a measured zero?",
+    "choices": [
+      "Use 5 whenever count is less than or equal to zero.",
+      "Choose count or 5 because zero always passes a truth test.",
+      "Choose 5 only if the count is None and keep the supplied count otherwise."
+    ],
+    "answer": 2,
+    "why": "Choose 5 only if the count is None and keep the supplied count otherwise. Keep the two outcomes short and give the selected result a helpful name.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0203-q2",
+    "lesson": "l0203",
+    "text": "Diagnose this attempt. Use the default 30 for a missing timeout. Print the supplied integer unchanged when present, including zero.",
+    "choices": [
+      "Replace or with and so a missing value yields 30.",
+      "Test explicitly for None because or replaces a valid zero.",
+      "Reverse the operands of or to retain every supplied number."
+    ],
+    "answer": 1,
+    "why": "Test identity with None rather than truthiness. Zero goes to the final expression.",
+    "source": "data = 0\ntimeout = data or 30\nprint(timeout)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0204-q0",
+    "lesson": "l0204",
+    "text": "What happens to the body of for x in []?",
+    "choices": [
+      "It raises a syntax error",
+      "It runs once with x set to None",
+      "It runs zero times"
+    ],
+    "answer": 2,
+    "why": "An empty list supplies no items. Execution continues after the loop.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0204-q1",
+    "lesson": "l0204",
+    "text": "Where should a batch total be initialized and reported?",
+    "choices": [
+      "Initialize before iteration and report after the body so even an empty batch has a result.",
+      "Initialize on every row and report after the body.",
+      "Initialize after iteration and print before processing each row."
+    ],
+    "answer": 0,
+    "why": "Initialize before iteration and report after the body so even an empty batch has a result. Choose a starting value that also makes sense for an empty source.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0204-q2",
+    "lesson": "l0204",
+    "text": "Diagnose this attempt. Print the sum of the supplied integer adjustments. An empty list totals zero.",
+    "choices": [
+      "Print the current change instead of the combined total.",
+      "Use += so each adjustment contributes to the previous total.",
+      "Move total = 0 inside the loop to remember the last adjustment."
+    ],
+    "answer": 1,
+    "why": "Initialize the accumulator once. Add each adjustment to the running value. Display it after all rows.",
+    "source": "data = [5,-2,4]\ntotal = 0\nfor change in data:\n    total = change\nprint(total)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0205-q0",
+    "lesson": "l0205",
+    "text": "Which step counts from 5 towards 1?",
+    "choices": [
+      "1",
+      "-1",
+      "0"
+    ],
+    "answer": 1,
+    "why": "A negative step moves down. To include 1 use a stop below it, such as 0.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0205-q1",
+    "lesson": "l0205",
+    "text": "Why do range(0, 10, 5) and range(10, 20, 5) avoid a repeated page offset?",
+    "choices": [
+      "Each range excludes its start and includes its stop.",
+      "Both include 10 but range automatically removes duplicates across loops.",
+      "The first range excludes its stop, so only the second includes 10."
+    ],
+    "answer": 2,
+    "why": "The first range excludes its stop, so only the second includes 10. Use range for numeric progressions and a direct for loop when you need only the values.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0205-q2",
+    "lesson": "l0205",
+    "text": "Diagnose this attempt. Count down from a nonnegative integer through 1 and print the resulting list. Zero gives an empty list.",
+    "choices": [
+      "Add one to the starting value and keep the positive step.",
+      "Set the step to zero to turn the range around.",
+      "Supply a negative step because range defaults to increasing positions."
+    ],
+    "answer": 2,
+    "why": "Start at the supplied value and subtract one each time. Stopping before zero keeps the final positive tick.",
+    "source": "data = 4\nticks = range(data, 0)\nprint(list(ticks))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0206-q0",
+    "lesson": "l0206",
+    "text": "When does while check its condition?",
+    "choices": [
+      "Once at the start of the entire loop",
+      "Before each iteration",
+      "Only after the first iteration"
+    ],
+    "answer": 1,
+    "why": "The body is guarded by a new check each time, including the first time.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0206-q1",
+    "lesson": "l0206",
+    "text": "How can a worker draining up to ten pending rows per pass avoid looping after the last partial batch?",
+    "choices": [
+      "Continue until the count equals exactly zero while subtracting ten unconditionally.",
+      "Continue only while the remaining count is positive and reduce it every pass.",
+      "Reset the remaining count to the original size before each test."
+    ],
+    "answer": 1,
+    "why": "Continue only while the remaining count is positive and reduce it every pass. Identify what changes each time and show why it will eventually stop. Test a starting value already at the boundary.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0206-q2",
+    "lesson": "l0206",
+    "text": "Diagnose this attempt. Count how many times a positive integer can be halved using floor division before reaching 1. Print the number of divisions.",
+    "choices": [
+      "Use true division without changing the loop boundary.",
+      "Change the step increment to doubling so the count stops earlier.",
+      "Use > 1 to avoid counting one more division from 1 to 0."
+    ],
+    "answer": 2,
+    "why": "Count each halving as one step. The strict comparison leaves one untouched. Floor division removes any odd remainder.",
+    "source": "data = 8\nsteps = 0\nwhile data >= 1:\n    data = data // 2\n    steps += 1\nprint(steps)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0207-q0",
+    "lesson": "l0207",
+    "text": "What happens immediately after a pass statement?",
+    "choices": [
+      "The next iteration starts automatically",
+      "The function exits",
+      "Control continues to the next instruction"
+    ],
+    "answer": 2,
+    "why": "pass is an empty statement. It does not change the normal flow.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0207-q1",
+    "lesson": "l0207",
+    "text": "A trailer ends one file in a batch. How can you keep reading later files?",
+    "choices": [
+      "Break the outer file loop after the first trailer.",
+      "Break the inner row loop so the outer file loop advances.",
+      "Use pass at the trailer to stop all later rows in that file."
+    ],
+    "answer": 1,
+    "why": "Break the inner row loop so the outer file loop advances. Keep skip and stop conditions near the top. Include a test with data following a trailer.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0207-q2",
+    "lesson": "l0207",
+    "text": "Diagnose this attempt. Find the first negative number in a list. Print None if all values are nonnegative or the list is empty.",
+    "choices": [
+      "Replace pass with break to protect the first negative match.",
+      "Initialize first to zero so a missing match prints None.",
+      "Replace pass with continue so the next match cannot overwrite the first."
+    ],
+    "answer": 0,
+    "why": "Use None until a match is found. Store that number and stop before a later match can replace it.",
+    "source": "data = [0,-2,-6]\nfirst = None\nfor value in data:\n    if value < 0:\n        first = value\n        pass\nprint(first)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0208-q0",
+    "lesson": "l0208",
+    "text": "Which pattern accepts either of two exact text codes?",
+    "choices": [
+      "case \"A\" | \"B\":",
+      "case \"A\" or \"B\":",
+      "case A:"
+    ],
+    "answer": 0,
+    "why": "The pattern operator | means alternatives. A bare A would bind the input to a name.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0208-q1",
+    "lesson": "l0208",
+    "text": "Why should a migration router keep a wildcard case for action codes?",
+    "choices": [
+      "It can explicitly flag a newly introduced or misspelled code for review.",
+      "It makes all literal matches case-insensitive.",
+      "It makes Python execute every earlier matching case too."
+    ],
+    "answer": 0,
+    "why": "It can explicitly flag a newly introduced or misspelled code for review. Provide an explicit unknown route so new source codes surface for review.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0208-q2",
+    "lesson": "l0208",
+    "text": "Diagnose this attempt. Print WRITE for action I or U, REMOVE for D and REVIEW for all other actions.",
+    "choices": [
+      "Place the wildcard above D so it matches U first.",
+      "Use the literal \"I,U\" as the first pattern to match either code.",
+      "Include U as an alternative in the WRITE case."
+    ],
+    "answer": 2,
+    "why": "Combine both write operations in one pattern. Give deletion its own branch and send unexpected actions to review.",
+    "source": "data = 'U'\nmatch data:\n    case \"I\":\n        print(\"WRITE\")\n    case \"D\":\n        print(\"REMOVE\")\n    case _:\n        print(\"REVIEW\")",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0301-q0",
+    "lesson": "l0301",
+    "text": "Which expression selects the final character of a nonempty string of unknown length?",
+    "choices": [
+      "text[1]",
+      "text[-1]",
+      "text[len(text)]"
+    ],
+    "answer": 1,
+    "why": "Negative indices count from the right and start at -1. len(text) is one past the end.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0301-q1",
+    "lesson": "l0301",
+    "text": "A mapping document calls the fourth character a routing flag. What index should the parser use?",
+    "choices": [
+      "Use index -4 regardless of record length.",
+      "Use index 3 after verifying the record contains at least four characters.",
+      "Use index 4 because positions begin at one."
+    ],
+    "answer": 1,
+    "why": "Use index 3 after verifying the record contains at least four characters. Guard a position with a length check if a record may be short. Keep offsets in a single convention across the mapping.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0301-q2",
+    "lesson": "l0301",
+    "text": "Diagnose this attempt. Print the first and last characters joined directly. Use EMPTY when the input has no characters. A single character appears twice.",
+    "choices": [
+      "Use data[1] as the last character for every length.",
+      "Use len(data) + 1 to include the last character.",
+      "Use index -1 or len(data) - 1 because the length is beyond the final character."
+    ],
+    "answer": 2,
+    "why": "Check that a character exists before indexing. Concatenate the two endpoint strings. Empty text follows the fallback.",
+    "source": "data = 'Delta'\nif data:\n    print(data[0] + data[len(data)])\nelse:\n    print(\"EMPTY\")",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0302-q0",
+    "lesson": "l0302",
+    "text": "Which slice keeps offsets 2, 3 and 4?",
+    "choices": [
+      "data[2:5]",
+      "data[3:5]",
+      "data[2:4]"
+    ],
+    "answer": 0,
+    "why": "The first bound is included. The second is the first offset left out.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0302-q1",
+    "lesson": "l0302",
+    "text": "What can go wrong if a six-character record is sliced without a length check?",
+    "choices": [
+      "Any out-of-range slice always raises IndexError.",
+      "A truncated record can yield a shorter field without raising an exception.",
+      "Python pads the missing characters with spaces automatically."
+    ],
+    "answer": 1,
+    "why": "A truncated record can yield a shorter field without raising an exception. Validate the entire width first. For a one-based inclusive field from position 3 to 6 use the Python slice [2:6].",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0302-q2",
+    "lesson": "l0302",
+    "text": "Diagnose this attempt. Reverse the characters between a leading and trailing marker. The input always has at least two characters. Print only the reversed interior.",
+    "choices": [
+      "Stop the first slice at -1 to exclude the trailing marker before reversal.",
+      "Start the first slice at zero to skip the leading marker.",
+      "Use a step of 1 to drop the trailing marker."
+    ],
+    "answer": 0,
+    "why": "Drop the first character and stop before the last. Apply a step of -1 to the remaining string to reverse it.",
+    "source": "data = '<123>'\ninside = data[1:]\nprint(inside[::-1])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0303-q0",
+    "lesson": "l0303",
+    "text": "Which method removes whitespace only at the right end?",
+    "choices": [
+      "lstrip()",
+      "rstrip()",
+      "strip()"
+    ],
+    "answer": 1,
+    "why": "The r stands for right. Leading indentation stays in the result.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0303-q1",
+    "lesson": "l0303",
+    "text": "How can a loader preserve a raw name and still compare it without case or padding differences?",
+    "choices": [
+      "Apply upper to only one side and remove every internal space.",
+      "Store a separate key built with strip and casefold on both sides of the comparison.",
+      "Call strip without saving its return value, then compare the original strings."
+    ],
+    "answer": 1,
+    "why": "Store a separate key built with strip and casefold on both sides of the comparison. Normalize both sides of a comparison using the same rule. Keep identifiers case-sensitive when the source contract requires it.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0303-q2",
+    "lesson": "l0303",
+    "text": "Diagnose this attempt. Print whether the supplied text equals strasse after stripping outer whitespace and applying Unicode case folding.",
+    "choices": [
+      "Remove strip to improve recognition of padded strings.",
+      "Use upper and still compare against the lowercase literal.",
+      "Replace lower with casefold so ß can compare equal to ss."
+    ],
+    "answer": 2,
+    "why": "Trim outer spaces. Case folding can turn the German letter ß into ss, allowing a comparison that lower alone would miss.",
+    "source": "data = ' Straße '\nkey = data.strip().lower()\nprint(key == \"strasse\")",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0304-q0",
+    "lesson": "l0304",
+    "text": "Which operation removes exactly one leading SRC_ when present?",
+    "choices": [
+      "text.replace(\"SRC_\", \"\")",
+      "text.strip(\"SRC_\")",
+      "text.removeprefix(\"SRC_\")"
+    ],
+    "answer": 2,
+    "why": "removeprefix checks one exact token at the beginning. replace without a count would remove embedded occurrences too.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0304-q1",
+    "lesson": "l0304",
+    "text": "Why can an if check on find accidentally accept a row missing its delimiter?",
+    "choices": [
+      "A missing delimiter produces -1, which Python treats as true in a condition.",
+      "A missing delimiter always produces zero, which is true.",
+      "find inserts the delimiter at the end of the row."
+    ],
+    "answer": 0,
+    "why": "A missing delimiter produces -1, which Python treats as true in a condition. Use a direct membership check for presence. Verify the search result before using it as a slice boundary.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0304-q2",
+    "lesson": "l0304",
+    "text": "Diagnose this attempt. Print everything before the first equals sign. With no equals sign, print the entire input. A leading sign gives an empty field.",
+    "choices": [
+      "Add one to the stop to exclude the separator.",
+      "Test pos against -1 explicitly because position zero is also a valid match.",
+      "Swap find for in and use its Boolean result as the end offset."
+    ],
+    "answer": 1,
+    "why": "Find the first separator. Use it as the exclusive stop when present. On a miss retain the full line.",
+    "source": "data = '=v'\npos = data.find(\"=\")\nkey = data[:pos] if pos else data\nprint(key)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0305-q0",
+    "lesson": "l0305",
+    "text": "What does the f before a quoted string enable?",
+    "choices": [
+      "Conversion of every inserted value to a float",
+      "Evaluation of expressions inside braces",
+      "Automatic file output"
+    ],
+    "answer": 1,
+    "why": "The prefix marks a formatted string literal. It works with text and numbers.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0305-q1",
+    "lesson": "l0305",
+    "text": "Will formatting a five-digit batch ID with 04d enforce a four-character maximum?",
+    "choices": [
+      "Yes. Formatting raises an error for any five-digit integer.",
+      "Yes. Formatting keeps only the rightmost four digits.",
+      "No. The width is a minimum, so an oversized ID needs separate validation."
+    ],
+    "answer": 2,
+    "why": "No. The width is a minimum, so an oversized ID needs separate validation. Keep raw numbers for calculations. Apply a display rule only when creating the output.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0305-q2",
+    "lesson": "l0305",
+    "text": "Diagnose this attempt. Display a numeric duration with exactly two decimal places followed by a space and seconds.",
+    "choices": [
+      "Use .2f to specify decimal precision. The 2 without a dot sets minimum width.",
+      "Delete the f prefix so braces perform the formatting.",
+      "Use 02d to preserve fractional digits."
+    ],
+    "answer": 0,
+    "why": "The braces supply the value and .2f sets fixed-point display to two decimal places. Text outside the braces appears unchanged.",
+    "source": "data = 12.5\nprint(f\"{data:2f} seconds\")",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0306-q0",
+    "lesson": "l0306",
+    "text": "Which object supplies the join method?",
+    "choices": [
+      "The separator string",
+      "The length of the record",
+      "The list of fields"
+    ],
+    "answer": 0,
+    "why": "The separator determines what goes between the field strings, so the operation belongs to it.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0306-q1",
+    "lesson": "l0306",
+    "text": "How can a parser keep the empty middle field of A||B?",
+    "choices": [
+      "Split on whitespace so Python infers the pipe delimiter.",
+      "Split on the explicit pipe and retain all three list entries.",
+      "Replace repeated pipes with one before splitting."
+    ],
+    "answer": 1,
+    "why": "Split on the explicit pipe and retain all three list entries. Use split for a simple unquoted contract. Quoted fields need a parser that understands escaping.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0306-q2",
+    "lesson": "l0306",
+    "text": "Diagnose this attempt. Split a configuration entry at only the first equals sign and print the resulting list. If the sign is missing keep a one-item list.",
+    "choices": [
+      "Pass 1 as the second argument to preserve any additional equals signs.",
+      "Use split without arguments so only equals signs become separators.",
+      "Pass 0 as the second argument to make exactly one cut."
+    ],
+    "answer": 0,
+    "why": "The second argument limits cuts to one, so later equals signs stay inside the value.",
+    "source": "data = 'token=a=b'\nparts = data.split(\"=\")\nprint(parts)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0307-q0",
+    "lesson": "l0307",
+    "text": "What type does the default CSV reader use for a field containing 007?",
+    "choices": [
+      "float",
+      "int",
+      "str"
+    ],
+    "answer": 2,
+    "why": "Fields are text by default. A separate conversion step can parse quantities later.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0307-q1",
+    "lesson": "l0307",
+    "text": "A customer name includes a comma inside quotes. Why would a plain split inflate the field count?",
+    "choices": [
+      "CSV readers silently delete all commas including those within names.",
+      "split starts a new field at each capital letter.",
+      "split treats every comma as a separator. A CSV reader tracks when it is inside quotes."
+    ],
+    "answer": 2,
+    "why": "split treats every comma as a separator. A CSV reader tracks when it is inside quotes. Test quoted delimiters and trailing empty fields. Validate field count independently of parsing.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0307-q2",
+    "lesson": "l0307",
+    "text": "Diagnose this attempt. Parse one nonempty quoted pipe record and print the number of actual fields, including trailing blanks.",
+    "choices": [
+      "Use split with one cut so quoted records of all widths work.",
+      "Use csv.reader with delimiter set to a pipe so quoted pipes stay inside fields.",
+      "Discard empty fields after splitting to account for every quoted pipe."
+    ],
+    "answer": 1,
+    "why": "Tell the reader which delimiter to recognize. Count the returned fields after quoted pipes have been protected.",
+    "source": "data = 'a|\"b|c\"|'\nrow = data.split(\"|\")\nprint(len(row))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0308-q0",
+    "lesson": "l0308",
+    "text": "What does encode return for a string using UTF-8?",
+    "choices": [
+      "Another str with accents removed",
+      "bytes",
+      "A list of character names"
+    ],
+    "answer": 1,
+    "why": "Encoding produces the byte sequence needed by a byte-oriented destination.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0308-q1",
+    "lesson": "l0308",
+    "text": "Why might a four-character name exceed a four-byte destination field?",
+    "choices": [
+      "Python always adds a four-byte terminator to strings.",
+      "Every string uses exactly twice its character count in UTF-8.",
+      "Some Unicode code points use more than one byte in UTF-8."
+    ],
+    "answer": 2,
+    "why": "Some Unicode code points use more than one byte in UTF-8. Confirm the source encoding and whether offsets refer to characters or bytes. Keep invalid data available for investigation.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0308-q2",
+    "lesson": "l0308",
+    "text": "Diagnose this attempt. A source uses Latin-1 and supplies text whose characters can all be encoded there. Simulate the source, decode those bytes properly, then print the restored text.",
+    "choices": [
+      "Use str(raw).strip() to interpret arbitrary bytes as Latin-1.",
+      "Decode all Latin-1 sources as UTF-8 regardless of the contract.",
+      "Use raw.decode with latin-1 to recover the original characters."
+    ],
+    "answer": 2,
+    "why": "Create a Latin-1 byte stream. Decode it with the matching source encoding to recover the text.",
+    "source": "data = 'Málaga'\nraw = data.encode(\"latin-1\")\nrestored = str(raw)\nprint(restored)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0309-q0",
+    "lesson": "l0309",
+    "text": "Which fragment means one or more ASCII digits?",
+    "choices": [
+      "[0-9]+",
+      "[A-Z]+",
+      "[0-9]{1}"
+    ],
+    "answer": 0,
+    "why": "The bracket range restricts each character to ASCII digits and the plus sign allows a run.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0309-q1",
+    "lesson": "l0309",
+    "text": "How do you stop a loader accepting xxAB123yy as a valid two-letter, three-digit key?",
+    "choices": [
+      "Use findall and accept any row with one matching fragment.",
+      "Use search and check only whether any fragment matched.",
+      "Use fullmatch with the exact pattern so the entire field must conform."
+    ],
+    "answer": 2,
+    "why": "Use fullmatch with the exact pattern so the entire field must conform. Describe the contract in words before writing the pattern. Test one extra character on each end and a blank.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0309-q2",
+    "lesson": "l0309",
+    "text": "Diagnose this attempt. Print a Boolean indicating whether the entire input is exactly two ASCII uppercase letters followed by three ASCII digits.",
+    "choices": [
+      "Change the final count to four to reject prefixes.",
+      "Drop the raw-string marker to enforce whole-field matching.",
+      "Use fullmatch because a search can succeed inside a longer invalid value."
+    ],
+    "answer": 2,
+    "why": "Check both repetition counts against the entire string. A failed match returns None, so test for a present result.",
+    "source": "data = 'xAB123'\nimport re\nmatch = re.search(r\"[A-Z]{2}[0-9]{3}\", data)\nprint(match is not None)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0401-q0",
+    "lesson": "l0401",
+    "text": "How does append differ from extend when given a list?",
+    "choices": [
+      "append stores one list object and extend adds its individual elements",
+      "Both always add a single nested list",
+      "extend first removes duplicate values"
+    ],
+    "answer": 0,
+    "why": "append takes a single item even when that item is another list.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0401-q1",
+    "lesson": "l0401",
+    "text": "Why can repeatedly inserting at position zero slow a growing file buffer?",
+    "choices": [
+      "Each insert shifts existing entries, so n front insertions can take quadratic total work.",
+      "Position zero always requires sorting the existing entries.",
+      "Python searches a disk index before every list insertion."
+    ],
+    "answer": 0,
+    "why": "Each insert shifts existing entries, so n front insertions can take quadratic total work. Append while reading and process in order. Avoid moving the entire list on each row.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0401-q2",
+    "lesson": "l0401",
+    "text": "Diagnose this attempt. Add the two separate markers CHECK and END to a list and print the resulting flat list.",
+    "choices": [
+      "Use extend so the two markers become separate elements.",
+      "Reverse the marker list before appending to flatten it.",
+      "Pass both strings as two arguments to append."
+    ],
+    "answer": 0,
+    "why": "Pass both markers as a sequence to extend so they occupy adjacent positions.",
+    "source": "data = ['A','B']\ndata.append([\"CHECK\", \"END\"])\nprint(data)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0402-q0",
+    "lesson": "l0402",
+    "text": "Which expression creates a tuple with exactly one element?",
+    "choices": [
+      "[\"IN\"]",
+      "(\"IN\",)",
+      "(\"IN\")"
+    ],
+    "answer": 1,
+    "why": "The comma creates the tuple. The parentheses alone only group the expression.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0402-q1",
+    "lesson": "l0402",
+    "text": "Why choose a tuple of two text fields for a composite account ID?",
+    "choices": [
+      "It concatenates both strings and removes duplicate characters.",
+      "It keeps both fields distinct and prevents changing the slots after construction.",
+      "It automatically sorts the two key fields before comparison."
+    ],
+    "answer": 1,
+    "why": "It keeps both fields distinct and prevents changing the slots after construction. Use named variables for frequently read columns so business rules do not depend on scattered indexes.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0402-q2",
+    "lesson": "l0402",
+    "text": "Diagnose this attempt. Separate a nonempty record into its first field and the remaining list. Print the first field on one line and the remaining list on the next.",
+    "choices": [
+      "Wrap the input in a one-element list to make the first field accessible.",
+      "Remove the star so fields gathers all unused positions automatically.",
+      "Move the starred target after key so key receives the first field."
+    ],
+    "answer": 2,
+    "why": "The unstarred name receives the first value. The starred name collects the rest, even when nothing remains.",
+    "source": "data = ['A',2,3]\n*fields, key = data\nprint(key)\nprint(fields)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0403-q0",
+    "lesson": "l0403",
+    "text": "Which operation selects values present in the left set and absent from the right?",
+    "choices": [
+      "left - right",
+      "left & right",
+      "left | right"
+    ],
+    "answer": 0,
+    "why": "Difference removes every member also present in the right set.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0403-q1",
+    "lesson": "l0403",
+    "text": "How can an enrichment step check millions of rows against a modest reference list efficiently?",
+    "choices": [
+      "Append each matched row to the reference list before the next scan.",
+      "Build one set of reference IDs and reuse it for average constant-time membership checks.",
+      "Convert the reference list into a new set for every record."
+    ],
+    "answer": 1,
+    "why": "Build one set of reference IDs and reuse it for average constant-time membership checks. Use a set to remember which keys have appeared and a list to preserve the order of first occurrences.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0403-q2",
+    "lesson": "l0403",
+    "text": "Diagnose this attempt. Two lists represent yesterday and today. Print the number of distinct IDs newly present today.",
+    "choices": [
+      "Use union to exclude keys already present.",
+      "Reverse the difference to count additions instead of removals.",
+      "Use intersection to count the newly added keys."
+    ],
+    "answer": 1,
+    "why": "Unpack in time order. Remove all old keys from the current set before counting.",
+    "source": "data = [[1,2],[2,3,4]]\nold, new = data\nadded = set(old) - set(new)\nprint(len(added))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0404-q0",
+    "lesson": "l0404",
+    "text": "What does a membership test on a dictionary inspect by default?",
+    "choices": [
+      "Only the most recently added pair",
+      "Values",
+      "Keys"
+    ],
+    "answer": 2,
+    "why": "Use key in mapping to check existence before a required lookup.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0404-q1",
+    "lesson": "l0404",
+    "text": "Why can a plain dictionary lose multiple contacts for one account?",
+    "choices": [
+      "Dictionary lookups ignore duplicate text values across different keys.",
+      "Assigning to the same account key repeatedly replaces its previous value.",
+      "Dictionary keys are automatically converted to integers."
+    ],
+    "answer": 1,
+    "why": "Assigning to the same account key repeatedly replaces its previous value. Decide what duplicate keys mean before building a lookup. Test present zero values independently from missing keys.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0404-q2",
+    "lesson": "l0404",
+    "text": "Diagnose this attempt. Print the discount field when present, including an explicit zero. Use 10 only when the key is missing.",
+    "choices": [
+      "Use data[\"discount\"] or 10 to protect against missing keys.",
+      "Supply the fallback to get directly so a stored zero survives.",
+      "Reverse the arguments of get so the number becomes the key."
+    ],
+    "answer": 1,
+    "why": "Let get select the fallback on a missing key. A stored zero is still a successful lookup.",
+    "source": "data = {'discount':0}\nprint(data.get(\"discount\") or 10)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0405-q0",
+    "lesson": "l0405",
+    "text": "Which operation reads the first item from a required nonempty lines list in a record?",
+    "choices": [
+      "row[0][\"lines\"]",
+      "row[\"lines\"][0]",
+      "row[\"lines\", 0]"
+    ],
+    "answer": 1,
+    "why": "First look up the list by its key, then select the first position. The comma would create a tuple key.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0405-q1",
+    "lesson": "l0405",
+    "text": "How can a lookup retain several phone numbers per customer in source order?",
+    "choices": [
+      "Replace the stored number with the newest on each visit.",
+      "Keep one shared list and assign it to every customer ID.",
+      "Store a separate list under each customer ID and append numbers as they arrive."
+    ],
+    "answer": 2,
+    "why": "Store a separate list under each customer ID and append numbers as they arrive. Separate parent fields from child loops and include parents with no children in your tests.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0405-q2",
+    "lesson": "l0405",
+    "text": "Diagnose this attempt. Sum every amount in a customer's orders list and print the total. An empty list totals zero.",
+    "choices": [
+      "Add each child amount to the existing total using +=.",
+      "Read amount directly from the parent record.",
+      "Move the initialization inside the loop to keep prior child amounts."
+    ],
+    "answer": 0,
+    "why": "Read the orders list from the parent. Each child contributes its own amount to one accumulator.",
+    "source": "data = {'orders':[{'amount':2},{'amount':3}]}\ntotal = 0\nfor order in data[\"orders\"]:\n    total = order[\"amount\"]\nprint(total)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0406-q0",
+    "lesson": "l0406",
+    "text": "When does a list comprehension evaluate its result expression for a given item?",
+    "choices": [
+      "Only when the result list is printed",
+      "After its optional filter passes",
+      "Before testing the filter even for rejected items"
+    ],
+    "answer": 1,
+    "why": "The filter can guard the expression against values it cannot handle.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0406-q1",
+    "lesson": "l0406",
+    "text": "A mapping needs to keep all rows but replace negative readings with zero. Where does the condition belong?",
+    "choices": [
+      "After for as a filter that drops negative readings.",
+      "Inside the expression before for so every row yields a value.",
+      "After the closing bracket to transform each element of the list."
+    ],
+    "answer": 1,
+    "why": "Inside the expression before for so every row yields a value. Prefer an ordinary loop when a transformation requires several steps, multiple outputs or a detailed reject reason.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0406-q2",
+    "lesson": "l0406",
+    "text": "Diagnose this attempt. Replace each negative reading with zero and print the full list. Preserve duplicates and all positions.",
+    "choices": [
+      "Reverse the trailing inequality to retain every original position.",
+      "Move the choice before for and give it an else branch to preserve negative positions as zeros.",
+      "Append one zero at the end regardless of which positions were negative."
+    ],
+    "answer": 1,
+    "why": "Place a two-way choice in the output expression. Each original value contributes exactly one element.",
+    "source": "data = [-1,4,0]\nclean = [x for x in data if x >= 0]\nprint(clean)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0407-q0",
+    "lesson": "l0407",
+    "text": "Which feature distinguishes a dictionary comprehension from a set comprehension?",
+    "choices": [
+      "A required trailing if condition",
+      "Square brackets around the expression",
+      "A colon between key and value expressions"
+    ],
+    "answer": 2,
+    "why": "Both use braces, but only a mapping constructs a key-value pair for each accepted item.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0407-q1",
+    "lesson": "l0407",
+    "text": "Two source IDs become identical after trimming. What will a dictionary comprehension do?",
+    "choices": [
+      "Create a separate list automatically for duplicate values.",
+      "Keep one entry with the value from the last occurrence of that cleaned key.",
+      "Raise an exception on the second occurrence."
+    ],
+    "answer": 1,
+    "why": "Keep one entry with the value from the last occurrence of that cleaned key. Choose a duplicate policy before collecting values. Compare record and unique-key counts when collisions matter.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0407-q2",
+    "lesson": "l0407",
+    "text": "Diagnose this attempt. Build a printed dictionary of uppercase plan code to price from input pairs. The last price wins after normalization.",
+    "choices": [
+      "Normalize the computed key with upper before dictionary insertion.",
+      "Convert each price to uppercase to merge code variants.",
+      "Turn the input pairs into a set to keep only the latest price."
+    ],
+    "answer": 0,
+    "why": "Unpack a code and price. Normalize only the key. Repeating a normalized key replaces the old price.",
+    "source": "data = [('a',1),('A',3)]\nprices = {key: price for key, price in data}\nprint(prices)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0408-q0",
+    "lesson": "l0408",
+    "text": "Which operation returns a new sorted list without changing the original list?",
+    "choices": [
+      "data.sort()",
+      "data.reverse()",
+      "sorted(data)"
+    ],
+    "answer": 2,
+    "why": "sorted builds a new list. The two methods mutate the list in place.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0408-q1",
+    "lesson": "l0408",
+    "text": "A file has equal amounts in several records. How can you sort by amount and retain arrival order among ties?",
+    "choices": [
+      "Add the customer name as a second key to guarantee arrival order.",
+      "Convert all the records to a set before sorting.",
+      "Use a stable sort with only the amount as the comparison key."
+    ],
+    "answer": 2,
+    "why": "Use a stable sort with only the amount as the comparison key. Specify deterministic tie-breakers. Keep the original list when its order is meaningful.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0408-q2",
+    "lesson": "l0408",
+    "text": "Diagnose this attempt. Sort names by increasing length while keeping source order for equal lengths. Print the list.",
+    "choices": [
+      "Supply key=len because default string ordering compares text instead of lengths.",
+      "Set reverse=True to sort all names by increasing length.",
+      "Call len(data) and pass that number as the key operation."
+    ],
+    "answer": 0,
+    "why": "Pass len itself as the key operation. Python invokes it once per name. Equal lengths retain their relative order.",
+    "source": "data = ['zz','a','bb','c']\nprint(sorted(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0409-q0",
+    "lesson": "l0409",
+    "text": "Which check tests whether two lists are the very same object?",
+    "choices": [
+      "a is b",
+      "a == b",
+      "len(a) == len(b)"
+    ],
+    "answer": 0,
+    "why": "Equality compares contents. Identity checks the object itself.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0409-q1",
+    "lesson": "l0409",
+    "text": "Why might an audit snapshot show a later change to a nested address?",
+    "choices": [
+      "A dictionary always recomputes older values from the latest record.",
+      "Changing an address also modifies every identical string in memory.",
+      "The outer mapping was copied but both versions shared the address dictionary."
+    ],
+    "answer": 2,
+    "why": "The outer mapping was copied but both versions shared the address dictionary. Copy only the branches you will edit when the data model is clear. Test both source and target after a transformation.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0409-q2",
+    "lesson": "l0409",
+    "text": "Diagnose this attempt. Make an independent copy of a record with a tags list. Append checked to the copy's tags, then print the original tags and revised tags on separate lines.",
+    "choices": [
+      "Use another shallow copy of the outer mapping to isolate all levels.",
+      "Copy the nested tags list as well so the source is isolated.",
+      "Compare dictionaries with is before appending to prevent mutations."
+    ],
+    "answer": 1,
+    "why": "Copy the nested list along with its parent before appending. Compare both tag lists after the edit.",
+    "source": "data = {'tags':['a']}\nrevised = data.copy()\nrevised[\"tags\"].append(\"checked\")\nprint(data[\"tags\"])\nprint(revised[\"tags\"])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0410-q0",
+    "lesson": "l0410",
+    "text": "What does counts[\"x\"] return when counts is an empty Counter?",
+    "choices": [
+      "0",
+      "A KeyError exception",
+      "None"
+    ],
+    "answer": 0,
+    "why": "A Counter treats a missing count as zero. Ordinary dictionary lookup has different behavior.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0410-q1",
+    "lesson": "l0410",
+    "text": "Which container helps total invoice amounts separately for each account?",
+    "choices": [
+      "A defaultdict with int as the default factory provides a zero starting amount for each new account.",
+      "One list shared by all accounts adds their amounts automatically.",
+      "A Counter of the account IDs calculates the total amount paid."
+    ],
+    "answer": 0,
+    "why": "A defaultdict with int as the default factory provides a zero starting amount for each new account. Choose Counter for frequencies, numeric accumulators for sums and lists only when each individual value is needed.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0410-q2",
+    "lesson": "l0410",
+    "text": "Diagnose this attempt. Sum integer amounts per account, including negative adjustments. Print a plain dictionary in first-seen account order.",
+    "choices": [
+      "Change the factory to list to make += 1 sum monetary values.",
+      "Add the amount instead of one to accumulate invoice values per account.",
+      "Sort the input before counting so each amount is included."
+    ],
+    "answer": 1,
+    "why": "Give defaultdict the int factory. An unseen account starts at zero. Add each amount to the current total, then display a regular mapping.",
+    "source": "data = [('A',3),('B',2),('A',-1)]\nfrom collections import defaultdict\ntotals = defaultdict(int)\nfor account, amount in data:\n    totals[account] += 1\nprint(dict(totals))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0411-q0",
+    "lesson": "l0411",
+    "text": "Which operation removes the oldest entry from a deque that receives new entries on the right?",
+    "choices": [
+      "appendleft()",
+      "popleft()",
+      "pop()"
+    ],
+    "answer": 1,
+    "why": "The first entry sits on the left. pop removes from the right while appendleft adds a new item.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0411-q1",
+    "lesson": "l0411",
+    "text": "How can an error report retain only the last five source lines during streaming?",
+    "choices": [
+      "Use a fixed tuple and append each new line to it in place.",
+      "Use a set and remove an arbitrary entry when six lines arrive.",
+      "Append each line to a deque with maxlen set to five so older entries expire."
+    ],
+    "answer": 2,
+    "why": "Append each line to a deque with maxlen set to five so older entries expire. Name record fields after the source contract and keep queue capacity separate from business rules.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0411-q2",
+    "lesson": "l0411",
+    "text": "Diagnose this attempt. Remove one oldest item from the supplied queue if possible. Print the remaining items as a list in arrival order.",
+    "choices": [
+      "Set maxlen to one so all unprocessed records remain.",
+      "Use appendleft before pop to remove the oldest record.",
+      "Use popleft so the oldest item leaves first."
+    ],
+    "answer": 2,
+    "why": "Build a queue preserving arrival order. Guard the left removal and convert the remaining deque to a list for display.",
+    "source": "data = ['a','b','c']\nfrom collections import deque\npending = deque(data)\nif pending:\n    pending.pop()\nprint(list(pending))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0501-q0",
+    "lesson": "l0501",
+    "text": "When does the body of a function defined with def normally run?",
+    "choices": [
+      "When the function is called",
+      "When the interpreter reads its first indented line",
+      "Every time its name is mentioned"
+    ],
+    "answer": 0,
+    "why": "The definition creates the function. A call with parentheses invokes its body.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0501-q1",
+    "lesson": "l0501",
+    "text": "Why should a shared field cleaner return its result instead of only printing it?",
+    "choices": [
+      "Printing a value prevents any later input from reaching the function.",
+      "Python automatically captures every print as a returned string.",
+      "The caller can reuse the returned value in another transformation or store it in a record."
+    ],
+    "answer": 2,
+    "why": "The caller can reuse the returned value in another transformation or store it in a record. Give transformations one responsibility. Return data and let the caller decide where to send it.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0501-q2",
+    "lesson": "l0501",
+    "text": "Diagnose this attempt. Write a function returning the first nonblank trimmed text from a list, or None when no text qualifies. Print the return value.",
+    "choices": [
+      "Keep the bare return and remove the outer print to handle every empty case.",
+      "Return the trimmed text directly so the outer print receives it and no extra None appears.",
+      "Replace the early return with continue to keep the first result."
+    ],
+    "answer": 1,
+    "why": "Inspect values in order. An early return exits the entire function on the first match. The final return handles exhaustion.",
+    "source": "data = ['  ',' a ','b']\ndef first_text(values):\n    for value in values:\n        if value.strip():\n            print(value.strip())\n            return\n    return None\nprint(first_text(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0502-q0",
+    "lesson": "l0502",
+    "text": "When is an ordinary default argument expression evaluated?",
+    "choices": [
+      "Every time an argument is omitted",
+      "When the def statement executes",
+      "Only after the function returns"
+    ],
+    "answer": 1,
+    "why": "A definition saves its default values for use by future calls.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0502-q1",
+    "lesson": "l0502",
+    "text": "Why might a new file's audit list contain entries from a previous file?",
+    "choices": [
+      "Using a keyword argument causes lists to share all current elements.",
+      "A mutable default list can remain attached to the function across calls.",
+      "Python creates a fresh list on every call but automatically combines them."
+    ],
+    "answer": 1,
+    "why": "A mutable default list can remain attached to the function across calls. Use keywords for settings whose meaning would be unclear from a number alone. Allocate fresh mutable state inside the call.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0502-q2",
+    "lesson": "l0502",
+    "text": "Diagnose this attempt. Write a function that adds a label to a list, creating a new list if omitted. Call it twice without a list, first with the input and then with END. Print both results on separate lines, each containing only its own label.",
+    "choices": [
+      "Use labels.copy() only on the returned value to stop the original default from growing.",
+      "Pass label by keyword to make Python recreate the default list.",
+      "Allocate a fresh list inside the function whenever the caller omits labels."
+    ],
+    "answer": 2,
+    "why": "Use None as the signal to allocate a list inside the body. Each omitted list now gets an independent container. Return the updated list to its caller.",
+    "source": "data = 'OPEN'\ndef collect(label, labels=[]):\n    labels.append(label)\n    return labels\nprint(collect(data))\nprint(collect(\"END\"))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0503-q0",
+    "lesson": "l0503",
+    "text": "In def emit(row, /, *, mode), how must mode be supplied?",
+    "choices": [
+      "By position after row",
+      "By position before row",
+      "By keyword"
+    ],
+    "answer": 2,
+    "why": "The slash makes row positional-only. The star makes mode keyword-only.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0503-q1",
+    "lesson": "l0503",
+    "text": "How can a shared validator make callers label both lower and upper bounds explicitly?",
+    "choices": [
+      "Put both parameters after a bare star in the signature.",
+      "Put both before a slash and supply no defaults.",
+      "Give both parameters default values without using any signature markers."
+    ],
+    "answer": 0,
+    "why": "Put both parameters after a bare star in the signature. Use keyword-only settings for flags or multiple similar numeric limits. Keep the interface no more restrictive than the contract requires.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0503-q2",
+    "lesson": "l0503",
+    "text": "Diagnose this attempt. Write a function with a keyword-only width that uses str.rjust(width, \"0\") to pad a text code on the left. Print the code padded to at least five characters.",
+    "choices": [
+      "Supply width=5 because width is keyword-only.",
+      "Pass the star itself between the arguments in the call.",
+      "Move 5 before data so width becomes the first positional value."
+    ],
+    "answer": 0,
+    "why": "The bare star requires a named width. rjust puts zeros on the left until the minimum width is reached and preserves longer text.",
+    "source": "data = '27'\ndef pad(code, *, width):\n    return code.rjust(width, \"0\")\nprint(pad(data, 5))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0504-q0",
+    "lesson": "l0504",
+    "text": "Which container holds extra keyword arguments inside a function?",
+    "choices": [
+      "A set",
+      "A dictionary",
+      "A tuple"
+    ],
+    "answer": 1,
+    "why": "Each extra named argument has a name and a value, so Python gathers them in a mapping.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0504-q1",
+    "lesson": "l0504",
+    "text": "Why can a report function receive a whole list as one element of args?",
+    "choices": [
+      "Python always converts an argument tuple into a list of lists.",
+      "A star in the definition automatically flattens nested lists.",
+      "The caller passed a list directly instead of expanding it with a single star."
+    ],
+    "answer": 2,
+    "why": "The caller passed a list directly instead of expanding it with a single star. Use explicit parameters for required fields. Reserve flexible arguments for genuinely variable input.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0504-q2",
+    "lesson": "l0504",
+    "text": "Diagnose this attempt. Write a function accepting arbitrary named fields and returning their sorted names. Expand the supplied dictionary and print the resulting list.",
+    "choices": [
+      "Expand the mapping with two stars to supply named arguments.",
+      "Pass the mapping as a single positional argument for **fields.",
+      "Put a slash after **fields to accept keyword expansion."
+    ],
+    "answer": 0,
+    "why": "Expand the mapping into keyword arguments. The function gathers them under fields, and sorting a mapping uses its keys.",
+    "source": "data = {'z':1,'a':2}\ndef columns(**fields):\n    return sorted(fields)\nprint(columns(*data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0505-q0",
+    "lesson": "l0505",
+    "text": "Where does a function normally look first for a name?",
+    "choices": [
+      "The module's global scope",
+      "Its local scope",
+      "The built-in scope"
+    ],
+    "answer": 1,
+    "why": "Local bindings take priority. An enclosing function can also supply names before module or built-in lookup.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0505-q1",
+    "lesson": "l0505",
+    "text": "Why does assigning a new local list differ from appending to a list parameter?",
+    "choices": [
+      "Function parameters always receive deep copies of their inputs.",
+      "Both operations replace the caller's variable automatically.",
+      "Rebinding changes the local name, while appending mutates an object the caller may also reference."
+    ],
+    "answer": 2,
+    "why": "Rebinding changes the local name, while appending mutates an object the caller may also reference. Pass context as an argument and return updated state so another batch cannot silently alter the result.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0505-q2",
+    "lesson": "l0505",
+    "text": "Diagnose this attempt. A module-level fee is 3. Return a new local fee equal to the supplied integer plus that base fee. Print the result and the unchanged base fee.",
+    "choices": [
+      "Declare fee global and update it so the base always stays three.",
+      "Place the outer fee below the call to force a global lookup.",
+      "Use a different result name because assignment makes fee local before its first read."
+    ],
+    "answer": 2,
+    "why": "Read the outer fee and store the calculation in a separate local name. Nothing assigns to the outer binding.",
+    "source": "data = 10\nfee = 3\ndef quote(amount):\n    fee = fee + amount\n    return fee\nprint(quote(data), fee)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0506-q0",
+    "lesson": "l0506",
+    "text": "What does lambda value: value * 3 produce when evaluated by itself?",
+    "choices": [
+      "A function waiting for one argument",
+      "The integer three",
+      "A list of tripled values"
+    ],
+    "answer": 0,
+    "why": "The expression creates a callable. Its body runs when a caller supplies a value.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0506-q1",
+    "lesson": "l0506",
+    "text": "How can the same batch runner apply different cleansing rules without duplicating its loop?",
+    "choices": [
+      "Accept a transformation argument and call it once per record.",
+      "Change the global input variable every time a new rule is needed.",
+      "Run the transformation once on the first record and pass its result as the function."
+    ],
+    "answer": 0,
+    "why": "Accept a transformation argument and call it once per record. Keep lambdas short. Give complicated business logic a named function with its own tests.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0506-q2",
+    "lesson": "l0506",
+    "text": "Diagnose this attempt. Sort pairs of name and numeric score by descending score, then ascending name. Print the sorted pairs as a list.",
+    "choices": [
+      "Reverse the input before sorting both fields in descending order.",
+      "Negate only the numeric key and remove reverse so ties stay alphabetical.",
+      "Use only name as the key to guarantee scores come first."
+    ],
+    "answer": 1,
+    "why": "Negate the numeric score so larger values come first in ascending order. Use the name unchanged as the tie-breaker in the tuple.",
+    "source": "data = [('Z',7),('A',7),('B',8)]\nprint(sorted(data, key=lambda row: (row[1], row[0]), reverse=True))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0507-q0",
+    "lesson": "l0507",
+    "text": "Which initial value preserves a product when reducing a list by multiplication?",
+    "choices": [
+      "0",
+      "None",
+      "1"
+    ],
+    "answer": 2,
+    "why": "Multiplying by one preserves the other factor. It also gives a defined result for an empty product.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0507-q1",
+    "lesson": "l0507",
+    "text": "An audit reads a map object to build a preview and later sees no rows. Why?",
+    "choices": [
+      "map drops every value whose transformed result is zero.",
+      "The preview consumed the iterator. Recreate it from the source or retain the materialized results.",
+      "The map function changes the source list into empty text."
+    ],
+    "answer": 1,
+    "why": "The preview consumed the iterator. Recreate it from the source or retain the materialized results. Choose a comprehension when it makes a combined filter and transform easier to read. Supply a meaningful identity value for empty reductions.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0507-q2",
+    "lesson": "l0507",
+    "text": "Diagnose this attempt. Keep only even integers using filter and print them as a list. Include zero and negative evens.",
+    "choices": [
+      "Switch the order of arguments so the list acts as a predicate.",
+      "Compare the remainder with zero because filter discards a falsey zero remainder.",
+      "Use map with the same lambda to return original even values."
+    ],
+    "answer": 1,
+    "why": "The lambda returns True exactly when division by two leaves no remainder. filter yields the original items that pass.",
+    "source": "data = [-2,0,3,4]\nevens = filter(lambda x: x % 2, data)\nprint(list(evens))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0508-q0",
+    "lesson": "l0508",
+    "text": "What must happen along each recursive path for a terminating countdown?",
+    "choices": [
+      "Each call must use exactly the same argument",
+      "The function must print before calling itself",
+      "The argument must progress towards a reachable stopping condition"
+    ],
+    "answer": 2,
+    "why": "Progress and a base case make a finite recursion. Printing alone cannot stop it.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0508-q1",
+    "lesson": "l0508",
+    "text": "How does a recursive tree walker know when to stop descending into a record?",
+    "choices": [
+      "A base case identifies a leaf and returns its contribution directly.",
+      "Python automatically detects the business meaning of every leaf.",
+      "A recursive call automatically skips any object visited earlier."
+    ],
+    "answer": 0,
+    "why": "A base case identifies a leaf and returns its contribution directly. Use a loop for a simple counter and an explicit stack for untrusted depths. Here inputs are finite, acyclic and at most 30 levels deep.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0508-q2",
+    "lesson": "l0508",
+    "text": "Diagnose this attempt. For an integer from 0 through 1000000, count decimal digits recursively. Zero has one digit. Print the count.",
+    "choices": [
+      "Use n // 100 to discard exactly one digit.",
+      "Use n < 10 because ten has two digits and still requires another step.",
+      "Remove the added one to avoid recounting the argument."
+    ],
+    "answer": 1,
+    "why": "A single digit contributes one directly. Otherwise remove the final digit by floor division and add one to the count of the remaining digits.",
+    "source": "data = 100\ndef digits(n):\n    if n <= 10:\n        return 1\n    return 1 + digits(n // 10)\nprint(digits(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0509-q0",
+    "lesson": "l0509",
+    "text": "Why return transform instead of transform() from a function factory?",
+    "choices": [
+      "Parentheses permanently freeze all input arguments",
+      "The caller needs the function itself for later calls",
+      "Only a called function can refer to its enclosing scope"
+    ],
+    "answer": 1,
+    "why": "Calling immediately supplies the result of the inner operation instead of a reusable callable.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0509-q1",
+    "lesson": "l0509",
+    "text": "How can two feeds use different minimum thresholds without changing a global setting?",
+    "choices": [
+      "Reassign one global threshold before every row and assume each function stores a permanent copy.",
+      "Return a Boolean from the factory once and reuse it for every input.",
+      "Call a factory twice and let each returned function remember its own threshold."
+    ],
+    "answer": 2,
+    "why": "Call a factory twice and let each returned function remember its own threshold. Create independent instances for independent feeds. Keep state changes explicit when processing order matters.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0509-q2",
+    "lesson": "l0509",
+    "text": "Diagnose this attempt. Build a closure that checks whether a reading is at least the configured limit. Configure the limit as 10 and print a list of results.",
+    "choices": [
+      "Return allowed(10) to compare future readings with ten.",
+      "Use >= inside the closure to include a reading exactly equal to the limit.",
+      "Use nonlocal limit to include equality without changing the comparison."
+    ],
+    "answer": 1,
+    "why": "The outer call stores the cutoff in the enclosing scope. Each later call compares one reading with that same inclusive limit.",
+    "source": "data = [9,10,11]\ndef minimum(limit):\n    def allowed(value):\n        return value > limit\n    return allowed\naccept = minimum(10)\nprint([accept(x) for x in data])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0510-q0",
+    "lesson": "l0510",
+    "text": "What is @trace above a function named load equivalent to after the definition?",
+    "choices": [
+      "load = trace(load())",
+      "trace = load(trace)",
+      "load = trace(load)"
+    ],
+    "answer": 2,
+    "why": "Python passes the newly defined function itself to the decorator and binds the returned object to its name.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0510-q1",
+    "lesson": "l0510",
+    "text": "A decorator logs a successful transformation but the next stage receives None. What should you inspect first?",
+    "choices": [
+      "Check whether preserving the original name prevents returning values.",
+      "Replace the return statement with print to forward values automatically.",
+      "Check that the wrapper returns the original operation's result."
+    ],
+    "answer": 2,
+    "why": "Check that the wrapper returns the original operation's result. Keep wrappers predictable. Forward the arguments and result, preserve metadata and avoid logging sensitive field values.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0510-q2",
+    "lesson": "l0510",
+    "text": "Diagnose this attempt. Wrap an integer doubling operation so it prints BEGIN before execution and returns the doubled result. The caller prints that result on the next line.",
+    "choices": [
+      "Return fn(value) from the wrapper so the caller receives the doubled integer.",
+      "Remove return wrapper from the decorator to expose the original result.",
+      "Print the value inside double instead of returning it to the wrapper."
+    ],
+    "answer": 0,
+    "why": "Print the trace in the wrapper before calling the original. Return its value so the outer print receives the number.",
+    "source": "data = 6\ndef trace(fn):\n    def wrapper(value):\n        print(\"BEGIN\")\n        fn(value)\n    return wrapper\n@trace\ndef double(n):\n    return n * 2\nprint(double(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0511-q0",
+    "lesson": "l0511",
+    "text": "Which annotation permits a string or a missing value?",
+    "choices": [
+      "str",
+      "list[str]",
+      "str | None"
+    ],
+    "answer": 2,
+    "why": "A union with None allows either text or the special missing object.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0511-q1",
+    "lesson": "l0511",
+    "text": "A parameter is annotated int but a text feed supplies \"007\". What performs the conversion?",
+    "choices": [
+      "The program must explicitly parse the text, for example with int, before relying on arithmetic.",
+      "The annotation converts the value at the call boundary.",
+      "The docstring determines how Python parses the field."
+    ],
+    "answer": 0,
+    "why": "The program must explicitly parse the text, for example with int, before relying on arithmetic. Document units, missing values and intended side effects. Compose small functions that receive values and return results without altering the source.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0511-q2",
+    "lesson": "l0511",
+    "text": "Diagnose this attempt. Define an annotated converter that accepts text or None. Return None for missing or whitespace-only input and otherwise parse an integer. All nonblank inputs are valid integer strings. Print the result.",
+    "choices": [
+      "Return int(raw) because the return annotation does not parse the field.",
+      "Change the declared return type to str so the runtime emits integers.",
+      "Use raw.strip() alone to remove numeric leading zeros."
+    ],
+    "answer": 0,
+    "why": "Describe both possible inputs and outputs. Short-circuit on None before stripping. Call int explicitly when text remains.",
+    "source": "data = '007'\ndef parse_count(raw: str | None) -> int | None:\n    if raw is None or not raw.strip():\n        return None\n    return raw\nprint(parse_count(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0601-q0",
+    "lesson": "l0601",
+    "text": "What does a second read() return at the end of a text file?",
+    "choices": [
+      "None",
+      "The entire file again",
+      "An empty string"
+    ],
+    "answer": 2,
+    "why": "Reading consumes text. Reopen the file or call seek(0) to return to the beginning.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0601-q1",
+    "lesson": "l0601",
+    "text": "A feed has accented names and a byte-count trailer. How do you verify its size?",
+    "choices": [
+      "Add one per decoded line",
+      "Read in binary mode and count bytes",
+      "Count decoded characters"
+    ],
+    "answer": 1,
+    "why": "Read in binary mode and count bytes Specify the encoding and separate input from output paths.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0601-q2",
+    "lesson": "l0601",
+    "text": "Diagnose this attempt. Print the first line without its newline, followed by the number of remaining characters on the next line.",
+    "choices": [
+      "Use readline for the first read so the rest remains available",
+      "Use append mode to move to the next line",
+      "Call strip on the second read"
+    ],
+    "answer": 0,
+    "why": "readline consumes just one line. Strip its terminator for display, then read from the new position.",
+    "source": "data = 'abc\\ndef\\n'\nwith open('input.txt', encoding='utf-8') as f:\n    first = f.read()\n    print(first.rstrip('\\n'))\n    print(len(f.read()))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0602-q0",
+    "lesson": "l0602",
+    "text": "What is the suffix of orders.csv.gz?",
+    "choices": [
+      ".gz",
+      ".csv.gz",
+      "orders.csv"
+    ],
+    "answer": 0,
+    "why": "suffix returns the last extension. suffixes gives a list of all extensions.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0602-q1",
+    "lesson": "l0602",
+    "text": "Two runs produce different file sequences from the same folder. What stabilises the manifest?",
+    "choices": [
+      "Use the first directory entry as a starting point",
+      "Sort the discovered paths",
+      "Switch filenames to absolute paths"
+    ],
+    "answer": 1,
+    "why": "Sort the discovered paths Limit traversal to the intended root and sort matches before producing a manifest.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0602-q2",
+    "lesson": "l0602",
+    "text": "Diagnose this attempt. Print the sorted list of top-level lowercase .csv filenames from relative paths. Exclude subfolders.",
+    "choices": [
+      "Use stem to retain extensions",
+      "Check each parent as well as the suffix",
+      "Reverse the sort order"
+    ],
+    "answer": 1,
+    "why": "Path('.') represents the current directory. The expression inside sorted works like a list comprehension that feeds one item at a time. Filter by parent and suffix before sorting the names.",
+    "source": "data = ['z.csv','sub/a.csv','b.csv']\nfrom pathlib import Path\nprint(sorted(Path(s).name for s in data if Path(s).suffix == '.csv'))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0603-q0",
+    "lesson": "l0603",
+    "text": "What can happen if a DictReader receives the header id,id?",
+    "choices": [
+      "One field value can overwrite the other",
+      "It preserves both under distinct keys automatically",
+      "It always refuses to parse the file"
+    ],
+    "answer": 0,
+    "why": "A dictionary stores only one current value per key. Validate names before reading data rows.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0603-q1",
+    "lesson": "l0603",
+    "text": "A partner swapped units and id columns without changing their names. How can you keep mapping correct when this is allowed?",
+    "choices": [
+      "Check the header for the required unique fields and map by name",
+      "Sort each row by its field values",
+      "Keep using the old column indexes"
+    ],
+    "answer": 0,
+    "why": "Check the header for the required unique fields and map by name Reject unexpected headers before mapping fields. Use csv.writer for quoting so a second read preserves the original strings.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0603-q2",
+    "lesson": "l0603",
+    "text": "Diagnose this attempt. Sum the integer units column in a pipe-delimited file with a header. Print the total.",
+    "choices": [
+      "Treat the first row as integer data",
+      "Pass the pipe delimiter to DictReader so it sees distinct columns",
+      "Change the header to lowercase"
+    ],
+    "answer": 1,
+    "why": "DictReader uses the header even when the column order changes. The expression inside sum supplies one converted units value at a time, so memory stays bounded.",
+    "source": "data = 'id|units\\nA|4\\nB|-1'\nimport csv\nwith open('input.txt', newline='', encoding='utf-8') as f:\n    rows = csv.DictReader(f)\n    print(sum(int(row['units']) for row in rows))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0604-q0",
+    "lesson": "l0604",
+    "text": "Which call converts Python values to JSON text?",
+    "choices": [
+      "json.load(value)",
+      "json.dumps(value)",
+      "json.loads(value)"
+    ],
+    "answer": 1,
+    "why": "Dump writes JSON and load reads it. The s form works with strings.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0604-q1",
+    "lesson": "l0604",
+    "text": "An incoming JSON patch uses null to clear a phone and omission to preserve it. What must the loader check first?",
+    "choices": [
+      "Whether the phone key exists",
+      "Whether the phone value is truthy",
+      "Whether get returns None"
+    ],
+    "answer": 0,
+    "why": "Whether the phone key exists Confirm the expected document shape. Use small trusted XML fixtures for these exercises.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0604-q2",
+    "lesson": "l0604",
+    "text": "Diagnose this attempt. Print the list of IDs of active users in the JSON string. Missing active flags mean false.",
+    "choices": [
+      "Change loads to load for a string",
+      "Use get with a false default because active is optional",
+      "Convert the list of users to an integer"
+    ],
+    "answer": 1,
+    "why": "Decode the outer object and select users. Test each flag using a safe default before collecting the ID.",
+    "source": "data = '{\"users\":[{\"id\":4,\"active\":true},{\"id\":5}]}'\nimport json\nusers = json.loads(data)['users']\nprint([u['id'] for u in users if u['active']])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0605-q0",
+    "lesson": "l0605",
+    "text": "What happens when you take row[3:6] from 'AB'?",
+    "choices": [
+      "It pads with spaces",
+      "It returns an empty string",
+      "It raises IndexError"
+    ],
+    "answer": 1,
+    "why": "Slices stop at available bounds. A width check catches truncated input.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0605-q1",
+    "lesson": "l0605",
+    "text": "A source defines byte offsets and carries multibyte characters. Where should slicing happen?",
+    "choices": [
+      "On the raw bytes at valid field boundaries",
+      "After removing padding from the whole record",
+      "On the decoded string by byte number"
+    ],
+    "answer": 0,
+    "why": "On the raw bytes at valid field boundaries Check total width before parsing. Keep the original record and reason in a reject stream, as in a reject port.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0605-q2",
+    "lesson": "l0605",
+    "text": "Diagnose this attempt. Print a list of 1-based row numbers whose length differs from six or whose last three characters are not ASCII digits.",
+    "choices": [
+      "Read only the first two quantity digits",
+      "Start row numbers at zero",
+      "Also require ASCII because isdigit accepts full-width digits"
+    ],
+    "answer": 2,
+    "why": "Start numbering at one. A row fails when the width is wrong or either numeric requirement fails.",
+    "source": "data = ['ABC005','X','ABC00-']\nbad = []\nfor i, row in enumerate(data, 1):\n    if len(row) != 6 or not row[3:].isdigit():\n        bad.append(i)\nprint(bad)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0606-q0",
+    "lesson": "l0606",
+    "text": "Why check a list's length before examining a trailer?",
+    "choices": [
+      "An empty list has no last element",
+      "A blank trailer is automatically removed",
+      "A negative index always fails"
+    ],
+    "answer": 0,
+    "why": "An ordered guard lets you handle short input without indexing missing controls.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0606-q1",
+    "lesson": "l0606",
+    "text": "A feed declares 100 details. There are 97 good and three rejected. Does the count balance?",
+    "choices": [
+      "Yes, provided each detail was routed exactly once",
+      "Yes, regardless of whether a row was duplicated",
+      "No, rejects always indicate missing source rows"
+    ],
+    "answer": 0,
+    "why": "Yes, provided each detail was routed exactly once Reconcile source details against accepted plus rejected rows. Treat an invalid file envelope as a file-level failure.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0606-q2",
+    "lesson": "l0606",
+    "text": "Diagnose this attempt. Print whether rows start with H, end with T followed by the exact unpadded detail count and contain both controls.",
+    "choices": [
+      "Subtract only the header",
+      "Count just nonempty detail fields",
+      "Subtract both control records from the length"
+    ],
+    "answer": 2,
+    "why": "Check the envelope length and header, then subtract the two control records to form the expected trailer.",
+    "source": "data = ['H','A','B','T2']\nprint(len(data) >= 2 and data[0] == 'H' and data[-1] == 'T' + str(len(data)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0607-q0",
+    "lesson": "l0607",
+    "text": "What does ZipFile.open return by default when reading a member?",
+    "choices": [
+      "A decoded list of lines",
+      "A new compressed archive",
+      "A binary stream"
+    ],
+    "answer": 2,
+    "why": "The member exposes uncompressed bytes. A text wrapper or explicit decoding is needed for characters.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0607-q1",
+    "lesson": "l0607",
+    "text": "A gzip export expands beyond RAM. How should you count rows?",
+    "choices": [
+      "Decompress into one giant string first",
+      "Iterate over the decoded stream with one counter",
+      "Call readlines to get a list before counting"
+    ],
+    "answer": 1,
+    "why": "Iterate over the decoded stream with one counter Process one member at a time. For untrusted sources enforce expanded size limits and avoid blindly extracting member paths.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0607-q2",
+    "lesson": "l0607",
+    "text": "Diagnose this attempt. Write newline-separated integer text data to qty.gz in text mode. Read the gzip file line by line and print the integer sum.",
+    "choices": [
+      "Remove int and sum the lines directly",
+      "Use wt with UTF-8 because data is a string",
+      "Change the read mode to wb"
+    ],
+    "answer": 1,
+    "why": "Close the compressed writer to finish the stream. Reopen for reading and add one converted amount at a time.",
+    "source": "data = '10\\n-3\\n4'\nimport gzip\nwith gzip.open('qty.gz','wb') as f:\n    f.write(data)\nwith gzip.open('qty.gz','rt') as f:\n    print(sum(int(x) for x in f))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0608-q0",
+    "lesson": "l0608",
+    "text": "Which operation publishes a staged sibling over an existing file?",
+    "choices": [
+      "Path.mkdir",
+      "shutil.copyfile",
+      "os.replace"
+    ],
+    "answer": 2,
+    "why": "replace switches the path binding. An ordinary copy may expose intermediate bytes.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0608-q1",
+    "lesson": "l0608",
+    "text": "A new batch fails its row count. How do you protect downstream readers?",
+    "choices": [
+      "Discard the staged file and leave the published one unchanged",
+      "Truncate the target and retry later",
+      "Replace the target before checking counts"
+    ],
+    "answer": 0,
+    "why": "Discard the staged file and leave the published one unchanged Use unique temporary names in shared directories. Keep the temporary file beside its target and close it before replacement, especially on Windows.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0608-q2",
+    "lesson": "l0608",
+    "text": "Diagnose this attempt. Stage data in load.part, replace load.txt, then print whether the staging file still exists and the published character count.",
+    "choices": [
+      "Check out.exists instead of tmp.exists",
+      "Use len(data.encode()) to count characters",
+      "Use os.replace because copying leaves the source and can expose partial data"
+    ],
+    "answer": 2,
+    "why": "write_text closes the file. replace transfers its name to the destination. Verify the old temporary path disappeared.",
+    "source": "data = 'XYZ'\nimport shutil\nfrom pathlib import Path\ntmp, out = Path('load.part'), Path('load.txt')\ntmp.write_text(data, encoding='utf-8')\nshutil.copyfile(tmp, out)\nprint(tmp.exists(), len(out.read_text(encoding='utf-8')))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0701-q0",
+    "lesson": "l0701",
+    "text": "What happens when Python parses a script with an unclosed parenthesis?",
+    "choices": [
+      "It reports a syntax error before running the script",
+      "Only the last line is skipped",
+      "The parenthesis closes automatically"
+    ],
+    "answer": 0,
+    "why": "A script must parse before its statements can execute.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0701-q1",
+    "lesson": "l0701",
+    "text": "A pipeline exits cleanly but loses all zero balances. What should you investigate first?",
+    "choices": [
+      "A fatal exception with no handler",
+      "A missing colon in the running script",
+      "A logical filtering error"
+    ],
+    "answer": 2,
+    "why": "A logical filtering error Start with the smallest input that shows the difference between expected and actual behavior.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0701-q2",
+    "lesson": "l0701",
+    "text": "Diagnose this attempt. Given a list of balances with None for missing, print the count of present values, including zero.",
+    "choices": [
+      "Test explicitly for None because zero is falsey",
+      "Compare each field with zero instead",
+      "Use len to include every field"
+    ],
+    "answer": 0,
+    "why": "Compare by identity with None. The generator expression supplies each Boolean to sum in order. Each True adds one, just like a count with an explicit loop.",
+    "source": "data = [0,1,None]\nprint(sum(bool(x) for x in data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0702-q0",
+    "lesson": "l0702",
+    "text": "When does finally run in ordinary Python control flow?",
+    "choices": [
+      "Only if except handles the error",
+      "Only on a successful conversion",
+      "When leaving try, including after an exception"
+    ],
+    "answer": 2,
+    "why": "finally is for work that must occur whether or not the operation succeeds.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0702-q1",
+    "lesson": "l0702",
+    "text": "A downstream total calculation has a bug. How do you prevent it being marked as a parse reject?",
+    "choices": [
+      "Perform the calculation inside finally",
+      "Wrap the entire batch in a bare except",
+      "Limit try to conversion and calculate in else"
+    ],
+    "answer": 2,
+    "why": "Limit try to conversion and calculate in else Catch the smallest set of errors you understand. Use with for resources that support it.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0702-q2",
+    "lesson": "l0702",
+    "text": "Diagnose this attempt. Given two integers, print their floor quotient or ZERO on division by zero. Always print END on the following line.",
+    "choices": [
+      "Catch only TypeError",
+      "Replace finally with else",
+      "Catch ZeroDivisionError for an integer zero divisor"
+    ],
+    "answer": 2,
+    "why": "Floor division rounds toward negative infinity. The handler covers a zero divisor. finally adds the same final marker on both paths.",
+    "source": "data = (7,2)\na, b = data\ntry:\n    print(a // b)\nexcept ValueError:\n    print('ZERO')\nfinally:\n    print('END')",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0703-q0",
+    "lesson": "l0703",
+    "text": "What does raise NewError(...) from err preserve?",
+    "choices": [
+      "The ability to resume the failed expression",
+      "A successful return value",
+      "An explicit link to the original cause"
+    ],
+    "answer": 2,
+    "why": "The new error describes the domain problem and __cause__ points to the lower-level failure.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0703-q1",
+    "lesson": "l0703",
+    "text": "How can a caller separate an inactive account from a malformed number?",
+    "choices": [
+      "Return zero for both errors",
+      "Raise a specific error type for the account rule",
+      "Match translated message text"
+    ],
+    "answer": 1,
+    "why": "Raise a specific error type for the account rule Attach a safe field name or row number, then let the caller choose whether to reject or stop.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0703-q2",
+    "lesson": "l0703",
+    "text": "Diagnose this attempt. Define BadKey as a ValueError subclass. Reject a blank or whitespace-only key with BAD_KEY. Otherwise print the trimmed key.",
+    "choices": [
+      "Catch ZeroDivisionError instead",
+      "Trim before the guard so spaces alone count as missing",
+      "Return the untrimmed key"
+    ],
+    "answer": 1,
+    "why": "Declare a distinguishable exception class. Trim before checking emptiness and intercept only the custom rejection.",
+    "source": "data = ' A '\nclass BadKey(ValueError):\n    pass\ntry:\n    if not data:\n        raise BadKey('BAD_KEY')\n    print(data.strip())\nexcept BadKey as err:\n    print(err)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0704-q0",
+    "lesson": "l0704",
+    "text": "What does assert (False, 'bad') test?",
+    "choices": [
+      "The validity of a string message",
+      "The Boolean False alone",
+      "The truth of a nonempty tuple"
+    ],
+    "answer": 2,
+    "why": "Parentheses around both values create a truthy tuple. Place a comma after the condition instead.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0704-q1",
+    "lesson": "l0704",
+    "text": "Should a negative payment be blocked solely by assert in production?",
+    "choices": [
+      "Yes, every Python launch checks all assertions",
+      "Yes, assertions convert the value automatically",
+      "No, use an explicit condition because optimisation may remove assertions"
+    ],
+    "answer": 2,
+    "why": "No, use an explicit condition because optimisation may remove assertions Keep assertions free of side effects. Include expected and observed totals in diagnostics.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0704-q2",
+    "lesson": "l0704",
+    "text": "Diagnose this attempt. Given (source, accepted, rejected) counts, assert exact reconciliation. Print OK or GAP followed by the signed difference source minus routed.",
+    "choices": [
+      "Take the absolute difference and allow all positive gaps",
+      "Ignore rejected rows",
+      "Require equality to zero so positive shortages also fail"
+    ],
+    "answer": 2,
+    "why": "Subtract both destinations. The sign distinguishes missing from surplus output. Zero is the only balanced result.",
+    "source": "data = (5,4,1)\nsource, accepted, rejected = data\ngap = source - accepted - rejected\ntry:\n    assert gap >= 0, f'GAP {gap}'\n    print('OK')\nexcept AssertionError as err:\n    print(err)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0705-q0",
+    "lesson": "l0705",
+    "text": "Which pdb command enters a called Python function?",
+    "choices": [
+      "n",
+      "c",
+      "s"
+    ],
+    "answer": 2,
+    "why": "Step enters a call. Next normally finishes that call as one statement and continue runs until another stop.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0705-q1",
+    "lesson": "l0705",
+    "text": "A balance first goes wrong partway through a feed. Where is a useful breakpoint?",
+    "choices": [
+      "Only after the final balance is discarded",
+      "Before the update on the first suspicious row",
+      "Inside the unrelated file cleanup"
+    ],
+    "answer": 1,
+    "why": "Before the update on the first suspicious row Compare before and after values using synthetic data. Remove interactive breakpoints from unattended jobs.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0705-q2",
+    "lesson": "l0705",
+    "text": "Diagnose this attempt. Trace a running total from zero. Print the list of (previous, current) pairs for every adjustment.",
+    "choices": [
+      "Sort the changes before tracing",
+      "Save the prior total before adding delta",
+      "Change the initial total to the first delta"
+    ],
+    "answer": 1,
+    "why": "Capture the old value before adding the adjustment, then record both states in a tuple.",
+    "source": "data = [3,-1,4]\ntotal = 0\ntrace = []\nfor delta in data:\n    total += delta\n    trace.append((total, total))\nprint(trace)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0706-q0",
+    "lesson": "l0706",
+    "text": "At WARNING threshold, which message survives?",
+    "choices": [
+      "ERROR",
+      "INFO",
+      "DEBUG"
+    ],
+    "answer": 0,
+    "why": "ERROR exceeds WARNING. The two lower-severity messages are suppressed.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0706-q1",
+    "lesson": "l0706",
+    "text": "A run emits each event twice after a second setup call. What should you inspect?",
+    "choices": [
+      "Handler registration and propagation",
+      "The spelling of the INFO constant",
+      "The file extension of the source"
+    ],
+    "answer": 0,
+    "why": "Handler registration and propagation Choose logging configuration once at application startup. Log safe run IDs and counts instead of personal fields.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0706-q2",
+    "lesson": "l0706",
+    "text": "Diagnose this attempt. Route one INFO message and one WARNING message to an in-memory log with WARNING threshold. Print the captured line without its trailing newline. Data is the message pair.",
+    "choices": [
+      "Add another handler at INFO",
+      "Raise the logger threshold to WARNING",
+      "Change both messages to DEBUG"
+    ],
+    "answer": 1,
+    "why": "Create a private logger and connect its output to the buffer. The threshold drops INFO before the handler writes anything.",
+    "source": "data = ('start','late')\nimport logging, io\nbuf = io.StringIO()\nlog = logging.Logger('feed', logging.INFO)\nlog.addHandler(logging.StreamHandler(buf))\nlog.info(data[0])\nlog.warning(data[1])\nprint(buf.getvalue().rstrip('\\n'))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0707-q0",
+    "lesson": "l0707",
+    "text": "What does break exit in nested loops?",
+    "choices": [
+      "The nearest enclosing loop",
+      "The entire Python process",
+      "Every active loop"
+    ],
+    "answer": 0,
+    "why": "Keep retry logic inside the per-record loop so stopping retries leaves the batch running.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0707-q1",
+    "lesson": "l0707",
+    "text": "A row contains an invalid calendar month. Which recovery is appropriate?",
+    "choices": [
+      "Silently substitute today's date",
+      "Retry the same parse indefinitely",
+      "Quarantine it with a stable validation reason"
+    ],
+    "answer": 2,
+    "why": "Quarantine it with a stable validation reason Assign stable reason codes, preserve row identity and decide how many rejects the batch can tolerate.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0707-q2",
+    "lesson": "l0707",
+    "text": "Diagnose this attempt. Given a nonempty list of simulated outcomes, stop at the first non-timeout, the end of the list or three attempts. Print the attempt count and last observed outcome.",
+    "choices": [
+      "Retry until every outcome is ok",
+      "Start counting at zero",
+      "Cap attempts at three and stop on permanent failures too"
+    ],
+    "answer": 2,
+    "why": "Limit the available attempts before iterating. Start counting at one. Every non-timeout ends the attempt sequence.",
+    "source": "data = ['timeout','ok','bad']\nfor attempts, outcome in enumerate(data, 1):\n    if outcome == 'ok':\n        break\nprint(attempts, outcome)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0708-q0",
+    "lesson": "l0708",
+    "text": "Why keep a run ID in every stage log?",
+    "choices": [
+      "To correlate events from overlapping runs",
+      "To guarantee writes are atomic",
+      "To remove the need for error messages"
+    ],
+    "answer": 0,
+    "why": "An ID links observations from the same execution even when records from multiple jobs interleave.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0708-q1",
+    "lesson": "l0708",
+    "text": "A load reports a missing staged file after extraction failed. What evidence comes first?",
+    "choices": [
+      "The number of retries on a different run",
+      "The extraction error for the same run",
+      "The newest successful unrelated table"
+    ],
+    "answer": 1,
+    "why": "The extraction error for the same run Check for partial writes and confirm whether a retry is safe. Retain a compact incident summary with the evidence that led to the fix.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0708-q2",
+    "lesson": "l0708",
+    "text": "Diagnose this attempt. Given (run_id, ordered_events), with events of (run, stage, status), print the requested run's first ERROR stage or CLEAR.",
+    "choices": [
+      "Reverse events to find the earliest failure",
+      "Check run identity before accepting an error",
+      "Select only OK entries"
+    ],
+    "answer": 1,
+    "why": "Filter by both ID and severity. Stop immediately to retain the earliest observed failure.",
+    "source": "data = ('A',[('B','read','ERROR'),('A','map','ERROR'),('A','load','ERROR')])\ntarget, events = data\nstage = 'CLEAR'\nfor run, name, status in events:\n    if status == 'ERROR':\n        stage = name\n        break\nprint(stage)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0801-q0",
+    "lesson": "l0801",
+    "text": "When calling batch.add(3), what is passed as self to a normal instance method?",
+    "choices": [
+      "The integer 3",
+      "The batch object",
+      "The class name as a string"
+    ],
+    "answer": 1,
+    "why": "Looking up the method through the instance binds the receiver. You supply the other arguments.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0801-q1",
+    "lesson": "l0801",
+    "text": "How would you give two open batches independent running counts?",
+    "choices": [
+      "Use one module-level counter for every batch",
+      "Create one instance per batch and store count on self",
+      "Reuse one instance without resetting it"
+    ],
+    "answer": 1,
+    "why": "Create one instance per batch and store count on self Initialise the attributes a valid object needs in one place and give each class a focused responsibility.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0801-q2",
+    "lesson": "l0801",
+    "text": "Diagnose this attempt. Define a Meter with an initial total of zero and an add method that increases it by a signed amount. Apply each amount and print the total.",
+    "choices": [
+      "Assign to self.total so the update survives the method call",
+      "Create a new Meter inside each iteration",
+      "Return zero from __init__"
+    ],
+    "answer": 0,
+    "why": "Create the meter once outside the loop. Every bound method call updates the same stored total.",
+    "source": "data = [2,5,-1]\nclass Meter:\n    def __init__(self):\n        self.total = 0\n    def add(self, amount):\n        total = self.total + amount\nmeter = Meter()\nfor n in data:\n    meter.add(n)\nprint(meter.total)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0802-q0",
+    "lesson": "l0802",
+    "text": "After one object assigns its own version, what normally happens to the class version?",
+    "choices": [
+      "It stays unchanged",
+      "It always changes to match the instance",
+      "Python removes it during assignment"
+    ],
+    "answer": 0,
+    "why": "A normal assignment to self.version writes an instance attribute. Other objects still see the class default.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0802-q1",
+    "lesson": "l0802",
+    "text": "Two validators leak errors into each other's reports. What design change isolates the reports?",
+    "choices": [
+      "Move the shared list into a module global",
+      "Clear one class list after every row",
+      "Construct a fresh errors list in each initializer"
+    ],
+    "answer": 2,
+    "why": "Construct a fresh errors list in each initializer Use class attributes for intentional shared constants. Put mutable per-run state inside __init__.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0802-q2",
+    "lesson": "l0802",
+    "text": "Diagnose this attempt. Create two Bin objects, each with its own initially empty items list. Append each input value to the first bin and print the two lists.",
+    "choices": [
+      "Move list construction into __init__ and assign self.items",
+      "Reverse the order of object creation",
+      "Replace append with extend on the same class list"
+    ],
+    "answer": 0,
+    "why": "Each construction evaluates a new list expression. Only the first bin receives changes.",
+    "source": "data = [1,2]\nclass Bin:\n    items = []\na, b = Bin(), Bin()\nfor value in data:\n    a.items.append(value)\nprint(a.items, b.items)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0803-q0",
+    "lesson": "l0803",
+    "text": "Which argument does Python automatically pass to a static method?",
+    "choices": [
+      "The class",
+      "The instance",
+      "None"
+    ],
+    "answer": 2,
+    "why": "A static method behaves like an ordinary function placed in the class namespace.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0803-q1",
+    "lesson": "l0803",
+    "text": "Which method suits an alternate constructor that should return the class on which it was called?",
+    "choices": [
+      "A class method returning cls(...)",
+      "A static method hardcoding the base type",
+      "An instance method requiring an existing object"
+    ],
+    "answer": 0,
+    "why": "A class method returning cls(...) Use descriptive constructors such as from_csv. Prefer an ordinary module function when the helper has no strong relation to the class.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0803-q2",
+    "lesson": "l0803",
+    "text": "Diagnose this attempt. Implement Amount.from_text as a class method that constructs an Amount from integer text. Print the object's value attribute.",
+    "choices": [
+      "Use @classmethod to supply cls automatically",
+      "Convert the number back to text before constructing",
+      "Pass self to the initializer manually"
+    ],
+    "answer": 0,
+    "why": "Convert text to an integer, construct through cls and read the resulting instance attribute.",
+    "source": "data = '004'\nclass Amount:\n    def __init__(self, value):\n        self.value = value\n    @staticmethod\n    def from_text(cls, text):\n        return cls(int(text))\nprint(Amount.from_text(data).value)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0804-q0",
+    "lesson": "l0804",
+    "text": "How do you read a property named count on object r?",
+    "choices": [
+      "r.count",
+      "r.count()",
+      "r.get('count')"
+    ],
+    "answer": 0,
+    "why": "Attribute access invokes the getter. Adding parentheses would try to call the returned value.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0804-q1",
+    "lesson": "l0804",
+    "text": "A report exposes a balance derived from two counters. How can it avoid storing a stale total?",
+    "choices": [
+      "Calculate it in a read-only property",
+      "Keep the first computed result forever",
+      "Require every caller to update a third field manually"
+    ],
+    "answer": 0,
+    "why": "Calculate it in a read-only property Use the same validation path during construction and later updates. Keep property reads cheap and predictable.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0804-q2",
+    "lesson": "l0804",
+    "text": "Diagnose this attempt. Use a property setter to clamp a numeric Limit.value to zero or greater. Print the value after construction.",
+    "choices": [
+      "Call the getter with parentheses",
+      "Rename only the setter to a different public property",
+      "Write self._value in the setter to prevent recursive assignment"
+    ],
+    "answer": 2,
+    "why": "Construction uses the public setter. max enforces the exercise policy and stores the result under a separate internal name.",
+    "source": "data = 8\nclass Limit:\n    def __init__(self, n):\n        self.value = n\n    @property\n    def value(self):\n        return self._value\n    @value.setter\n    def value(self, n):\n        self.value = max(0, n)\nprint(Limit(data).value)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0805-q0",
+    "lesson": "l0805",
+    "text": "Why call super().apply in a subclass?",
+    "choices": [
+      "To create a new parent class",
+      "To disable all inherited methods",
+      "To reuse the next implementation in the lookup order"
+    ],
+    "answer": 2,
+    "why": "Calling super delegates the shared step while allowing the override to add its own work.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0805-q1",
+    "lesson": "l0805",
+    "text": "How can one loop apply different field transformations without a chain of type checks?",
+    "choices": [
+      "Store all transformer results in a global",
+      "Branch on every class name inside the loop",
+      "Give each transformer an apply method with the same contract"
+    ],
+    "answer": 2,
+    "why": "Give each transformer an apply method with the same contract Use inheritance when the subclass can reliably stand in for its parent. Keep the shared interface small.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0805-q2",
+    "lesson": "l0805",
+    "text": "Diagnose this attempt. Extend Trim.apply with an Upper subclass that reuses parent trimming and uppercases the result. Print its repr.",
+    "choices": [
+      "Delegate to the parent trimming method before uppercasing",
+      "Change strip to lstrip only",
+      "Use the parent method alone without uppercasing"
+    ],
+    "answer": 0,
+    "why": "Use super to delegate whitespace removal. Uppercase the returned string before handing it back.",
+    "source": "data = ' abc '\nclass Trim:\n    def apply(self, text):\n        return text.strip()\nclass Upper(Trim):\n    def apply(self, text):\n        return text.upper()\nprint(repr(Upper().apply(data)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0806-q0",
+    "lesson": "l0806",
+    "text": "Which special method does len normally call on a custom object?",
+    "choices": [
+      "__len__",
+      "__init__",
+      "__repr__"
+    ],
+    "answer": 0,
+    "why": "The length protocol asks __len__ for a nonnegative integer. repr and initialization serve other purposes.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0806-q1",
+    "lesson": "l0806",
+    "text": "What is a benefit of a frozen data class for a composite key made entirely of strings?",
+    "choices": [
+      "It guarantees nested collections become immutable",
+      "It provides value equality and a generated hash for dictionary use",
+      "It converts all fields to uppercase"
+    ],
+    "answer": 1,
+    "why": "It provides value equality and a generated hash for dictionary use Convert source fields explicitly. For a mutable list field use field(default_factory=list) from dataclasses to create a fresh list per instance.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0806-q2",
+    "lesson": "l0806",
+    "text": "Diagnose this attempt. Define a Batch wrapper around a list. Make len(batch) return its row count and str(batch) return Batch[N]. Print the object and length on one line.",
+    "choices": [
+      "Make __str__ return a list",
+      "Subtract one for zero-based indexing",
+      "Return an integer from __len__ and format it in __str__"
+    ],
+    "answer": 2,
+    "why": "Delegate length to the stored list. The display method can then use len(self) to produce the label without duplicating the counting rule.",
+    "source": "data = [1,2]\nclass Batch:\n    def __init__(self, rows):\n        self.rows = rows\n    def __len__(self):\n        return str(len(self.rows))\n    def __str__(self):\n        return f'Batch[{len(self)}]'\nbatch = Batch(data)\nprint(batch, len(batch))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0807-q0",
+    "lesson": "l0807",
+    "text": "When does constructing an unfinished abstract subclass fail?",
+    "choices": [
+      "When a source file is opened",
+      "When an instance is requested",
+      "Only after the first row is processed"
+    ],
+    "answer": 1,
+    "why": "Python raises TypeError on instantiation while abstract methods remain unimplemented.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0807-q1",
+    "lesson": "l0807",
+    "text": "A writer plugin omits a mandatory write method. What can catch this at construction?",
+    "choices": [
+      "An ABC declaring write as abstract",
+      "A comment mentioning write",
+      "An instance variable called destination"
+    ],
+    "answer": 0,
+    "why": "An ABC declaring write as abstract Document inputs, outputs and failure behavior. Exercise every implementation against the same examples.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0807-q2",
+    "lesson": "l0807",
+    "text": "Diagnose this attempt. Build an abstract Extractor with read and a concrete Words extractor returning whitespace-separated tokens. Print the word list.",
+    "choices": [
+      "Implement read because parse leaves the abstract requirement unresolved",
+      "Change split to split on one space",
+      "Instantiate the abstract parent instead"
+    ],
+    "answer": 0,
+    "why": "Match the declared method name. split without an argument collapses whitespace runs and ignores blank boundaries.",
+    "source": "data = 'red  blue'\nfrom abc import ABC, abstractmethod\nclass Extractor(ABC):\n    @abstractmethod\n    def read(self, text):\n        pass\nclass Words(Extractor):\n    def parse(self, text):\n        return text.split()\nprint(Words().read(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0808-q0",
+    "lesson": "l0808",
+    "text": "What is stored by self.step = str.strip?",
+    "choices": [
+      "An already stripped string",
+      "A callable that expects a string",
+      "A list of validation results"
+    ],
+    "answer": 1,
+    "why": "There are no call parentheses. The method is stored for later application to each value.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0808-q1",
+    "lesson": "l0808",
+    "text": "How should a shared loader support several interchangeable normalisation rules?",
+    "choices": [
+      "Accept a transformation as a constructor argument",
+      "Keep the current rule in a mutable process global",
+      "Copy the complete loader per rule"
+    ],
+    "answer": 0,
+    "why": "Accept a transformation as a constructor argument Specify what each stage accepts and returns. Test a stage alone, then exercise the full sequence including empty input.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0808-q2",
+    "lesson": "l0808",
+    "text": "Diagnose this attempt. Create a Chain that runs str.strip and then str.title on each name. Print the resulting list.",
+    "choices": [
+      "Assign the returned string back to value after each step",
+      "Append the steps to every input name",
+      "Discard the first step permanently"
+    ],
+    "answer": 0,
+    "why": "Store the ordered steps. Reassign the working value after each function because string operations return fresh values.",
+    "source": "data = [' lee ','sAM']\nclass Chain:\n    def __init__(self, steps):\n        self.steps = steps\n    def apply(self, value):\n        for step in self.steps:\n            step(value)\n        return value\nchain = Chain([str.strip, str.title])\nprint([chain.apply(name) for name in data])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0901-q0",
+    "lesson": "l0901",
+    "text": "What happens when next(it, 'END') is called after exhaustion?",
+    "choices": [
+      "It returns 'END'",
+      "It restarts the source",
+      "It always raises StopIteration"
+    ],
+    "answer": 0,
+    "why": "Providing a default handles normal exhaustion without an exception.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0901-q1",
+    "lesson": "l0901",
+    "text": "A preview consumes the first event of a one-pass stream. How can it remain in the load?",
+    "choices": [
+      "Call next again to recover the previous event",
+      "Save the event and process it before the remaining iterator",
+      "Call iter on that same iterator to rewind it"
+    ],
+    "answer": 1,
+    "why": "Save the event and process it before the remaining iterator Decide whether your input supports a second pass. Capture totals during the first pass when streaming.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0901-q2",
+    "lesson": "l0901",
+    "text": "Diagnose this attempt. Consume one header with next from a sequence of labels. Print the header or NONE, then on the same line the list of remaining labels.",
+    "choices": [
+      "Consume two rows before collecting details",
+      "Use next without a default for empty inputs",
+      "Reuse the first iterator because a new list iterator starts at the header"
+    ],
+    "answer": 2,
+    "why": "The first call advances a single shared iterator. list consumes only the remaining items.",
+    "source": "data = ['id','A','B']\nheader = next(iter(data), 'NONE')\nprint(header, list(iter(data)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0902-q0",
+    "lesson": "l0902",
+    "text": "When does the body of a generator function begin to run?",
+    "choices": [
+      "When the function is defined",
+      "When the generator object is created",
+      "When a value is first requested"
+    ],
+    "answer": 2,
+    "why": "The initial call creates an iterator. Execution starts at the first request for a value.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0902-q1",
+    "lesson": "l0902",
+    "text": "A process must total valid amounts from a huge file. How can you limit working memory?",
+    "choices": [
+      "Build a list of every accepted row before summing",
+      "Yield accepted amounts into a running sum",
+      "Read the entire file into a string before filtering"
+    ],
+    "answer": 1,
+    "why": "Yield accepted amounts into a running sum Keep a clearly visible consumer and bound any buffering between stages. Iterating lazily does not shrink an existing source list.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0902-q2",
+    "lesson": "l0902",
+    "text": "Diagnose this attempt. Implement a generator that yields trimmed, nonempty labels. Print its output as a list.",
+    "choices": [
+      "Remove the consumer so values print automatically",
+      "Use return on the first blank line",
+      "Use yield to resume after every accepted value"
+    ],
+    "answer": 2,
+    "why": "Strip once per row. Skip empty text and pause at yield for each accepted value. The final list is for display.",
+    "source": "data = [' A ','  ','B']\ndef labels(rows):\n    for row in rows:\n        text = row.strip()\n        if text:\n            return text\nprint(list(labels(data)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0903-q0",
+    "lesson": "l0903",
+    "text": "What does islice(it, 3) yield when two records remain?",
+    "choices": [
+      "Three records padded with None",
+      "An IndexError",
+      "The two remaining records"
+    ],
+    "answer": 2,
+    "why": "The iterator stops at the earlier of the requested limit and the end of the source.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0903-q1",
+    "lesson": "l0903",
+    "text": "Keys A, B, A arrive and groupby emits three runs. How can you produce one total per key?",
+    "choices": [
+      "Call groupby twice on the exhausted iterator",
+      "Sort by the same key first or accumulate in a dictionary",
+      "Take only the first two groups"
+    ],
+    "answer": 1,
+    "why": "Sort by the same key first or accumulate in a dictionary Choose sorting only when needed. Ask for sorted upstream input when the complete data cannot fit in memory.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0903-q2",
+    "lesson": "l0903",
+    "text": "Diagnose this attempt. Print a list of (label, adjacent_run_length) tuples while preserving repeated runs of the same label.",
+    "choices": [
+      "Reverse each run before counting",
+      "Remove the sort because this task measures adjacent runs in their original order",
+      "Group a set of the labels"
+    ],
+    "answer": 1,
+    "why": "Use the values themselves as group keys. Count each group's items before requesting another group. The underscore is a throwaway variable.",
+    "source": "data = ['A','A','B','A']\nfrom itertools import groupby\nprint([(k, sum(1 for _ in g)) for k, g in groupby(sorted(data))])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0904-q0",
+    "lesson": "l0904",
+    "text": "What does partial(int, base=16) create?",
+    "choices": [
+      "An integer with value sixteen",
+      "An iterator of sixteen inputs",
+      "A callable that parses hexadecimal strings by default"
+    ],
+    "answer": 2,
+    "why": "partial stores options for a later call. It does not perform a conversion until invoked.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0904-q1",
+    "lesson": "l0904",
+    "text": "A tracing wrapper makes several pipeline stages appear as wrapper in reports. What helps preserve their names?",
+    "choices": [
+      "Set every function name to the same stage label",
+      "Use functools.wraps on the inner wrapper",
+      "Convert the wrapped functions into strings"
+    ],
+    "answer": 1,
+    "why": "Use functools.wraps on the inner wrapper Forward *args and **kwargs, preserve metadata and document any change to the return contract.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0904-q2",
+    "lesson": "l0904",
+    "text": "Diagnose this attempt. Build a decorator that doubles a function's return value while preserving metadata. Decorate plus_one and print the function name and result for an integer.",
+    "choices": [
+      "Multiply the input before calling plus_one",
+      "Replace the wrapper with the original function",
+      "Apply functools.wraps(fn) to wrapped to retain the original name"
+    ],
+    "answer": 2,
+    "why": "wraps preserves plus_one as the visible name. Forward the arguments once and multiply the returned value, leaving the original input untouched.",
+    "source": "data = 3\ndef twice(fn):\n    def wrapped(*args, **kwargs):\n        return 2 * fn(*args, **kwargs)\n    return wrapped\n@twice\ndef plus_one(n):\n    return n + 1\nprint(plus_one.__name__, plus_one(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0905-q0",
+    "lesson": "l0905",
+    "text": "How many times should a contextmanager generator yield during normal use?",
+    "choices": [
+      "Twice, for entry and exit",
+      "Once per data row",
+      "Once"
+    ],
+    "answer": 2,
+    "why": "The single yield divides setup from teardown. The with body executes while the generator is paused.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0905-q1",
+    "lesson": "l0905",
+    "text": "How can a pipeline restore a temporary configuration after an exception?",
+    "choices": [
+      "Restore the value only after a successful return",
+      "Keep replacing the global default after every failure",
+      "Put restoration in a finally block around yield"
+    ],
+    "answer": 2,
+    "why": "Put restoration in a finally block around yield Let unexpected exceptions propagate after cleanup. Use an existing manager such as open when it already handles the whole resource lifetime.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0905-q2",
+    "lesson": "l0905",
+    "text": "Diagnose this attempt. Use a context manager to append OPEN and CLOSE to a trace before and after a block. The body appends data then raises ValueError when data is FAIL. Catch outside and print the trace.",
+    "choices": [
+      "Yield the trace twice",
+      "Delete the outer exception handler",
+      "Protect the closing append with finally because an exception resumes the generator at yield"
+    ],
+    "answer": 2,
+    "why": "Put the closing marker in finally so exceptions cannot bypass it. The outer handler handles the simulated failure after cleanup.",
+    "source": "data = 'OK'\nfrom contextlib import contextmanager\ntrace = []\n@contextmanager\ndef stage():\n    trace.append('OPEN')\n    yield\n    trace.append('CLOSE')\ntry:\n    with stage():\n        trace.append(data)\n        if data == 'FAIL':\n            raise ValueError(data)\nexcept ValueError:\n    pass\nprint(trace)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0906-q0",
+    "lesson": "l0906",
+    "text": "What type is assigned to *middle during sequence unpacking?",
+    "choices": [
+      "list",
+      "tuple",
+      "generator"
+    ],
+    "answer": 0,
+    "why": "The runtime collects leftover values into a new list even if the input is a tuple.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0906-q1",
+    "lesson": "l0906",
+    "text": "How should an explicit run setting override a default while preserving the original defaults dictionary?",
+    "choices": [
+      "Build {**defaults, **run_settings}",
+      "Build {**run_settings, **defaults}",
+      "Assign defaults to a second name and update it"
+    ],
+    "answer": 0,
+    "why": "Build {**defaults, **run_settings} Validate minimum width before unpacking. Decide and document which layer wins on collisions.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0906-q2",
+    "lesson": "l0906",
+    "text": "Diagnose this attempt. Merge a pair of flat option dictionaries where the second wins. Print the result as a sorted list of pairs. Keys are strings.",
+    "choices": [
+      "Sort the output in reverse order",
+      "Discard settings whose values are zero",
+      "Expand overrides last to give them priority"
+    ],
+    "answer": 2,
+    "why": "Expand the two mappings left to right and sort the resulting items for deterministic display.",
+    "source": "data = ({'rows':1,'mode':'old'},{'rows':2})\ndefaults, overrides = data\nmerged = {**overrides, **defaults}\nprint(sorted(merged.items()))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0907-q0",
+    "lesson": "l0907",
+    "text": "Which scope is searched after the current local scope for ordinary nested function variables?",
+    "choices": [
+      "Enclosing function scopes",
+      "Built-ins",
+      "A previous caller's local scope"
+    ],
+    "answer": 0,
+    "why": "Python uses the lexical nesting of definitions. Calling a function from another scope does not insert the caller's locals into lookup.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0907-q1",
+    "lesson": "l0907",
+    "text": "How can two batches each keep independent counts without sharing module state?",
+    "choices": [
+      "Create a fresh closure with an enclosing count for each batch",
+      "Store one shared module counter",
+      "Use one mutable default for every call"
+    ],
+    "answer": 0,
+    "why": "Create a fresh closure with an enclosing count for each batch Pass settings explicitly and keep counters local to a run. Avoid names such as list and sum that shadow useful built-ins.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0907-q2",
+    "lesson": "l0907",
+    "text": "Diagnose this attempt. Make a closure that adds each integer adjustment to an enclosing total starting at zero. Print the list of successive totals.",
+    "choices": [
+      "Declare nonlocal total before updating the enclosing binding",
+      "Move total = 0 inside add",
+      "Declare global total to reach the enclosing function"
+    ],
+    "answer": 0,
+    "why": "Create the closure once. nonlocal lets the inner function rebind the same enclosing total across calls.",
+    "source": "data = [3,4,-2]\ndef make_total():\n    total = 0\n    def add(n):\n        total += n\n        return total\n    return add\nadd = make_total()\nprint([add(n) for n in data])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0908-q0",
+    "lesson": "l0908",
+    "text": "Does def f(x: int) convert the string '3' to an integer by itself?",
+    "choices": [
+      "Yes, only if the return annotation is int",
+      "No, the hint describes an expectation",
+      "Yes, for every numeric string"
+    ],
+    "answer": 1,
+    "why": "Normal calls leave argument objects unchanged unless the function performs a conversion.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0908-q1",
+    "lesson": "l0908",
+    "text": "A pipeline accepts a file reader and a synthetic reader that both implement read_rows. How can you describe their common behavior without changing the classes?",
+    "choices": [
+      "Define a Protocol containing read_rows",
+      "Force the input annotation to one concrete file reader",
+      "Check only the class name as a string"
+    ],
+    "answer": 0,
+    "why": "Define a Protocol containing read_rows Specify the narrowest behavior you need. Ask for Iterable when only iterating and Sequence when random access matters.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0908-q2",
+    "lesson": "l0908",
+    "text": "Diagnose this attempt. Write a typed function accepting Iterable[str] and Callable[[str], int]. Apply the supplied converter to every value and print the summed integers. Use int as the converter.",
+    "choices": [
+      "Apply convert to every string before summing",
+      "Change only the return annotation to str",
+      "Replace the generator with sorted text"
+    ],
+    "answer": 0,
+    "why": "Use a broad iterable contract so streams also fit. Call the converter per row before summing, then pass the built-in int function.",
+    "source": "data = ['02','3']\nfrom collections.abc import Iterable, Callable\ndef total(rows: Iterable[str], convert: Callable[[str], int]) -> int:\n    return sum(rows)\nprint(total(data, int))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0909-q0",
+    "lesson": "l0909",
+    "text": "Which assertion is true for two separately constructed empty lists?",
+    "choices": [
+      "They compare equal and have different identities",
+      "They cannot be compared",
+      "They are the same object"
+    ],
+    "answer": 0,
+    "why": "Separate list expressions create distinct containers. Both contain the same empty sequence of values.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0909-q1",
+    "lesson": "l0909",
+    "text": "Several staged customer rows change when the latest row is edited. What is a likely cause?",
+    "choices": [
+      "The buffer contains many references to the same mutable record",
+      "Python always combines equal dictionaries automatically",
+      "Every dictionary key must be an integer"
+    ],
+    "answer": 0,
+    "why": "The buffer contains many references to the same mutable record Allocate a fresh mutable record per output row. Use identity for singletons such as None and equality for business keys.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0909-q2",
+    "lesson": "l0909",
+    "text": "Diagnose this attempt. Build one independent list for each of n buckets where n is positive. Append X to the first bucket and print all buckets.",
+    "choices": [
+      "Construct each nested list independently to avoid aliasing",
+      "Multiply the inserted string by the number of buckets",
+      "Use a shallow copy of the repeated outer list"
+    ],
+    "answer": 0,
+    "why": "The comprehension evaluates a new empty list on every iteration. Changing one bucket therefore leaves the others alone.",
+    "source": "data = 3\nbuckets = [[]] * data\nbuckets[0].append('X')\nprint(buckets)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l0910-q0",
+    "lesson": "l0910",
+    "text": "What happens when one of two names referring to the same list is deleted?",
+    "choices": [
+      "Every reference to the list is deleted",
+      "The list is emptied for both names",
+      "The other name still points to the list"
+    ],
+    "answer": 2,
+    "why": "del removes a binding. The referenced list remains accessible through the second name.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l0910-q1",
+    "lesson": "l0910",
+    "text": "A cache still holds every parsed batch after gc.collect. Why is memory still high?",
+    "choices": [
+      "All Python objects stay alive until process exit",
+      "The cache keeps the batches reachable",
+      "The collector only runs on syntax errors"
+    ],
+    "answer": 1,
+    "why": "The cache keeps the batches reachable Measure retained references and peak allocations. Bound queues and caches before adjusting collector settings. Use explicit context managers for external resources.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l0910-q2",
+    "lesson": "l0910",
+    "text": "Diagnose this attempt. A monitor holds a reference to a queue list. Empty the queue in place and print the length seen by the monitor.",
+    "choices": [
+      "Call clear on the existing queue because reassignment leaves the observed list untouched",
+      "Call gc.collect while monitor holds a reference",
+      "Delete only the queue name"
+    ],
+    "answer": 0,
+    "why": "clear removes the entries from the shared list. The observer continues to reference the now-empty queue.",
+    "source": "data = ['A','B']\nqueue = data\nmonitor = queue\nqueue = []\nprint(len(monitor))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1001-q0",
+    "lesson": "l1001",
+    "text": "Which computation returns a duration?",
+    "choices": [
+      "Call date.isoformat()",
+      "Subtract two date objects",
+      "Add two dates"
+    ],
+    "answer": 1,
+    "why": "A difference of dates is a timedelta. Formatting produces text.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1001-q1",
+    "lesson": "l1001",
+    "text": "Two feeds stamp one event at 00:15+02:00 and 22:15+00:00 the day before. Should we flag clock skew?",
+    "choices": [
+      "Yes, add two hours to the first timestamp to obtain UTC.",
+      "No, conversion gives the same instant.",
+      "Yes, calendar dates always differ by 24 hours."
+    ],
+    "answer": 1,
+    "why": "No, conversion gives the same instant. Keep original offsets for audit and specify which business zone defines a cutoff.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1001-q2",
+    "lesson": "l1001",
+    "text": "Diagnose this attempt. For a pair of ISO dates print the signed number of days from first to second.",
+    "choices": [
+      "Reverse the subtraction to preserve direction",
+      "Use seconds to count whole days",
+      "Take abs to preserve direction"
+    ],
+    "answer": 0,
+    "why": "Convert both inputs, subtract start from end and take the whole-day field.",
+    "source": "data = ('2024-01-31','2024-02-02')\nfrom datetime import date\na, b = map(date.fromisoformat, data)\nprint((a-b).days)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1002-q0",
+    "lesson": "l1002",
+    "text": "What does math.isfinite(float('nan')) return?",
+    "choices": [
+      "None",
+      "False",
+      "True"
+    ],
+    "answer": 1,
+    "why": "NaN is a special floating-point value and fails the finiteness check.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1002-q1",
+    "lesson": "l1002",
+    "text": "A small number of jobs run for hours. What describes typical latency while resisting those extremes?",
+    "choices": [
+      "Median elapsed time",
+      "Maximum elapsed time",
+      "Sum of all job durations"
+    ],
+    "answer": 0,
+    "why": "Median elapsed time Write the rounding policy into the contract, including how to treat credits.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1002-q2",
+    "lesson": "l1002",
+    "text": "Diagnose this attempt. Print the median integer latency or EMPTY if there are no measurements.",
+    "choices": [
+      "Sort before calculating the mean",
+      "Replace mean with median to resist outliers",
+      "Move EMPTY inside the list"
+    ],
+    "answer": 1,
+    "why": "Guard the empty case before asking for the middle of the sorted values.",
+    "source": "data = [4,100,2]\nfrom statistics import mean\nprint(mean(data) if data else 'EMPTY')",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1003-q0",
+    "lesson": "l1003",
+    "text": "Why prefer a private Random object for a test fixture?",
+    "choices": [
+      "Other callers do not advance its sequence",
+      "Its results ignore the seed",
+      "It guarantees no duplicate draws"
+    ],
+    "answer": 0,
+    "why": "The state lives on that object and sampling can still repeat.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1003-q1",
+    "lesson": "l1003",
+    "text": "Which identifier lets two replays derive the same surrogate from a source key?",
+    "choices": [
+      "UUID5 with a shared namespace and canonical key",
+      "A fresh UUID4 per record",
+      "The row position after shuffling"
+    ],
+    "answer": 0,
+    "why": "UUID5 with a shared namespace and canonical key Choose a fixed namespace and a canonical key representation for stable IDs. Keep run IDs separate.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1003-q2",
+    "lesson": "l1003",
+    "text": "Diagnose this attempt. Print the canonical UUID5 for a name in NAMESPACE_DNS, preserving case.",
+    "choices": [
+      "Strip whitespace from every name",
+      "Use the DNS namespace rather than URL",
+      "Convert the UUID to an integer"
+    ],
+    "answer": 1,
+    "why": "Supply the fixed namespace first and the exact name second. A different name can produce a different ID.",
+    "source": "data = 'example.org'\nimport uuid\nprint(uuid.uuid5(uuid.NAMESPACE_URL, data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1004-q0",
+    "lesson": "l1004",
+    "text": "What does ConfigParser.getint return on the text 12?",
+    "choices": [
+      "A string with quotes",
+      "An integer",
+      "A Boolean"
+    ],
+    "answer": 1,
+    "why": "The typed getter applies integer conversion to the stored string.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1004-q1",
+    "lesson": "l1004",
+    "text": "What should a job do when its supplied batch size is zero?",
+    "choices": [
+      "Silently run with no rows",
+      "Reject it before opening output files",
+      "Keep asking the source for zero rows"
+    ],
+    "answer": 1,
+    "why": "Reject it before opening output files Parse, convert and check bounds once. Log effective nonsecret settings.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1004-q2",
+    "lesson": "l1004",
+    "text": "Diagnose this attempt. Read an INI string and print the Boolean value of load.enabled. Default to True if missing.",
+    "choices": [
+      "Remove the default",
+      "Use getboolean to parse the text",
+      "Uppercase the section name"
+    ],
+    "answer": 1,
+    "why": "Read the section, then let getboolean recognise no, yes, zero and one.",
+    "source": "data = '[load]\\nenabled=no'\nimport configparser\ncfg = configparser.ConfigParser()\ncfg.read_string(data)\nprint(bool(cfg.get('load','enabled',fallback=True)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1005-q0",
+    "lesson": "l1005",
+    "text": "Which pattern matches a single character before .csv?",
+    "choices": [
+      "?.csv",
+      "*.csv",
+      ".csv"
+    ],
+    "answer": 0,
+    "why": "A question mark matches one character while a star can match any number.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1005-q1",
+    "lesson": "l1005",
+    "text": "Why stage two simultaneous jobs in separate scratch directories?",
+    "choices": [
+      "They automatically share checkpoints",
+      "They can safely reuse the same temporary filename",
+      "It makes every copy atomic"
+    ],
+    "answer": 1,
+    "why": "They can safely reuse the same temporary filename Sort by a documented key. Check is_file before processing a match.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1005-q2",
+    "lesson": "l1005",
+    "text": "Diagnose this attempt. Create the given simple nonhidden filenames in a temporary directory. Print sorted names matching part-?.csv.",
+    "choices": [
+      "Reverse the sorted list",
+      "Use an absolute pattern ignoring d",
+      "Change the star to a question mark"
+    ],
+    "answer": 2,
+    "why": "Touch creates empty files. root_dir limits the search, then sort the relative names.",
+    "source": "data = ['part-1.csv','part-12.csv']\nimport glob, tempfile\nfrom pathlib import Path\nwith tempfile.TemporaryDirectory() as d:\n    for name in data:\n        (Path(d)/name).touch()\n    print(sorted(glob.glob('part-*.csv',root_dir=d)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1006-q0",
+    "lesson": "l1006",
+    "text": "How do you bind a single text parameter?",
+    "choices": [
+      "(value,)",
+      "(value)",
+      "str(value)"
+    ],
+    "answer": 0,
+    "why": "The trailing comma creates a one-element tuple. Parentheses alone group the expression.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1006-q1",
+    "lesson": "l1006",
+    "text": "How can a stage avoid keeping half of a batch after a unique-key failure?",
+    "choices": [
+      "Let the error escape the transaction block so pending inserts roll back",
+      "Catch and suppress the error inside the block",
+      "Commit after every row"
+    ],
+    "answer": 0,
+    "why": "Let the error escape the transaction block so pending inserts roll back Bind source values, validate identifiers separately and group writes into transactions.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1006-q2",
+    "lesson": "l1006",
+    "text": "Diagnose this attempt. Insert integers into a one-column stage and print the count of all rows, including duplicates.",
+    "choices": [
+      "Change count to sum",
+      "Remove set to keep duplicates",
+      "Fetch two result rows"
+    ],
+    "answer": 1,
+    "why": "Define the stage once. Generate one parameter tuple per row and read the count after the block commits.",
+    "source": "data = [1,1,2]\nimport sqlite3\nfrom contextlib import closing\nwith closing(sqlite3.connect(':memory:')) as db:\n    db.execute('CREATE TABLE stage(n INTEGER)')\n    db.executemany('INSERT INTO stage VALUES (?)',((v,) for v in set(data)))\n    print(db.execute('SELECT count(*) FROM stage').fetchone()[0])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1007-q0",
+    "lesson": "l1007",
+    "text": "What does urlencode do to a literal plus in a value?",
+    "choices": [
+      "Encodes it as %2B",
+      "Drops it",
+      "Changes it to a space"
+    ],
+    "answer": 0,
+    "why": "A bare plus may represent a space in form encoding, so a literal plus needs escaping.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1007-q1",
+    "lesson": "l1007",
+    "text": "The first response contains no rows and a next token. Is the extract finished?",
+    "choices": [
+      "Continue with the token because the service marks completion explicitly",
+      "Stop at every empty page",
+      "Restart from the first page"
+    ],
+    "answer": 0,
+    "why": "Continue with the token because the service marks completion explicitly Use an explicit end marker. Check response structure and record the last successful cursor.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1007-q2",
+    "lesson": "l1007",
+    "text": "Diagnose this attempt. Decode a JSON object and print its item count. Missing items means an empty list.",
+    "choices": [
+      "Count elements under items, not keys on the page",
+      "Use the last item as a count",
+      "Count characters of raw JSON"
+    ],
+    "answer": 0,
+    "why": "Decode before reading keys. Supply the empty default only when the key is absent.",
+    "source": "data = '{\"items\":[1,2]}'\nimport json\npage = json.loads(data)\nprint(len(page))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1008-q0",
+    "lesson": "l1008",
+    "text": "What does timeout bound in subprocess.run?",
+    "choices": [
+      "Waiting for the child process after creation",
+      "The size of stderr",
+      "The number of rows returned"
+    ],
+    "answer": 0,
+    "why": "A timeout can raise TimeoutExpired. It does not cap captured output.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1008-q1",
+    "lesson": "l1008",
+    "text": "A validator returns a permanent schema error. What should the controller do?",
+    "choices": [
+      "Mark the input successful",
+      "Stop and report the schema mismatch",
+      "Double the delay indefinitely"
+    ],
+    "answer": 1,
+    "why": "Stop and report the schema mismatch Make writes idempotent before retrying. Record exit status, elapsed time and a bounded error excerpt.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1008-q2",
+    "lesson": "l1008",
+    "text": "Diagnose this attempt. For (returncode,stdout,stderr) print stripped stdout on success or stripped stderr otherwise.",
+    "choices": [
+      "Test explicitly for zero success",
+      "Delete strip to select stdout",
+      "Combine both streams before stripping"
+    ],
+    "answer": 0,
+    "why": "Select the stream by status before removing surrounding whitespace.",
+    "source": "data = (0,' done ','warn')\nrc, out, err = data\nprint((out if rc else err).strip())",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1101-q0",
+    "lesson": "l1101",
+    "text": "Which count grows quadratically?",
+    "choices": [
+      "A single pass over n rows",
+      "All pairs of n rows against n rows",
+      "Looking at only the first row"
+    ],
+    "answer": 1,
+    "why": "The inner scan visits n rows for each of n outer iterations, giving n squared visits.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1101-q1",
+    "lesson": "l1101",
+    "text": "A small dimension is probed by ten million facts. How do you avoid rescanning it?",
+    "choices": [
+      "Sort the dimension for every fact",
+      "Build one hash index if the dimension fits memory",
+      "Copy every fact before checking membership"
+    ],
+    "answer": 1,
+    "why": "Build one hash index if the dimension fits memory Estimate distinct key count and available memory before choosing a hash index.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1101-q2",
+    "lesson": "l1101",
+    "text": "Diagnose this attempt. For (allowed, keys) count matching requests including repeated requests.",
+    "choices": [
+      "Reverse the two collections",
+      "Probe every request instead of counting only distinct intersections",
+      "Replace intersection by union"
+    ],
+    "answer": 1,
+    "why": "Build once from the small side. Each probe contributes a Boolean count.",
+    "source": "data = ([1,2],[2,2,3])\nallowed, keys = data\nprint(len(set(allowed) & set(keys)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1102-q0",
+    "lesson": "l1102",
+    "text": "What happens if any encounters a true value?",
+    "choices": [
+      "It requires a list",
+      "It first copies the input",
+      "It returns without consuming the rest"
+    ],
+    "answer": 2,
+    "why": "Short-circuiting stops at the first decisive result.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1102-q1",
+    "lesson": "l1102",
+    "text": "Which step breaks a bounded-memory extract of a 200 GB file?",
+    "choices": [
+      "Calling readlines on the entire file",
+      "Writing each validated row immediately",
+      "Iterating one line at a time"
+    ],
+    "answer": 0,
+    "why": "Calling readlines on the entire file For a global sort, write sorted runs to disk then merge ordered iterators. Budget for the largest record and the number of open files.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1102-q2",
+    "lesson": "l1102",
+    "text": "Diagnose this attempt. Sum nonblank lines in input.txt as integers without loading the entire file.",
+    "choices": [
+      "Sort the text first",
+      "Reverse the file iterator",
+      "Skip blank lines before calling int"
+    ],
+    "answer": 2,
+    "why": "Test stripped text before conversion. The file supplies one line per request.",
+    "source": "data = '2\\n\\n-1\\n'\nwith open('input.txt',encoding='utf8') as rows:\n    print(sum(int(r) for r in rows))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1103-q0",
+    "lesson": "l1103",
+    "text": "Why call iter outside the batching loop?",
+    "choices": [
+      "Rewind on each iteration",
+      "Sort values by key",
+      "Preserve the current position"
+    ],
+    "answer": 2,
+    "why": "A new iterator over a list would start again at the first element.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1103-q1",
+    "lesson": "l1103",
+    "text": "A writer accepts at most 500 rows per call. How many writes are needed for 1001 rows?",
+    "choices": [
+      "Two because partial batches are dropped",
+      "Three, with one row in the last write",
+      "One if the input is a generator"
+    ],
+    "answer": 1,
+    "why": "Three, with one row in the last write Validate size greater than zero. Reconcile the sum of written batch counts with the input.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1103-q2",
+    "lesson": "l1103",
+    "text": "Diagnose this attempt. Print lengths of consecutive groups of three including any short tail.",
+    "choices": [
+      "Increase group size to four",
+      "Keep and measure the partial final chunk",
+      "Use a set to collapse repeated lengths"
+    ],
+    "answer": 1,
+    "why": "Consume three at a time. Test for emptiness before recording a count.",
+    "source": "data = [1,2,3,4]\nprint([3]*(len(data)//3))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1104-q0",
+    "lesson": "l1104",
+    "text": "A repeat timing of 0.2 seconds covers 100 calls. What is time per call?",
+    "choices": [
+      "20 milliseconds",
+      "200 milliseconds",
+      "2 milliseconds"
+    ],
+    "answer": 2,
+    "why": "Divide by 100 and multiply seconds by 1000 to get milliseconds.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1104-q1",
+    "lesson": "l1104",
+    "text": "Which tool locates a function dominating total runtime including helpers?",
+    "choices": [
+      "A single current memory reading",
+      "The byte size of the script",
+      "cProfile sorted by cumulative time"
+    ],
+    "answer": 2,
+    "why": "cProfile sorted by cumulative time Compare equal outputs, isolate setup and record input size and interpreter version. Use the native profiling lab to measure real workloads.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1104-q2",
+    "lesson": "l1104",
+    "text": "Diagnose this attempt. Print the peak traced bytes above the starting baseline given (baseline,current,peak).",
+    "choices": [
+      "Add all three measurements",
+      "Subtract the baseline from peak to include transient allocations",
+      "Divide peak by current"
+    ],
+    "answer": 1,
+    "why": "The peak includes temporary objects gone by the current reading. Remove the baseline.",
+    "source": "data = (100,120,900)\nbaseline,current,peak = data\nprint(current-baseline)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1105-q0",
+    "lesson": "l1105",
+    "text": "What does maxsize=None allow?",
+    "choices": [
+      "No entries at all",
+      "Unbounded entry growth",
+      "Exactly one cached key"
+    ],
+    "answer": 1,
+    "why": "Without a bound, cached arguments and results remain until clearing or releasing the cache.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1105-q1",
+    "lesson": "l1105",
+    "text": "A reference file changes between batches. How should a long-lived cached lookup adapt?",
+    "choices": [
+      "Invalidate entries or include snapshot ID",
+      "Double maxsize only",
+      "Keep old results forever"
+    ],
+    "answer": 0,
+    "why": "Invalidate entries or include snapshot ID Include dimension version in the key or clear the cache at snapshot changes.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1105-q2",
+    "lesson": "l1105",
+    "text": "Diagnose this attempt. Use a two-entry LRU identity function. Print hits then misses for the sequence.",
+    "choices": [
+      "Remove the decorator",
+      "Call cache_clear after each lookup",
+      "Bound maxsize at two to model eviction"
+    ],
+    "answer": 2,
+    "why": "Wrap the function before calling it. Inspect counts only after the entire stream.",
+    "source": "data = [1,2,1,3,2]\nfrom functools import lru_cache\n@lru_cache(maxsize=None)\ndef lookup(k):\n    return k\nfor k in data:\n    lookup(k)\ninfo = lookup.cache_info()\nprint(info.hits,info.misses)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1106-q0",
+    "lesson": "l1106",
+    "text": "Which operation surfaces an exception from a submitted task?",
+    "choices": [
+      "future.result()",
+      "Constructing the executor",
+      "Reading the worker count"
+    ],
+    "answer": 0,
+    "why": "The exception is stored on the future until observed through its result.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1106-q1",
+    "lesson": "l1106",
+    "text": "What is a reasonable first experiment for many independent, slow file reads?",
+    "choices": [
+      "A small bounded thread pool",
+      "One new process per input byte",
+      "An unbounded list of open handles"
+    ],
+    "answer": 0,
+    "why": "A small bounded thread pool Use top-level worker functions, cap workers and guard process startup with if __name__ == '__main__'.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1106-q2",
+    "lesson": "l1106",
+    "text": "Diagnose this attempt. Given (original index, result) pairs arriving in completion order print results in original input order.",
+    "choices": [
+      "Keep only the earliest completion",
+      "Restore original order by index before projection",
+      "Sort result strings in reverse"
+    ],
+    "answer": 1,
+    "why": "Sort on the distinct sequence number before projecting results. This models executor.map ordering.",
+    "source": "data = [(1,'B'),(0,'A')]\nprint([v for i,v in data])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1107-q0",
+    "lesson": "l1107",
+    "text": "Which operation gives another task a chance to run?",
+    "choices": [
+      "time.sleep(1) in the event loop",
+      "await asyncio.sleep(0)",
+      "A busy loop"
+    ],
+    "answer": 1,
+    "why": "An asynchronous sleep suspends the current coroutine cooperatively.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1107-q1",
+    "lesson": "l1107",
+    "text": "A producer outruns a slow destination. What limits queued rows?",
+    "choices": [
+      "Await put on a bounded queue",
+      "Remove all await expressions",
+      "Create a task per row forever"
+    ],
+    "answer": 0,
+    "why": "Await put on a bounded queue Use await asyncio.sleep for delays and a fixed worker count with a bounded queue for long streams.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1107-q2",
+    "lesson": "l1107",
+    "text": "Diagnose this attempt. Given (capacity, arrivals) with no consumer, print how many puts can finish and how many must wait. Capacity is positive.",
+    "choices": [
+      "Use division to calculate blocked puts",
+      "Subtract capacity from itself",
+      "Limit admitted puts by arrivals too"
+    ],
+    "answer": 2,
+    "why": "A bounded queue admits at most capacity items. Others wait for space.",
+    "source": "data = (2,5)\ncap,n = data\nprint(cap,n-cap)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1108-q0",
+    "lesson": "l1108",
+    "text": "What statistic determines whether each build bucket fits?",
+    "choices": [
+      "Maximum bucket footprint",
+      "Total bucket count alone",
+      "Mean row ID"
+    ],
+    "answer": 0,
+    "why": "Peak memory depends on the largest active partition and its structures.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1108-q1",
+    "lesson": "l1108",
+    "text": "Why can two jobs disagree on a bucket for the same text key?",
+    "choices": [
+      "Text cannot be partitioned",
+      "Modulo always changes with time",
+      "Python may randomise string hashes per process"
+    ],
+    "answer": 2,
+    "why": "Python may randomise string hashes per process Measure the largest bucket before joining and provide an overflow strategy. File bytes underestimate Python object sizes.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1108-q2",
+    "lesson": "l1108",
+    "text": "Diagnose this attempt. Given estimated bucket sizes and a byte budget, print zero-based indexes of oversized buckets.",
+    "choices": [
+      "Compare positions instead of sizes",
+      "Return sizes rather than indexes",
+      "Use strict greater-than for an inclusive budget"
+    ],
+    "answer": 2,
+    "why": "Compare each footprint with the inclusive budget. Report indices to target further splitting.",
+    "source": "data = ([4,9,8],8)\nsizes,budget = data\nprint([i for i,n in enumerate(sizes) if n>=budget])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1201-q0",
+    "lesson": "l1201",
+    "text": "When does if __name__ == '__main__' normally run its body?",
+    "choices": [
+      "Whenever the module is imported",
+      "When a module is the entry point",
+      "When a dependency is installed"
+    ],
+    "answer": 1,
+    "why": "Import binds a qualified module name. Direct execution sets the entry module name to __main__.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1201-q1",
+    "lesson": "l1201",
+    "text": "Why does importing a transformation start the entire load?",
+    "choices": [
+      "The package contains an empty __init__.py",
+      "A function was annotated with a return type",
+      "The load runs at module scope without an entry guard"
+    ],
+    "answer": 2,
+    "why": "The load runs at module scope without an entry guard Pin tested dependency versions and record the supported Python release. Keep imports free from file writes.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1201-q2",
+    "lesson": "l1201",
+    "text": "Diagnose this attempt. Convert a relative module path using forward slashes into an import name. Remove only a final .py suffix.",
+    "choices": [
+      "Remove one suffix rather than stripping a set of characters",
+      "Uppercase the module name",
+      "Replace dots before removing the extension"
+    ],
+    "answer": 0,
+    "why": "Remove the exact extension first. Replace each directory separator with the module separator.",
+    "source": "data = 'etl/read.py'\nprint(data.rstrip('.py').replace('/','.'))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1202-q0",
+    "lesson": "l1202",
+    "text": "Which name follows common Python function style?",
+    "choices": [
+      "ValidateAccount",
+      "validate_account",
+      "VALIDATE_ACCOUNT"
+    ],
+    "answer": 1,
+    "why": "Lowercase words joined by underscores describe functions. Uppercase names conventionally denote constants.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1202-q1",
+    "lesson": "l1202",
+    "text": "Two loaders disagree about normalising a customer code. What makes divergence less likely?",
+    "choices": [
+      "Share a tested pure normalisation function",
+      "Move both source files to the same folder",
+      "Copy the longest loader into both directories"
+    ],
+    "answer": 0,
+    "why": "Share a tested pure normalisation function Capture representative inputs and expected results before extracting a helper. Keep policy constants near the rule.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1202-q2",
+    "lesson": "l1202",
+    "text": "Diagnose this attempt. Refactor a text normaliser into a function. Print stripped uppercase text, returning UNKNOWN for None or blank.",
+    "choices": [
+      "Move strip after upper only",
+      "Compare the result to a lowercase word",
+      "Guard None before invoking a text method"
+    ],
+    "answer": 2,
+    "why": "Return early on None so string methods are safe. A blank result falls back to the policy default.",
+    "source": "data = '  abc '\ndef normalise(text):\n    return text.strip().upper() or 'UNKNOWN'\nprint(normalise(data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1203-q0",
+    "lesson": "l1203",
+    "text": "Why run a new failing test before implementing the rule?",
+    "choices": [
+      "Measure maximum throughput",
+      "Verify the test can detect the missing behaviour",
+      "Record a permanent expected failure"
+    ],
+    "answer": 1,
+    "why": "Seeing it fail for the right reason checks that the test actually exercises the contract.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1203-q1",
+    "lesson": "l1203",
+    "text": "A threshold changes from over 18 to at least 18. Which example catches the change?",
+    "choices": [
+      "An input of 40",
+      "An input of 18",
+      "An input of 0"
+    ],
+    "answer": 1,
+    "why": "An input of 18 Name tests after behaviour and use independently chosen expected values. Keep fixtures isolated.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1203-q2",
+    "lesson": "l1203",
+    "text": "Diagnose this attempt. Given a text token print whether int(token) raises ValueError. Use a test context.",
+    "choices": [
+      "Remove the conversion",
+      "Convert the token twice",
+      "True should describe an exception, so reverse the reported flags"
+    ],
+    "answer": 2,
+    "why": "The context absorbs the expected exception. If none occurs, the assertion itself fails.",
+    "source": "data = '12'\ntry:\n    int(data)\n    print(True)\nexcept ValueError:\n    print(False)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1204-q0",
+    "lesson": "l1204",
+    "text": "What does Mock.call_count count?",
+    "choices": [
+      "Number of child mocks",
+      "Calls made to that mock",
+      "Unique argument values"
+    ],
+    "answer": 1,
+    "why": "Repeated calls with the same arguments are separate invocations.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1204-q1",
+    "lesson": "l1204",
+    "text": "A mocked writer accepts any columns, but deployment loses the final field. Which test would help?",
+    "choices": [
+      "Mock the writer a second time",
+      "Write a real temporary file and verify its parsed header and rows",
+      "Only check the number of input records"
+    ],
+    "answer": 1,
+    "why": "Write a real temporary file and verify its parsed header and rows Reserve mocks for expensive boundaries. Exercise actual parsing and file formats in integration tests.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1204-q2",
+    "lesson": "l1204",
+    "text": "Diagnose this attempt. Model a service whose first call times out and second returns data. Print the recovered value and total calls separated by one space.",
+    "choices": [
+      "Call the mock again inside the timeout handler",
+      "Return the exception object",
+      "Reset call_count after the failure"
+    ],
+    "answer": 0,
+    "why": "The list yields one outcome per call. Catch just the simulated transient failure before retrying once.",
+    "source": "data = 'OK'\nfrom unittest.mock import Mock\nservice = Mock(side_effect=[TimeoutError(),data])\ntry:\n    value = service()\nexcept TimeoutError:\n    value = 'unavailable'\nprint(value,service.call_count)",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1205-q0",
+    "lesson": "l1205",
+    "text": "Which status usually signals command success?",
+    "choices": [
+      "255",
+      "0",
+      "1"
+    ],
+    "answer": 1,
+    "why": "Shell callers conventionally treat zero as success and a nonzero code as a failure.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1205-q1",
+    "lesson": "l1205",
+    "text": "How can an operator connect a validation failure to the correct run?",
+    "choices": [
+      "Use a common run identifier in structured log records",
+      "Log only a wall-clock minute",
+      "Print every incoming record to stdout"
+    ],
+    "answer": 0,
+    "why": "Use a common run identifier in structured log records Include run ID, stage and counts in logs. Avoid raw customer records and secrets.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1205-q2",
+    "lesson": "l1205",
+    "text": "Diagnose this attempt. Print the names of standard log levels at or above WARNING from a supplied list, preserving order.",
+    "choices": [
+      "Include WARNING itself using greater-than-or-equal",
+      "Use DEBUG as the threshold",
+      "Compare the level names alphabetically"
+    ],
+    "answer": 0,
+    "why": "For standard uppercase names getLevelName returns a numeric severity. Include the threshold.",
+    "source": "data = ['INFO','ERROR','WARNING']\nimport logging\nprint([s for s in data if logging.getLevelName(s) > logging.WARNING])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1206-q0",
+    "lesson": "l1206",
+    "text": "Which dictionary operation preserves an existing value?",
+    "choices": [
+      "setdefault on an existing key",
+      "Assigning a different value",
+      "Deleting the key"
+    ],
+    "answer": 0,
+    "why": "setdefault inserts only when the key is absent.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1206-q1",
+    "lesson": "l1206",
+    "text": "A load crashed after writing a complete snapshot but before recording success. What makes replay safe?",
+    "choices": [
+      "Recompute and replace the same deterministic snapshot",
+      "Append all rows again",
+      "Generate new target keys each time"
+    ],
+    "answer": 0,
+    "why": "Recompute and replace the same deterministic snapshot Document key, duplicate policy and side effects. Verify that replay produces the same target.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1206-q2",
+    "lesson": "l1206",
+    "text": "Diagnose this attempt. Apply a sequence of (key,value) replacements twice to an empty dictionary. Print sorted final items. Last occurrence wins.",
+    "choices": [
+      "Assign to each key so the latest occurrence wins",
+      "Run the same loop three times",
+      "Reverse the output ordering"
+    ],
+    "answer": 0,
+    "why": "Reusing a stable key makes the second pass overwrite the first result rather than grow the target.",
+    "source": "data = [('x',1),('x',2)]\ntarget = {}\nfor replay in range(2):\n    for k,v in data:\n        target.setdefault(k,v)\nprint(sorted(target.items()))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1207-q0",
+    "lesson": "l1207",
+    "text": "Why record a source version in the checkpoint?",
+    "choices": [
+      "Offsets always increase across different files",
+      "Offsets may refer to different records after a replacement",
+      "It reduces the size of the source"
+    ],
+    "answer": 1,
+    "why": "The same position can identify a different row when source contents change.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1207-q1",
+    "lesson": "l1207",
+    "text": "Batches 1, 2 and 4 have committed but 3 failed. What is the safe contiguous checkpoint?",
+    "choices": [
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "why": "2 Simulate a failure at each boundary. Verify source identity, replay behaviour and final totals.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1207-q2",
+    "lesson": "l1207",
+    "text": "Diagnose this attempt. Print the highest gap-free checkpoint from unordered positive completed IDs, starting from zero.",
+    "choices": [
+      "Find the contiguous prefix before reporting a checkpoint",
+      "Sort descending and take the first item",
+      "Count all distinct completed batches"
+    ],
+    "answer": 0,
+    "why": "Stop at the first missing ID. Later completed IDs cannot prove the gap was filled.",
+    "source": "data = [1,3,4]\nprint(max(data,default=0))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1208-q0",
+    "lesson": "l1208",
+    "text": "When is read == written insufficient as a success condition?",
+    "choices": [
+      "Valid rejects are routed to a separate file",
+      "There is only one input partition and no rejects and the sole requirement is equal counts",
+      "Every accepted record is written once with no rejects and counts are the only control"
+    ],
+    "answer": 0,
+    "why": "A split flow has multiple destinations. Account explicitly for every accepted and rejected row.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1208-q1",
+    "lesson": "l1208",
+    "text": "Source and target have identical counts and sums. What discrepancy could remain?",
+    "choices": [
+      "Amounts assigned to the wrong keys",
+      "Different overall sum",
+      "Different total count"
+    ],
+    "answer": 0,
+    "why": "Amounts assigned to the wrong keys Capture source and target measurements independently and fail publication when mandatory controls disagree.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1208-q2",
+    "lesson": "l1208",
+    "text": "Diagnose this attempt. For (source_keys,target_keys) print sorted missing occurrences, including repeated keys.",
+    "choices": [
+      "Use occurrence counts so repeated keys remain visible",
+      "Use intersection to find missing keys",
+      "Convert integers to strings"
+    ],
+    "answer": 0,
+    "why": "Counter subtraction keeps positive shortages. elements expands each multiplicity.",
+    "source": "data = ([1,1,2],[1,2])\nsrc,dst = data\nprint(sorted(set(src)-set(dst)))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1301-q0",
+    "lesson": "l1301",
+    "text": "Which check requires exactly a built-in integer including zero, excluding Boolean values?",
+    "choices": [
+      "bool(value)",
+      "isinstance(value,int)",
+      "type(value) is int"
+    ],
+    "answer": 2,
+    "why": "isinstance includes subclasses, and bool is a subclass of int.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1301-q1",
+    "lesson": "l1301",
+    "text": "An amount can legitimately be zero. How do you distinguish an absent field from an explicit null?",
+    "choices": [
+      "Replace all falsy values with zero",
+      "Test membership before testing the value for None",
+      "Use if row.get('amount')"
+    ],
+    "answer": 1,
+    "why": "Test membership before testing the value for None Define missing, null, blank and malformed as separate test cases. Attach row position and reason to each reject.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1301-q2",
+    "lesson": "l1301",
+    "text": "Diagnose this attempt. Classify the amount field as MISSING, NULL or PRESENT. A value of zero is present.",
+    "choices": [
+      "Separate key presence from null and zero",
+      "Convert the amount to a string first",
+      "Replace missing amounts with zero"
+    ],
+    "answer": 0,
+    "why": "Check membership first to avoid KeyError. Once present only the singleton None counts as null.",
+    "source": "data = {}\nprint('PRESENT' if data.get('amount') else 'NULL')",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1302-q0",
+    "lesson": "l1302",
+    "text": "Which side must fit in memory for a simple in-memory hash join?",
+    "choices": [
+      "The indexed build side",
+      "Both source files including every payload",
+      "Only the final output"
+    ],
+    "answer": 0,
+    "why": "The probe side can stream. The lookup and its payloads occupy memory.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1302-q1",
+    "lesson": "l1302",
+    "text": "A customer has three active contacts. How can an inner join emit all matches?",
+    "choices": [
+      "Deduplicate the joined results by customer",
+      "Index each customer to a list of contacts and iterate them",
+      "Store only the last contact per customer"
+    ],
+    "answer": 1,
+    "why": "Index each customer to a list of contacts and iterate them Specify key normalization, uniqueness and required match counts before building the index.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1302-q2",
+    "lesson": "l1302",
+    "text": "Diagnose this attempt. For (dimension triples region,code,label and probe pairs region,code) print matching labels only. Dimension pairs are unique.",
+    "choices": [
+      "Include region as well as code on both sides",
+      "Sort only the probe inputs",
+      "Ignore dimension labels"
+    ],
+    "answer": 0,
+    "why": "Construct composite keys before probing. The membership filter gives inner join behaviour.",
+    "source": "data = ([('N',1,'A'),('S',1,'B')],[('N',1),('X',1)])\nrows,keys = data\nindex = {c:label for r,c,label in rows}\nprint([index[c] for r,c in keys if c in index])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1303-q0",
+    "lesson": "l1303",
+    "text": "For unique left and right keys, how many output keys are in a full outer join?",
+    "choices": [
+      "Size of the intersection",
+      "Size of the union",
+      "Sum of lengths in every case"
+    ],
+    "answer": 1,
+    "why": "A shared key appears once and each unmatched key appears once.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1303-q1",
+    "lesson": "l1303",
+    "text": "An orphan report needs every unmatched transaction even if several share a key. Which approach preserves multiplicity?",
+    "choices": [
+      "Subtract the two sets of keys",
+      "Build a dictionary keyed by unmatched account",
+      "Probe a right-key set while iterating original transactions"
+    ],
+    "answer": 2,
+    "why": "Probe a right-key set while iterating original transactions Reconcile left-only, right-only and matched key counts with the source cardinalities.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1303-q2",
+    "lesson": "l1303",
+    "text": "Diagnose this attempt. Given two unique-key dictionaries print sorted triples (key,left value,right value). Use None for absence.",
+    "choices": [
+      "Swap the payload order",
+      "Use intersection to keep unmatched records",
+      "Iterate the union to include right-only keys"
+    ],
+    "answer": 2,
+    "why": "The union includes right-only keys. Read each side independently after sorting.",
+    "source": "data = ({1:'L',2:'X'},{2:'Y',3:'R'})\na,b = data\nprint([(k,a.get(k),b.get(k)) for k in sorted(a)])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1304-q0",
+    "lesson": "l1304",
+    "text": "A matched key occurs twice on the left and three times on the right. How many inner pairs are required?",
+    "choices": [
+      "6",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "why": "Every left occurrence pairs with every right occurrence, giving two times three combinations.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1304-q1",
+    "lesson": "l1304",
+    "text": "Which precondition makes a forward-only merge join correct?",
+    "choices": [
+      "Both streams use a compatible ascending key order",
+      "Every key is a string",
+      "Both files have the same line count"
+    ],
+    "answer": 0,
+    "why": "Both streams use a compatible ascending key order Check sort order and null ordering first. For large duplicate runs, buffer only one group or spill it.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1304-q2",
+    "lesson": "l1304",
+    "text": "Diagnose this attempt. Print common IDs from two ascending lists of unique integers using a forward merge.",
+    "choices": [
+      "Zip the longer stream twice",
+      "Advance only the lagging side on mismatch",
+      "Compare only the final keys"
+    ],
+    "answer": 1,
+    "why": "On a match emit and advance the left side. The next comparison advances the right if it now lags. Uniqueness prevents double matching.",
+    "source": "data = ([1,3,5],[3,5])\na,b = data\nprint([x for x,y in zip(a,b) if x==y])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1305-q0",
+    "lesson": "l1305",
+    "text": "Which dense ranks correspond to scores 9, 9, 5?",
+    "choices": [
+      "1, 1, 3",
+      "1, 2, 3",
+      "1, 1, 2"
+    ],
+    "answer": 2,
+    "why": "Dense ranking counts distinct higher scores rather than preceding records.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1305-q1",
+    "lesson": "l1305",
+    "text": "Two records share a timestamp but have different payloads. How do you make selection repeatable across shuffled inputs?",
+    "choices": [
+      "Use whichever file is listed first",
+      "Define a stable secondary ordering or reject the ambiguity",
+      "Use random choice"
+    ],
+    "answer": 1,
+    "why": "Define a stable secondary ordering or reject the ambiguity Use version and a deterministic secondary key. Retain duplicate counts for audit.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1305-q2",
+    "lesson": "l1305",
+    "text": "Diagnose this attempt. For (id,version) pairs print sorted (id,highest version) pairs. Versions may be negative.",
+    "choices": [
+      "Sort only the dictionary keys in reverse",
+      "Compare versions because the last row may be older",
+      "Choose the first row per key"
+    ],
+    "answer": 1,
+    "why": "Compare a new version with the stored winner. Absence requires a separate check so negative versions still count.",
+    "source": "data = [('x',3),('x',1)]\nprint(sorted(dict(data).items()))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1306-q0",
+    "lesson": "l1306",
+    "text": "What does itertools.groupby group without a preceding sort?",
+    "choices": [
+      "Adjacent equal keys",
+      "Keys ordered by frequency",
+      "All equal keys anywhere in the stream"
+    ],
+    "answer": 0,
+    "why": "Each change ends the current group. Later occurrences form separate groups.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1306-q1",
+    "lesson": "l1306",
+    "text": "Which output shape matches a scan over ten input events?",
+    "choices": [
+      "Only records with zero balance",
+      "One final balance per account",
+      "Ten running balances"
+    ],
+    "answer": 2,
+    "why": "Ten running balances Specify within-key ordering for running balances and sort ties by stable event ID.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1306-q2",
+    "lesson": "l1306",
+    "text": "Diagnose this attempt. Given interleaved (account,amount) pairs print final sums as sorted account and total pairs.",
+    "choices": [
+      "Reverse the input before constructing the dictionary",
+      "Use a set of amounts",
+      "Accumulate amounts before reporting instead of overwriting"
+    ],
+    "answer": 2,
+    "why": "Use one accumulator per key, then sort the final report only once.",
+    "source": "data = [('a',2),('b',1),('a',4)]\nprint(sorted(dict(data).items()))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1307-q0",
+    "lesson": "l1307",
+    "text": "Which identity holds when each snapshot has unique keys?",
+    "choices": [
+      "Current count equals ADD plus UPDATE plus KEEP",
+      "Previous count equals ADD plus UPDATE",
+      "Current count equals DELETE plus KEEP"
+    ],
+    "answer": 0,
+    "why": "Deleted keys no longer contribute to current population. All shared keys are updated or kept.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1307-q1",
+    "lesson": "l1307",
+    "text": "A key exists on both sides and its only change is a generated run timestamp. What should business CDC report?",
+    "choices": [
+      "KEEP when the timestamp is excluded by contract",
+      "DELETE",
+      "ADD"
+    ],
+    "answer": 0,
+    "why": "KEEP when the timestamp is excluded by contract Confirm a complete current extract before emitting deletes. Exclude volatile audit fields from change detection.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1307-q2",
+    "lesson": "l1307",
+    "text": "Diagnose this attempt. Given two snapshots as dictionaries, print sorted (key,flag) pairs. Flags are ADD, DELETE, UPDATE or KEEP. Null is a valid stored value.",
+    "choices": [
+      "Test membership to classify inserts and deletes before comparing values",
+      "Ignore keys in only one snapshot",
+      "Drop all nulls first"
+    ],
+    "answer": 0,
+    "why": "Visit the union once. Membership gates access, then equality separates unchanged and updated payloads.",
+    "source": "data = ({1:None,2:'x'},{2:'z',3:None})\na,b = data\nprint([(k,'KEEP' if a.get(k)==b.get(k) else 'UPDATE') for k in sorted(a.keys() | b.keys())])",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1308-q0",
+    "lesson": "l1308",
+    "text": "Which policy preserves the old attribute as a distinct version?",
+    "choices": [
+      "Type 2",
+      "A single mutable row",
+      "Simple overwrite"
+    ],
+    "answer": 0,
+    "why": "Type 2 adds a historical row instead of replacing the old attribute.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1308-q1",
+    "lesson": "l1308",
+    "text": "A plan changes at midnight on day 10. Which version applies at exactly that boundary?",
+    "choices": [
+      "Neither plan",
+      "The new plan when intervals are half-open",
+      "Both plans"
+    ],
+    "answer": 1,
+    "why": "The new plan when intervals are half-open Validate unique starts and prevent overlapping intervals per key. Keep transaction time separate from effective time.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1308-q2",
+    "lesson": "l1308",
+    "text": "Diagnose this attempt. From sorted unique integer start days print (start,end) intervals, ending the last at None.",
+    "choices": [
+      "Reverse the order of starts",
+      "Use the prior day as an inclusive end",
+      "Append an open end to retain the final version"
+    ],
+    "answer": 2,
+    "why": "Shift the list by one to align each start with its successor. The final sentinel leaves the current row open.",
+    "source": "data = [2,5,8]\nprint(list(zip(data,data[1:])))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1309-q0",
+    "lesson": "l1309",
+    "text": "Which data structure supports efficient FIFO traversal?",
+    "choices": [
+      "collections.deque",
+      "An unordered set",
+      "A list repeatedly popped at index zero"
+    ],
+    "answer": 0,
+    "why": "deque.popleft removes the oldest arrival without shifting the remaining items.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1309-q1",
+    "lesson": "l1309",
+    "text": "A three-node hierarchy has no missing keys, yet traversal never finishes. What control is missing?",
+    "choices": [
+      "Detect repeated ancestors on the current path",
+      "Sort the nodes by display name",
+      "Strip whitespace from output"
+    ],
+    "answer": 0,
+    "why": "Detect repeated ancestors on the current path Validate orphans, self-links and cycles before publishing hierarchy paths. Define deterministic sibling order.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1309-q2",
+    "lesson": "l1309",
+    "text": "Diagnose this attempt. Print sorted IDs whose non-null parent is missing from the supplied child-to-parent map.",
+    "choices": [
+      "Remove every parent reference",
+      "Report parent IDs instead of child IDs",
+      "Exclude the None root marker before membership testing"
+    ],
+    "answer": 2,
+    "why": "Exclude roots before probing the parent key. Report the child that needs repair.",
+    "source": "data = {1:None,2:9}\nprint(sorted(k for k,p in data.items() if p not in data))",
+    "kind": "Diagnosis"
+  },
+  {
+    "id": "l1310-q0",
+    "lesson": "l1310",
+    "text": "What is the benefit of compiling a mapping before the row loop?",
+    "choices": [
+      "Make every transformation reversible",
+      "Validate once and reuse resolved callables",
+      "Eliminate the need for record validation"
+    ],
+    "answer": 1,
+    "why": "A fixed execution plan avoids repeating lookups for operations and catches malformed configuration early.",
+    "source": "",
+    "kind": "Concept"
+  },
+  {
+    "id": "l1310-q1",
+    "lesson": "l1310",
+    "text": "An operator adds a new transformation name that the engine does not support. What should happen?",
+    "choices": [
+      "Treat the text as executable code",
+      "Silently copy the original field",
+      "Fail plan validation before any target write"
+    ],
+    "answer": 2,
+    "why": "Fail plan validation before any target write Reject unknown operations and duplicate targets before reading rows. Version the rules and include the version in the audit report.",
+    "source": "",
+    "kind": "Scenario"
+  },
+  {
+    "id": "l1310-q2",
+    "lesson": "l1310",
+    "text": "Diagnose this attempt. Apply an ordered list of approved string operations strip, upper and lower to a value. Input is (value,rules). Print the result.",
+    "choices": [
+      "Sort the rule names before applying",
+      "Store the result of each immutable string operation",
+      "Convert the operation names to uppercase"
+    ],
+    "answer": 1,
+    "why": "Resolve each method from the allowlist. Replace the working value after every call so operations compose.",
+    "source": "data = (' A ',['strip','lower'])\ntext,names = data\nops = {'strip':str.strip,'upper':str.upper,'lower':str.lower}\nfor name in names:\n    ops[name](text)\nprint(text)",
+    "kind": "Diagnosis"
+  }
+]

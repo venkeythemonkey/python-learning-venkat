@@ -1,0 +1,9 @@
+ban,line_id,plan,credit
+B01,L1,Basic,10
+B01,L2,Standard,
+B02,L1,Legacy,0
+B03,L1,Plus,10
+B04,L1,Basic,10
+B04,L1,Gold,10
+B05,L2,Silver,NULL
+B06,L1,Starter,5

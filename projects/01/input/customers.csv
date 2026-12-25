@@ -1,0 +1,12 @@
+customer_id,name,mobile,email,city
+C001,  nEha   rAO  ,+91 90000-00001, Neha@EXAMPLE.TEST ,  Pune
+C002, Li Wei ,9123,li@example.test,Mumbai
+C003,   ,9000000003,bad,Surat
+C004,  anu   JAIN ,9000000004,anu@@example.test,Kochi
+C005, RIA DAS , 9000000005 ,,
+C006,"  maya,   dean",9000000006,mayad@example.test,  New   Town
+C007,Ted Fox,,ted@example.test,Delhi
+C008,Meena Shah,9000000008,meena@local,Agra
+C009,Ada NAIR,9000000009,ada+demo@example.test,Goa
+C010,Tom Cole,5000000000,,Bhopal
+C011, Jai PAL ,+919000000011, jai@example.test ,Delhi

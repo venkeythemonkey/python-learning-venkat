@@ -1,0 +1,7 @@
+customer_id,name,mobile,email,city,reason
+C002, Li Wei ,9123,li@example.test,Mumbai,MOBILE
+C003,   ,9000000003,bad,Surat,NAME
+C004,  anu   JAIN ,9000000004,anu@@example.test,Kochi,EMAIL
+C007,Ted Fox,,ted@example.test,Delhi,MOBILE
+C008,Meena Shah,9000000008,meena@local,Agra,EMAIL
+C010,Tom Cole,5000000000,,Bhopal,MOBILE
